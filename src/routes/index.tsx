@@ -133,7 +133,7 @@ function Index() {
               key={f.title}
               className="rounded-xl border border-border/70 bg-card p-6 text-card-foreground shadow-sm"
             >
-              <f.icon className="h-6 w-6 text-terracotta" />
+              <f.icon className="h-6 w-6 text-primary" />
               <h3 className="mt-4 text-lg font-semibold">{f.title}</h3>
               <p className="mt-2 text-sm text-muted-foreground">{f.body}</p>
             </div>
@@ -146,9 +146,9 @@ function Index() {
 
       {/* CTA band */}
       <section className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8">
-        <div className="rounded-2xl bg-terracotta px-6 py-10 text-center text-terracotta-foreground sm:px-12">
+        <div className="rounded-2xl bg-primary px-6 py-10 text-center text-primary-foreground sm:px-12 shadow-sm">
           <h2 className="text-2xl font-semibold sm:text-3xl">Can't see what you need?</h2>
-          <p className="mx-auto mt-3 max-w-xl text-sm text-terracotta-foreground/85">
+          <p className="mx-auto mt-3 max-w-xl text-sm text-primary-foreground/85">
             Tell {STORE.ownerName} what you're looking for - we stock more than we list and can
             order in most things.
           </p>
@@ -157,13 +157,13 @@ function Index() {
               href={whatsappLink("Hello Sumang, do you stock...")}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-md bg-cream px-5 py-2.5 text-sm font-semibold text-terracotta transition-opacity hover:opacity-90"
+              className="inline-flex items-center gap-2 rounded-md bg-card px-5 py-2.5 text-sm font-semibold text-primary shadow-sm transition-opacity hover:opacity-90"
             >
               <MessageCircle className="h-4 w-4" /> WhatsApp us
             </a>
             <Link
               to="/contact"
-              className="inline-flex items-center gap-2 rounded-md border border-cream/50 px-5 py-2.5 text-sm font-semibold text-cream transition-colors hover:bg-cream/10"
+              className="inline-flex items-center gap-2 rounded-md border border-primary-foreground/40 px-5 py-2.5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary-foreground/10"
             >
               Use the contact form
             </Link>
@@ -188,7 +188,7 @@ function CategoryExplorer() {
   };
 
   const titleFor = (s: { name: string; tagline: string }) => (
-    <p className="text-sm font-semibold uppercase tracking-wide text-terracotta">{s.name}</p>
+    <p className="text-sm font-semibold uppercase tracking-wide text-primary">{s.name}</p>
   );
 
   return (
@@ -196,7 +196,7 @@ function CategoryExplorer() {
       <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
-            <p className="text-sm font-semibold uppercase tracking-wide text-terracotta">
+            <p className="text-sm font-semibold uppercase tracking-wide text-primary">
               What's on the shelves
             </p>
             <h2 className="mt-2 text-3xl font-semibold text-foreground">
@@ -205,7 +205,7 @@ function CategoryExplorer() {
           </div>
           <Link
             to="/products"
-            className="inline-flex items-center gap-2 text-sm font-semibold text-terracotta hover:underline"
+            className="inline-flex items-center gap-2 text-sm font-semibold text-primary hover:underline"
           >
             See all food <ArrowRight className="h-4 w-4" />
           </Link>
@@ -264,7 +264,7 @@ function CategoryExplorer() {
                       </div>
                     )}
 
-                    <span className="mt-6 inline-flex items-center gap-1 text-sm font-semibold text-terracotta">
+                    <span className="mt-6 inline-flex items-center gap-1 text-sm font-semibold text-primary">
                       Browse{" "}
                       <ChevronRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
                     </span>
@@ -312,7 +312,7 @@ function CategoryExplorer() {
                     <span className={"h-1.5 w-1.5 rounded-full " + accentDot(section.accent)} />
                     {c.items.length} items
                   </span>
-                  <span className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-terracotta">
+                  <span className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-primary">
                     View catalogue{" "}
                     <ChevronRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
                   </span>
@@ -370,7 +370,7 @@ function CategoryExplorer() {
                       {sc.products?.length ?? 0} product
                       {(sc.products?.length ?? 0) === 1 ? "" : "s"}
                     </span>
-                    <span className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-terracotta">
+                    <span className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-primary">
                       View products{" "}
                       <ChevronRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
                     </span>
@@ -411,7 +411,7 @@ function CategoryExplorer() {
               </a>
               <Link
                 to="/products"
-                className="inline-flex items-center gap-1 text-sm font-semibold text-terracotta hover:underline"
+                className="inline-flex items-center gap-1 text-sm font-semibold text-primary hover:underline"
               >
                 See the full range <ArrowRight className="h-4 w-4" />
               </Link>

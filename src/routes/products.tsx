@@ -97,7 +97,7 @@ function ProductsPage() {
     <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 lg:px-8">
       {/* Heading */}
       <div className="max-w-2xl">
-        <p className="text-sm font-semibold uppercase tracking-wide text-terracotta">Our range</p>
+        <p className="text-sm font-semibold uppercase tracking-wide text-primary">Our range</p>
         <h1 className="mt-2 text-3xl font-semibold text-foreground sm:text-4xl">
           Asian &amp; African food, by country
         </h1>
@@ -228,7 +228,7 @@ function ProductsPage() {
                     </div>
                   )}
 
-                  <span className="mt-6 inline-flex items-center gap-1 text-sm font-semibold text-terracotta">
+                  <span className="mt-6 inline-flex items-center gap-1 text-sm font-semibold text-primary">
                     Browse{" "}
                     <ChevronRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
                   </span>
@@ -276,7 +276,7 @@ function ProductsPage() {
                   <span className={"h-1.5 w-1.5 rounded-full " + accentDot(section.accent)} />
                   {c.items.length} items in catalogue
                 </span>
-                <span className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-terracotta">
+                <span className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-primary">
                   View catalogue{" "}
                   <ChevronRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
                 </span>
@@ -332,7 +332,7 @@ function ProductsPage() {
                       {sc.products?.length ?? 0} product
                       {(sc.products?.length ?? 0) === 1 ? "" : "s"}
                     </span>
-                    <span className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-terracotta">
+                    <span className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-primary">
                       View products{" "}
                       <ChevronRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
                     </span>
@@ -596,7 +596,7 @@ function ProductCard({
 
         {product.cookingTips && (
           <div className="mt-3 rounded-lg border border-border/60 bg-secondary/30 p-2.5 text-xs text-foreground/90">
-            <span className="font-semibold text-terracotta">Cooking tip: </span>
+            <span className="font-semibold text-primary">Cooking tip: </span>
             {product.cookingTips}
           </div>
         )}

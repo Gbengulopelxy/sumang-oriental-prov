@@ -31,9 +31,7 @@ function AboutPage() {
       <section className="bg-cream">
         <div className="mx-auto grid max-w-6xl gap-10 px-4 py-16 sm:px-6 lg:grid-cols-[1.3fr_1fr] lg:items-center lg:px-8 lg:py-20">
           <div>
-            <p className="text-sm font-semibold uppercase tracking-wide text-terracotta">
-              Our story
-            </p>
+            <p className="text-sm font-semibold uppercase tracking-wide text-primary">Our story</p>
             <h1 className="mt-2 text-3xl font-semibold text-foreground sm:text-4xl lg:text-5xl">
               A family shop bringing two food worlds to Rhyl.
             </h1>
@@ -98,7 +96,7 @@ function AboutPage() {
             },
           ].map((f) => (
             <div key={f.title} className="rounded-xl border border-border/70 bg-card p-6 shadow-sm">
-              <f.icon className="h-6 w-6 text-terracotta" />
+              <f.icon className="h-6 w-6 text-primary" />
               <h3 className="mt-4 text-lg font-semibold text-foreground">{f.title}</h3>
               <p className="mt-2 text-sm text-muted-foreground">{f.body}</p>
             </div>

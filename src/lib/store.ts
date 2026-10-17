@@ -44,25 +44,25 @@ export const ACCENT_CLASSES: Record<
   { badge: string; dot: string; ring: string; gradient: string; soft: string }
 > = {
   terracotta: {
-    badge: "bg-terracotta/15 text-terracotta",
-    dot: "bg-terracotta",
-    ring: "ring-terracotta/30",
-    gradient: "from-terracotta/20 to-terracotta/5",
-    soft: "bg-terracotta/10",
+    badge: "bg-primary/15 text-primary",
+    dot: "bg-primary",
+    ring: "ring-primary/30",
+    gradient: "from-primary/20 to-primary/5",
+    soft: "bg-primary/10",
   },
   amber: {
-    badge: "bg-amber/20 text-amber-foreground",
-    dot: "bg-amber",
-    ring: "ring-amber/30",
-    gradient: "from-amber/25 to-amber/5",
-    soft: "bg-amber/10",
+    badge: "bg-primary/20 text-primary",
+    dot: "bg-primary",
+    ring: "ring-primary/30",
+    gradient: "from-primary/20 to-primary/5",
+    soft: "bg-primary/10",
   },
   leaf: {
-    badge: "bg-leaf/15 text-leaf",
-    dot: "bg-leaf",
-    ring: "ring-leaf/30",
-    gradient: "from-leaf/20 to-leaf/5",
-    soft: "bg-leaf/10",
+    badge: "bg-primary/15 text-primary",
+    dot: "bg-primary",
+    ring: "ring-primary/30",
+    gradient: "from-primary/20 to-primary/5",
+    soft: "bg-primary/10",
   },
 };
 
@@ -370,6 +370,76 @@ export const FOOD_SECTIONS: FoodSection[] = [
                   "Classic Filipino-style pre-fried wheat flour sticks (Rouleau de Farine) in a handy 227g portion for quick family lunches and dinners. Absorbs savoury chicken or pork stock swiftly while delivering a springy, pleasant chew.",
                 cookingTips:
                   "Sauté garlic, onions, pork or chicken strips, shrimp, and sliced vegetables. Pour in 1.5 cups of broth seasoned with soy sauce and calamansi, bring to a boil, then add the flour sticks and simmer until the liquid is fully absorbed.",
+              },
+              {
+                slug: "pancit-hab-hab-lucban-miki-500g",
+                name: "Pancit Hab-Hab (Lucban Miki)",
+                brand: "Center Miki Factory (Old Center Panciteria - Lucban Miki Since 1937)",
+                category: "Cooking Noodles",
+                size: "500g (17.637 oz)",
+                origin: "Product of Lucban, Quezon, Philippines",
+                image:
+                  "https://vibe.filesafe.space/1792247333609381621/attachments/e54b37f2-6f09-48d9-b457-95310a887568.png",
+                description:
+                  "The original and famous Pancit Hab-hab dried miki noodles from Lucban, Quezon, produced by the historic Center Miki Factory established in 1937. Uniquely crafted to be eaten traditionally off a fresh banana leaf without utensils (hab-hab style) with a splash of spiced coconut vinegar.",
+                cookingTips:
+                  "Sauté pork belly, chayote, carrots, and bok choy with broth and soy sauce. Simmer the miki noodles directly in the savoury broth until tender and moist. Serve hot on a banana leaf and drizzle with spiced vinegar before eating.",
+              },
+              {
+                slug: "hobe-special-quick-cook-bihon-454g",
+                name: "Hobe Special Quick Cook Bihon",
+                brand: "Hobe (Every Mother's Choice)",
+                category: "Cooking Noodles",
+                size: "454g (16 oz / 1 lb)",
+                origin: "Product of the Philippines · Halal & FDA Registered",
+                image:
+                  "https://vibe.filesafe.space/1792247333609381621/attachments/3c4f396d-d2f9-41a9-883b-96b3cf7ab512.png",
+                description:
+                  "Premium cornstarch bihon sticks (nouilles de fécule de maïs) ready in less than 5 minutes. The gold standard for authentic Filipino Pancit Bihon Guisado. Translucent, fine, and firm noodles that absorb flavourful chicken or pork stock effortlessly without getting mushy.",
+                cookingTips:
+                  "Quick-cooking formula requires no pre-soaking. Simply submerge directly into your boiling seasoned meat and vegetable broth for 3-5 minutes, tossing continuously until the noodles absorb all the sauce and turn soft and glossy.",
+              },
+              {
+                slug: "delicious-special-odong-noodles-100g",
+                name: "Delicious Special O'dong Noodles",
+                brand: "Delicious (55th Anniversary Celebration · Halal)",
+                category: "Cooking Noodles",
+                size: "Makes 2 Plates · 100g (3.53 oz)",
+                origin: "Product of the Philippines · 100% Imported Wheat",
+                image:
+                  "https://vibe.filesafe.space/1792247333609381621/attachments/b9fd650a-e3c2-4b75-b20a-0419aaf8eee4.png",
+                description:
+                  "Special 1.68mm thick straight yellow wheat noodles, universally beloved across the Visayas and Mindanao for the iconic Sardines with Odong soup. All-natural with no preservatives added, cooking tender in just 3 minutes with a smooth, firm texture that holds up in thick soups.",
+                cookingTips:
+                  "Sauté garlic and onions, pour in canned sardines in tomato sauce with 2 cups of water, bring to a rolling boil, and drop in the O'dong noodles. Cook for 3 minutes until tender, then fold in tinapa or fresh pechay/patola leaves.",
+              },
+              {
+                slug: "super-q-special-palabok-500g",
+                name: "Super Q Special Palabok Cornstarch Noodles",
+                brand: "Super Q (Proudly Philippine Made · Kim Chiu Choice)",
+                category: "Cooking Noodles",
+                size: "500g (17.64 oz) · 10% More Value Pack",
+                origin: "Product of the Philippines",
+                image:
+                  "https://vibe.filesafe.space/1792247333609381621/attachments/eedf4c3a-ca28-4f15-b80f-0f93dadc4cfe.png",
+                description:
+                  "Thick, translucent cornstarch noodles formulated specifically for festive Filipino Pancit Palabok and Pancit Luglug. Sturdy and chewy noodles designed to hold generous ladles of golden shrimp-annatto sauce, crushed chicharon, flaked tinapa, and hard-boiled eggs.",
+                cookingTips:
+                  "Soak noodles in tap water for 30-40 minutes (or overnight) to soften. Cook in boiling water for 8-10 minutes until tender yet chewy, drain thoroughly, and top generously with warm rich shrimp sauce and traditional toppings.",
+              },
+              {
+                slug: "super-q-golden-bihon-500g",
+                name: "Super Q Golden Bihon Cornstarch Sticks",
+                brand: "Super Q (The Original · 玉米粉)",
+                category: "Cooking Noodles",
+                size: "500g (+5% net wt.)",
+                origin: "Product of the Philippines",
+                image:
+                  "https://vibe.filesafe.space/1792247333609381621/attachments/e00eb969-e7bd-4329-981f-c409c96c849c.png",
+                description:
+                  "The classic Filipino premium cornstarch noodle sticks known and trusted by home cooks and caterers nationwide. Bright golden bihon strands that yield a delicate, springy texture for everyday Pancit Bihon Guisado or mixed Bam-I (Bihon-Canton) fiesta platters.",
+                cookingTips:
+                  "Rinse briefly in water, then add directly to your simmering wok of seasoned chicken/pork broth and vegetables. Toss gently for 4-6 minutes until liquid is fully absorbed and noodles are soft and flavourful.",
               },
             ],
           },

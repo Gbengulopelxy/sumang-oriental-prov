@@ -80,9 +80,7 @@ function ContactPage() {
   return (
     <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 lg:px-8">
       <div className="max-w-2xl">
-        <p className="text-sm font-semibold uppercase tracking-wide text-terracotta">
-          Get in touch
-        </p>
+        <p className="text-sm font-semibold uppercase tracking-wide text-primary">Get in touch</p>
         <h1 className="mt-2 text-3xl font-semibold text-foreground sm:text-4xl">
           Let's get your order sorted
         </h1>
@@ -229,7 +227,7 @@ function ContactPage() {
 
           <div className="rounded-xl border border-border/70 bg-secondary/40 p-5">
             <div className="flex items-center gap-3">
-              <MapPin className="h-5 w-5 text-terracotta" />
+              <MapPin className="h-5 w-5 text-primary" />
               <p className="text-sm font-semibold text-foreground">Visit us</p>
             </div>
             <a
