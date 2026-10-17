@@ -343,6 +343,42 @@ function CategoryExplorer() {
               </button>
             </div>
 
+            {/* Sub-category cards (e.g. Filipino "Cooking noodles", "Jars") */}
+            {country?.subCategories && country.subCategories.length > 0 && (
+              <div className="mb-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+                {country.subCategories.map((sc) => (
+                  <Link
+                    key={sc.slug}
+                    to="/products"
+                    search={{ section: section.slug, country: country.slug, sub: sc.slug }}
+                    className={
+                      "group flex flex-col rounded-2xl border border-border/70 bg-card p-5 text-left shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md focus:outline-none focus-visible:ring-2 " +
+                      ACCENT_CLASSES[section.accent].ring
+                    }
+                  >
+                    <span
+                      className={
+                        "inline-flex w-fit rounded-full px-2.5 py-0.5 text-xs font-semibold " +
+                        ACCENT_CLASSES[section.accent].badge
+                      }
+                    >
+                      {sc.name}
+                    </span>
+                    {sc.blurb && <p className="mt-3 text-sm text-muted-foreground">{sc.blurb}</p>}
+                    <span className="mt-4 inline-flex items-center gap-1 text-xs font-medium text-muted-foreground">
+                      <span className={"h-1.5 w-1.5 rounded-full " + accentDot(section.accent)} />
+                      {sc.products?.length ?? 0} product
+                      {(sc.products?.length ?? 0) === 1 ? "" : "s"}
+                    </span>
+                    <span className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-terracotta">
+                      View products{" "}
+                      <ChevronRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+                    </span>
+                  </Link>
+                ))}
+              </div>
+            )}
+
             <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
               {(country ? country.items : (section.items ?? [])).map((item) => (
                 <div

@@ -47,7 +47,7 @@ export function ProductSearch({ className = "" }: { className?: string }) {
     if (!r) return;
     navigate({
       to: "/products",
-      search: { section: r.sectionSlug, country: r.countrySlug, focus: r.itemSlug },
+      search: { section: r.sectionSlug, country: r.countrySlug, sub: r.subSlug, focus: r.itemSlug },
     });
   };
 
@@ -114,7 +114,12 @@ export function ProductSearch({ className = "" }: { className?: string }) {
             >
               <Link
                 to="/products"
-                search={{ section: r.sectionSlug, country: r.countrySlug, focus: r.itemSlug }}
+                search={{
+                  section: r.sectionSlug,
+                  country: r.countrySlug,
+                  sub: r.subSlug,
+                  focus: r.itemSlug,
+                }}
                 onMouseEnter={() => setActive(i)}
                 className={
                   "flex items-center gap-3 px-3.5 py-2.5 text-sm transition-colors " +

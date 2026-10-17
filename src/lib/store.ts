@@ -66,13 +66,34 @@ export const ACCENT_CLASSES: Record<
   },
 };
 
-/** A country (or cuisine) with its flag emoji and a sample catalogue. */
+/** A sellable product: name, a short description, an optional photo, and
+ *  the WhatsApp order message is generated from the name. */
+export interface Product {
+  slug: string;
+  name: string;
+  description: string;
+  /** Cloud-storage URL for the product photo. */
+  image?: string;
+}
+
+/** A sub-category within a country (e.g. Filipino "Cooking noodles").
+ *  Countries without sub-categories keep their flat `items` list instead. */
+export interface SubCategory {
+  slug: string;
+  name: string;
+  blurb?: string;
+  products?: Product[];
+}
+
+/** A country (or cuisine) with its flag emoji and a sample catalogue.
+ *  `items` is the flat list; `subCategories` is the structured drill-down. */
 export interface Country {
   slug: string;
   name: string;
   flag: string;
   blurb: string;
   items: string[];
+  subCategories?: SubCategory[];
 }
 
 /** A top-level food section. African & Asian food are organised by country;
@@ -207,6 +228,29 @@ export const FOOD_SECTIONS: FoodSection[] = [
           "Tuyo (dried fish)",
           "Cane vinegar (sukang)",
         ],
+        subCategories: [
+          {
+            slug: "condiments-and-sauces",
+            name: "Condiments & Sauces",
+            blurb: "Patis, bagoong, vinegars and the bottled sauces that flavour Filipino cooking.",
+          },
+          {
+            slug: "cooking-noodles",
+            name: "Cooking Noodles",
+            blurb:
+              "Pancit canton, bihon, sotanghon and miki — noodles for everyday Filipino dishes.",
+          },
+          {
+            slug: "tins-instant-noodles",
+            name: "TINS Instant Noodles",
+            blurb: "Quick instant noodle packs and cups for a fast Filipino-style meal.",
+          },
+          {
+            slug: "jars",
+            name: "Jars",
+            blurb: "Jams, preserves and jarred Filipino favourites.",
+          },
+        ],
       },
       {
         slug: "india",
@@ -318,11 +362,14 @@ export interface SearchEntry {
   sectionName: string;
   countrySlug?: string;
   countryName?: string;
+  subSlug?: string;
+  subName?: string;
   flag?: string;
   accent: Accent;
 }
 
-/** Flatten every section/country item into one searchable list for the home + products search. */
+/** Flatten every section/country item into one searchable list for the home + products search.
+ *  Includes both the flat `items` lists and any sub-category `products`. */
 export function buildSearchIndex(): SearchEntry[] {
   const entries: SearchEntry[] = [];
   for (const section of FOOD_SECTIONS) {
@@ -340,6 +387,22 @@ export function buildSearchIndex(): SearchEntry[] {
             accent: section.accent,
           });
         }
+        for (const sub of country.subCategories ?? []) {
+          for (const product of sub.products ?? []) {
+            entries.push({
+              item: product.name,
+              itemSlug: product.slug,
+              sectionSlug: section.slug,
+              sectionName: section.name,
+              countrySlug: country.slug,
+              countryName: country.name,
+              subSlug: sub.slug,
+              subName: sub.name,
+              flag: country.flag,
+              accent: section.accent,
+            });
+          }
+        }
       }
     } else if (section.items) {
       for (const item of section.items) {
@@ -354,4 +417,15 @@ export function buildSearchIndex(): SearchEntry[] {
     }
   }
   return entries;
+}
+
+/** Find a sub-category by section + country + sub slug. */
+export function findSubCategory(
+  sectionSlug: string,
+  countrySlug: string,
+  subSlug: string,
+): SubCategory | undefined {
+  const section = FOOD_SECTIONS.find((s) => s.slug === sectionSlug);
+  const country = section?.countries?.find((c) => c.slug === countrySlug);
+  return country?.subCategories?.find((s) => s.slug === subSlug);
 }

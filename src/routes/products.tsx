@@ -3,11 +3,20 @@ import { useEffect } from "react";
 import { z } from "zod";
 import { ArrowLeft, ChevronRight, MessageCircle } from "lucide-react";
 import { ProductSearch } from "@/components/product-search";
-import { ACCENT_CLASSES, FOOD_SECTIONS, slugify, whatsappLink, type Accent } from "@/lib/store";
+import {
+  ACCENT_CLASSES,
+  FOOD_SECTIONS,
+  slugify,
+  whatsappLink,
+  type Accent,
+  type Product,
+  type SubCategory,
+} from "@/lib/store";
 
 const searchSchema = z.object({
   section: z.string().optional(),
   country: z.string().optional(),
+  sub: z.string().optional(),
   focus: z.string().optional(),
 });
 
@@ -42,25 +51,39 @@ function accentSoft(accent: Accent) {
 }
 
 function ProductsPage() {
-  const { section: sectionSlug, country: countrySlug, focus } = Route.useSearch();
+  const { section: sectionSlug, country: countrySlug, sub: subSlug, focus } = Route.useSearch();
   const navigate = useNavigate({ from: "/products" });
 
   const section = FOOD_SECTIONS.find((s) => s.slug === sectionSlug) ?? null;
   const country = section?.countries?.find((c) => c.slug === countrySlug) ?? null;
+  const sub = country?.subCategories?.find((s) => s.slug === subSlug) ?? null;
 
   const goSection = (slug: string) =>
-    navigate({ to: "/products", search: { section: slug, country: undefined, focus: undefined } });
+    navigate({
+      to: "/products",
+      search: { section: slug, country: undefined, sub: undefined, focus: undefined },
+    });
   const goCountry = (slug: string) =>
-    navigate({ to: "/products", search: (prev) => ({ ...prev, country: slug, focus: undefined }) });
+    navigate({
+      to: "/products",
+      search: (prev) => ({ ...prev, country: slug, sub: undefined, focus: undefined }),
+    });
+  const goSub = (slug: string) =>
+    navigate({ to: "/products", search: (prev) => ({ ...prev, sub: slug, focus: undefined }) });
   const backToSection = () =>
     navigate({
       to: "/products",
-      search: (prev) => ({ ...prev, country: undefined, focus: undefined }),
+      search: (prev) => ({ ...prev, country: undefined, sub: undefined, focus: undefined }),
+    });
+  const backToCountry = () =>
+    navigate({
+      to: "/products",
+      search: (prev) => ({ ...prev, sub: undefined, focus: undefined }),
     });
   const reset = () =>
     navigate({
       to: "/products",
-      search: { section: undefined, country: undefined, focus: undefined },
+      search: { section: undefined, country: undefined, sub: undefined, focus: undefined },
     });
 
   // When a search deep-link carries ?focus=…, scroll that item into view + highlight it.
@@ -68,7 +91,7 @@ function ProductsPage() {
     if (!focus) return;
     const el = document.getElementById(focus);
     if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
-  }, [focus, sectionSlug, countrySlug]);
+  }, [focus, sectionSlug, countrySlug, subSlug]);
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 lg:px-8">
@@ -124,9 +147,24 @@ function ProductsPage() {
         {country && (
           <>
             <ChevronRight className="h-4 w-4 opacity-60" />
-            <span className="rounded-md px-2 py-1 font-semibold text-foreground">
+            <button
+              type="button"
+              onClick={backToCountry}
+              className={
+                "rounded-md px-2 py-1 transition-colors " +
+                (subSlug === undefined
+                  ? "font-semibold text-foreground"
+                  : "hover:bg-secondary hover:text-foreground")
+              }
+            >
               {country.name}
-            </span>
+            </button>
+          </>
+        )}
+        {sub && (
+          <>
+            <ChevronRight className="h-4 w-4 opacity-60" />
+            <span className="rounded-md px-2 py-1 font-semibold text-foreground">{sub.name}</span>
           </>
         )}
       </nav>
@@ -248,16 +286,96 @@ function ProductsPage() {
         </div>
       )}
 
-      {/* Country catalogue (or flat catalogue for spices) */}
-      {section && ((section.countries && country) || !section.countries) && (
-        <div className="mt-8">
-          <Catalogue
+      {/* Country — sub-categories + flat catalogue */}
+      {section && section.countries && country && !sub && (
+        <div className="mt-8 space-y-10">
+          <div>
+            <div className="mb-6 flex items-end justify-between gap-4">
+              <div>
+                <h2 className="text-2xl font-semibold text-foreground">
+                  {country.flag} {country.name} food
+                </h2>
+                <p className="mt-1 text-sm text-muted-foreground">{country.blurb}</p>
+              </div>
+              <button
+                type="button"
+                onClick={backToSection}
+                className="inline-flex shrink-0 items-center gap-1 text-sm font-medium text-muted-foreground hover:text-foreground"
+              >
+                <ArrowLeft className="h-4 w-4" /> Back
+              </button>
+            </div>
+
+            {country.subCategories && country.subCategories.length > 0 ? (
+              <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+                {country.subCategories.map((sc) => (
+                  <button
+                    key={sc.slug}
+                    type="button"
+                    onClick={() => goSub(sc.slug)}
+                    className={
+                      "group flex flex-col rounded-2xl border border-border/70 bg-card p-5 text-left shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md focus:outline-none focus-visible:ring-2 " +
+                      ACCENT_CLASSES[section.accent].ring
+                    }
+                  >
+                    <span
+                      className={
+                        "inline-flex w-fit rounded-full px-2.5 py-0.5 text-xs font-semibold " +
+                        ACCENT_CLASSES[section.accent].badge
+                      }
+                    >
+                      {sc.name}
+                    </span>
+                    {sc.blurb && <p className="mt-3 text-sm text-muted-foreground">{sc.blurb}</p>}
+                    <span className="mt-4 inline-flex items-center gap-1 text-xs font-medium text-muted-foreground">
+                      <span className={"h-1.5 w-1.5 rounded-full " + accentDot(section.accent)} />
+                      {sc.products?.length ?? 0} product
+                      {(sc.products?.length ?? 0) === 1 ? "" : "s"}
+                    </span>
+                    <span className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-terracotta">
+                      View products{" "}
+                      <ChevronRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+                    </span>
+                  </button>
+                ))}
+              </div>
+            ) : (
+              <p className="text-sm text-muted-foreground">
+                More products coming soon — ask us about anything you need in the meantime.
+              </p>
+            )}
+          </div>
+
+          {/* Flat catalogue — common items (also keeps search deep-link focus working) */}
+          <FlatCatalogue
             accent={section.accent}
-            title={country ? `${country.flag}  ${country.name} food` : section.name}
-            blurb={country ? country.blurb : section.blurb}
-            items={country ? country.items : (section.items ?? [])}
-            whatsappLabel={country ? `${country.name} food` : section.name}
-            onBack={() => (country ? backToSection() : reset())}
+            title={`Common ${country.name} ingredients`}
+            items={country.items}
+            onBack={backToSection}
+            focus={focus}
+          />
+        </div>
+      )}
+
+      {/* Sub-category — product cards */}
+      {section && country && sub && (
+        <SubCategoryProducts
+          accent={section.accent}
+          sub={sub}
+          countryName={country.name}
+          focus={focus}
+          onBack={backToCountry}
+        />
+      )}
+
+      {/* Flat catalogue for sections without countries (spices) */}
+      {section && !section.countries && (
+        <div className="mt-8">
+          <FlatCatalogue
+            accent={section.accent}
+            title={section.name}
+            items={section.items ?? []}
+            onBack={reset}
             focus={focus}
           />
         </div>
@@ -285,20 +403,16 @@ function ProductsPage() {
   );
 }
 
-function Catalogue({
+function FlatCatalogue({
   accent,
   title,
-  blurb,
   items,
-  whatsappLabel,
   onBack,
   focus,
 }: {
   accent: Accent;
   title: string;
-  blurb: string;
   items: string[];
-  whatsappLabel: string;
   onBack: () => void;
   focus: string | undefined;
 }) {
@@ -306,8 +420,11 @@ function Catalogue({
     <div className="rounded-2xl border border-border/70 bg-card p-6 shadow-sm sm:p-8">
       <div className="flex items-start justify-between gap-4">
         <div>
-          <h2 className="text-2xl font-semibold text-foreground">{title}</h2>
-          <p className="mt-1 max-w-xl text-sm text-muted-foreground">{blurb}</p>
+          <h2 className="text-xl font-semibold text-foreground sm:text-2xl">{title}</h2>
+          <p className="mt-1 max-w-xl text-sm text-muted-foreground">
+            An overview of what we typically stock — search above or ask if you need something
+            specific.
+          </p>
         </div>
         <button
           type="button"
@@ -339,15 +456,122 @@ function Catalogue({
           );
         })}
       </div>
+    </div>
+  );
+}
 
-      <a
-        href={whatsappLink(`Hello Sumang, I'd like to ask about ${whatsappLabel}.`)}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="mt-7 inline-flex items-center gap-2 rounded-md bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90"
-      >
-        <MessageCircle className="h-4 w-4" /> Ask about {whatsappLabel} on WhatsApp
-      </a>
+function SubCategoryProducts({
+  accent,
+  sub,
+  countryName,
+  focus,
+  onBack,
+}: {
+  accent: Accent;
+  sub: SubCategory;
+  countryName: string;
+  focus: string | undefined;
+  onBack: () => void;
+}) {
+  const products = sub.products ?? [];
+  return (
+    <div className="mt-8">
+      <div className="mb-6 flex items-end justify-between gap-4">
+        <div>
+          <h2 className="text-2xl font-semibold text-foreground">{sub.name}</h2>
+          {sub.blurb && <p className="mt-1 max-w-xl text-sm text-muted-foreground">{sub.blurb}</p>}
+        </div>
+        <button
+          type="button"
+          onClick={onBack}
+          className="inline-flex shrink-0 items-center gap-1 text-sm font-medium text-muted-foreground hover:text-foreground"
+        >
+          <ArrowLeft className="h-4 w-4" /> Back
+        </button>
+      </div>
+
+      {products.length === 0 ? (
+        <div className="rounded-2xl border border-dashed border-border/70 bg-secondary/30 p-10 text-center">
+          <p className="text-sm font-medium text-foreground">Products coming soon</p>
+          <p className="mx-auto mt-2 max-w-md text-sm text-muted-foreground">
+            We're adding {sub.name.toLowerCase()} from {countryName} to the catalogue. In the
+            meantime, ask us about what you need.
+          </p>
+          <a
+            href={whatsappLink(`Hello Sumang, I'd like to ask about ${sub.name}.`)}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-5 inline-flex items-center gap-2 rounded-md bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90"
+          >
+            <MessageCircle className="h-4 w-4" /> Ask about {sub.name} on WhatsApp
+          </a>
+        </div>
+      ) : (
+        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {products.map((p) => (
+            <ProductCard
+              key={p.slug}
+              product={p}
+              accent={accent}
+              focus={focus}
+              subName={sub.name}
+            />
+          ))}
+        </div>
+      )}
+    </div>
+  );
+}
+
+function ProductCard({
+  product,
+  accent,
+  focus,
+  subName,
+}: {
+  product: Product;
+  accent: Accent;
+  focus: string | undefined;
+  subName: string;
+}) {
+  const isFocus = focus ? product.slug === focus : false;
+  return (
+    <div
+      id={product.slug}
+      className={
+        "flex flex-col overflow-hidden rounded-2xl border bg-card shadow-sm transition-all " +
+        (isFocus
+          ? "border-primary ring-2 " + ACCENT_CLASSES[accent].ring
+          : "border-border/70 hover:-translate-y-0.5 hover:shadow-md")
+      }
+    >
+      <div className="relative aspect-[4/3] w-full overflow-hidden bg-secondary/40">
+        {product.image ? (
+          <img
+            src={product.image}
+            alt={product.name}
+            loading="lazy"
+            className="h-full w-full object-cover"
+          />
+        ) : (
+          <div className="grid h-full w-full place-items-center bg-secondary/40">
+            <span className="text-sm text-muted-foreground">Photo coming soon</span>
+          </div>
+        )}
+      </div>
+      <div className="flex flex-1 flex-col p-5">
+        <h3 className="text-base font-semibold text-foreground">{product.name}</h3>
+        <p className="mt-2 flex-1 text-sm text-muted-foreground">{product.description}</p>
+        <a
+          href={whatsappLink(`Hello Sumang, I'd like to order ${product.name}.`)}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-5 inline-flex items-center justify-center gap-2 rounded-md bg-primary px-4 py-2.5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90"
+        >
+          <MessageCircle className="h-4 w-4" /> Order on WhatsApp
+        </a>
+        <p className="mt-2 text-center text-xs text-muted-foreground">{subName}</p>
+      </div>
     </div>
   );
 }
