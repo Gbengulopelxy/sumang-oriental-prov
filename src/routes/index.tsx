@@ -54,7 +54,10 @@ function Index() {
             src={heroImg}
             alt="Shelves of Asian and African food inside Sumang Oriental Store"
             className="h-full w-full object-cover"
-            loading="eager"
+            width={1376}
+            height={768}
+            fetchPriority="high"
+            decoding="async"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-coffee/80 via-coffee/55 to-coffee/10" />
         </div>

@@ -552,8 +552,11 @@ function ProductCard({
           <img
             src={product.image}
             alt={product.name}
-            loading="eager"
+            width={720}
+            height={720}
+            loading="lazy"
             decoding="async"
+            fetchPriority="low"
             onError={() => setImgOk(false)}
             className="h-full w-full object-contain p-3 transition-transform hover:scale-105"
           />
