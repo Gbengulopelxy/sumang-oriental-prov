@@ -273,6 +273,20 @@ export const FOOD_SECTIONS: FoodSection[] = [
                 cookingTips:
                   "For classic Chicken Mami, simmer noodles in boiling chicken broth for 3–4 minutes. Serve topped with shredded chicken, boiled egg, toasted garlic flakes, and chopped spring onions.",
               },
+              {
+                slug: "fiesta-pinoy-miki-dried-noodles-250g",
+                name: "Fiesta Pinoy Miki Dried Noodles",
+                brand: "Fiesta Pinoy",
+                category: "Cooking Noodles",
+                size: "250g (8.8 oz)",
+                origin: "Product of the Philippines",
+                image:
+                  "https://vibe.filesafe.space/1792247333609381621/attachments/6011f06a-35d4-4c72-b549-c09ac958c970.png",
+                description:
+                  "Traditional Filipino round yellow wheat miki noodles, ideal for classic Pancit Miki Guisado stir-fries and hearty noodle soups. Holds its firm, chewy texture excellently when simmered in savoury broths or tossed with meats and crisp vegetables.",
+                cookingTips:
+                  "For Pancit Miki stir-fry: parboil for 2–3 minutes (or add directly to simmering seasoned broth) until tender, then toss with sautéed garlic, onions, pork or chicken, cabbage, carrots, soy sauce, and calamansi.",
+              },
             ],
           },
           {
