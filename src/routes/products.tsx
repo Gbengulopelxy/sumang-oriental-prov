@@ -1,5 +1,5 @@
 import { createFileRoute, useNavigate } from "@tanstack/react-router";
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { z } from "zod";
 import { ArrowLeft, ChevronRight, MessageCircle } from "lucide-react";
 import { ProductSearch } from "@/components/product-search";
@@ -535,6 +535,8 @@ function ProductCard({
   subName: string;
 }) {
   const isFocus = focus ? product.slug === focus : false;
+  const [imgOk, setImgOk] = useState(true);
+  const showImg = Boolean(product.image) && imgOk;
   return (
     <div
       id={product.slug}
@@ -546,11 +548,13 @@ function ProductCard({
       }
     >
       <div className="relative aspect-square w-full overflow-hidden bg-secondary/30">
-        {product.image ? (
+        {showImg ? (
           <img
             src={product.image}
             alt={product.name}
-            loading="lazy"
+            loading="eager"
+            decoding="async"
+            onError={() => setImgOk(false)}
             className="h-full w-full object-contain p-3 transition-transform hover:scale-105"
           />
         ) : (
