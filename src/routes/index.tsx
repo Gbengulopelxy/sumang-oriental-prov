@@ -10,6 +10,7 @@ import {
   ArrowLeft,
 } from "lucide-react";
 import { STORE, FOOD_SECTIONS, ACCENT_CLASSES, whatsappLink, type Accent } from "@/lib/store";
+import { ProductSearch } from "@/components/product-search";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -92,6 +93,17 @@ function Index() {
               >
                 Contact form <ArrowRight className="h-4 w-4" />
               </Link>
+            </div>
+
+            <div className="mt-10 max-w-2xl">
+              <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-cream/70">
+                Search our shelves
+              </p>
+              <ProductSearch />
+              <p className="mt-2 text-xs text-cream/55">
+                Type a product — egusi, gochujang, basmati — and tap a result to jump straight to
+                it.
+              </p>
             </div>
           </div>
         </div>

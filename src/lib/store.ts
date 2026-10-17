@@ -301,3 +301,57 @@ export function totalItems(section: FoodSection): number {
   }
   return section.items?.length ?? 0;
 }
+
+/** Normalise a label into a URL-safe slug (used for deep-linking + scroll targets). */
+export function slugify(text: string): string {
+  return text
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+}
+
+/** A single searchable product tied back to its section (and country, if any). */
+export interface SearchEntry {
+  item: string;
+  itemSlug: string;
+  sectionSlug: string;
+  sectionName: string;
+  countrySlug?: string;
+  countryName?: string;
+  flag?: string;
+  accent: Accent;
+}
+
+/** Flatten every section/country item into one searchable list for the home + products search. */
+export function buildSearchIndex(): SearchEntry[] {
+  const entries: SearchEntry[] = [];
+  for (const section of FOOD_SECTIONS) {
+    if (section.countries) {
+      for (const country of section.countries) {
+        for (const item of country.items) {
+          entries.push({
+            item,
+            itemSlug: slugify(item),
+            sectionSlug: section.slug,
+            sectionName: section.name,
+            countrySlug: country.slug,
+            countryName: country.name,
+            flag: country.flag,
+            accent: section.accent,
+          });
+        }
+      }
+    } else if (section.items) {
+      for (const item of section.items) {
+        entries.push({
+          item,
+          itemSlug: slugify(item),
+          sectionSlug: section.slug,
+          sectionName: section.name,
+          accent: section.accent,
+        });
+      }
+    }
+  }
+  return entries;
+}

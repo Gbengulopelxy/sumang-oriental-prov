@@ -1,9 +1,18 @@
-import { createFileRoute } from "@tanstack/react-router";
-import { useState } from "react";
+import { createFileRoute, useNavigate } from "@tanstack/react-router";
+import { useEffect } from "react";
+import { z } from "zod";
 import { ArrowLeft, ChevronRight, MessageCircle } from "lucide-react";
-import { FOOD_SECTIONS, ACCENT_CLASSES, totalItems, whatsappLink, type Accent } from "@/lib/store";
+import { ProductSearch } from "@/components/product-search";
+import { ACCENT_CLASSES, FOOD_SECTIONS, slugify, whatsappLink, type Accent } from "@/lib/store";
+
+const searchSchema = z.object({
+  section: z.string().optional(),
+  country: z.string().optional(),
+  focus: z.string().optional(),
+});
 
 export const Route = createFileRoute("/products")({
+  validateSearch: (search) => searchSchema.parse(search),
   head: () => ({
     meta: [
       { title: "Products — Sumang Oriental Store" },
@@ -18,47 +27,67 @@ export const Route = createFileRoute("/products")({
         content:
           "Browse Asian and African food by country, plus spices and seasonings. Order by WhatsApp, phone or our contact form.",
       },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: ProductsPage,
 });
 
 function accentDot(accent: Accent) {
-  const a = ACCENT_CLASSES[accent];
-  return a.dot;
-}
-function accentBadge(accent: Accent) {
-  return ACCENT_CLASSES[accent].badge;
+  return ACCENT_CLASSES[accent].dot;
 }
 function accentSoft(accent: Accent) {
   return ACCENT_CLASSES[accent].soft;
 }
 
 function ProductsPage() {
-  const [sectionSlug, setSectionSlug] = useState<string | null>(null);
-  const [countrySlug, setCountrySlug] = useState<string | null>(null);
+  const { section: sectionSlug, country: countrySlug, focus } = Route.useSearch();
+  const navigate = useNavigate({ from: "/products" });
 
   const section = FOOD_SECTIONS.find((s) => s.slug === sectionSlug) ?? null;
   const country = section?.countries?.find((c) => c.slug === countrySlug) ?? null;
 
-  const reset = () => {
-    setSectionSlug(null);
-    setCountrySlug(null);
-  };
+  const goSection = (slug: string) =>
+    navigate({ to: "/products", search: { section: slug, country: undefined, focus: undefined } });
+  const goCountry = (slug: string) =>
+    navigate({ to: "/products", search: (prev) => ({ ...prev, country: slug, focus: undefined }) });
+  const backToSection = () =>
+    navigate({
+      to: "/products",
+      search: (prev) => ({ ...prev, country: undefined, focus: undefined }),
+    });
+  const reset = () =>
+    navigate({
+      to: "/products",
+      search: { section: undefined, country: undefined, focus: undefined },
+    });
+
+  // When a search deep-link carries ?focus=…, scroll that item into view + highlight it.
+  useEffect(() => {
+    if (!focus) return;
+    const el = document.getElementById(focus);
+    if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
+  }, [focus, sectionSlug, countrySlug]);
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 lg:px-8">
-      {/* Heading + breadcrumb */}
+      {/* Heading */}
       <div className="max-w-2xl">
         <p className="text-sm font-semibold uppercase tracking-wide text-terracotta">Our range</p>
         <h1 className="mt-2 text-3xl font-semibold text-foreground sm:text-4xl">
           Asian &amp; African food, by country
         </h1>
         <p className="mt-4 text-muted-foreground">
-          Start with a food section, then tap a country to see its catalogue. This is an overview,
-          not a full inventory — what's on the shelves changes regularly. After something specific?
-          Just ask and we'll do our best to get it in for you.
+          Start with a food section, then tap a country to see its catalogue — or search the whole
+          range below. This is an overview, not a full inventory, so if you can't see what you need
+          just ask and we'll do our best to get it in for you.
         </p>
+      </div>
+
+      {/* Search */}
+      <div className="mt-8 max-w-2xl">
+        <ProductSearch />
       </div>
 
       {/* Breadcrumb */}
@@ -68,7 +97,7 @@ function ProductsPage() {
           onClick={reset}
           className={
             "rounded-md px-2 py-1 transition-colors " +
-            (sectionSlug === null
+            (sectionSlug === undefined
               ? "font-semibold text-foreground"
               : "hover:bg-secondary hover:text-foreground")
           }
@@ -80,10 +109,10 @@ function ProductsPage() {
             <ChevronRight className="h-4 w-4 opacity-60" />
             <button
               type="button"
-              onClick={() => setCountrySlug(null)}
+              onClick={backToSection}
               className={
                 "rounded-md px-2 py-1 transition-colors " +
-                (countrySlug === null
+                (countrySlug === undefined
                   ? "font-semibold text-foreground"
                   : "hover:bg-secondary hover:text-foreground")
               }
@@ -102,7 +131,7 @@ function ProductsPage() {
         )}
       </nav>
 
-      {/* Root view — pick a food section */}
+      {/* Root — pick a food section */}
       {!section && (
         <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {FOOD_SECTIONS.map((s) => {
@@ -111,7 +140,7 @@ function ProductsPage() {
               <button
                 key={s.slug}
                 type="button"
-                onClick={() => setSectionSlug(s.slug)}
+                onClick={() => goSection(s.slug)}
                 className={
                   "group relative overflow-hidden rounded-2xl border border-border/70 bg-card p-6 text-left shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md focus:outline-none focus-visible:ring-2 " +
                   a.ring
@@ -172,7 +201,7 @@ function ProductsPage() {
         </div>
       )}
 
-      {/* Section view — country grid (for African / Asian food) */}
+      {/* Section — country grid (African / Asian food) */}
       {section && section.countries && !country && (
         <div className="mt-8">
           <div className="mb-6 flex items-end justify-between gap-4">
@@ -194,7 +223,7 @@ function ProductsPage() {
               <button
                 key={c.slug}
                 type="button"
-                onClick={() => setCountrySlug(c.slug)}
+                onClick={() => goCountry(c.slug)}
                 className={
                   "group flex flex-col rounded-2xl border border-border/70 bg-card p-5 text-left shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md focus:outline-none focus-visible:ring-2 " +
                   ACCENT_CLASSES[section.accent].ring
@@ -228,7 +257,8 @@ function ProductsPage() {
             blurb={country ? country.blurb : section.blurb}
             items={country ? country.items : (section.items ?? [])}
             whatsappLabel={country ? `${country.name} food` : section.name}
-            onBack={() => (country ? setCountrySlug(null) : reset())}
+            onBack={() => (country ? backToSection() : reset())}
+            focus={focus}
           />
         </div>
       )}
@@ -262,6 +292,7 @@ function Catalogue({
   items,
   whatsappLabel,
   onBack,
+  focus,
 }: {
   accent: Accent;
   title: string;
@@ -269,6 +300,7 @@ function Catalogue({
   items: string[];
   whatsappLabel: string;
   onBack: () => void;
+  focus: string | undefined;
 }) {
   return (
     <div className="rounded-2xl border border-border/70 bg-card p-6 shadow-sm sm:p-8">
@@ -287,18 +319,25 @@ function Catalogue({
       </div>
 
       <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-        {items.map((item) => (
-          <div
-            key={item}
-            className={
-              "flex items-center gap-2.5 rounded-lg border border-border/60 bg-background/60 px-3.5 py-2.5 text-sm text-foreground/90 " +
-              accentSoft(accent)
-            }
-          >
-            <span className={"h-1.5 w-1.5 shrink-0 rounded-full " + accentDot(accent)} />
-            {item}
-          </div>
-        ))}
+        {items.map((item) => {
+          const id = slugify(item);
+          const isFocus = focus ? id === focus : false;
+          return (
+            <div
+              key={item}
+              id={id}
+              className={
+                "flex items-center gap-2.5 rounded-lg border px-3.5 py-3 text-sm text-foreground/90 transition-colors " +
+                (isFocus
+                  ? "border-primary bg-primary/10 ring-2 " + ACCENT_CLASSES[accent].ring
+                  : "border-border/60 bg-background/60 " + accentSoft(accent))
+              }
+            >
+              <span className={"h-1.5 w-1.5 shrink-0 rounded-full " + accentDot(accent)} />
+              {item}
+            </div>
+          );
+        })}
       </div>
 
       <a
