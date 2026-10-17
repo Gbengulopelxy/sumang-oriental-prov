@@ -301,6 +301,76 @@ export const FOOD_SECTIONS: FoodSection[] = [
                 cookingTips:
                   "Cook in rolling boiling salted water for 9-11 minutes. Toss with sweet Filipino-style spaghetti sauce, sliced Filipino red hotdogs, ground pork or beef, and top generously with grated cheddar cheese.",
               },
+              {
+                slug: "buenas-chinese-vermicelli-miswa-227g",
+                name: "Buenas Chinese Vermicelli (Miswa)",
+                brand: "Buenas (Gem Foods International)",
+                category: "Cooking Noodles",
+                size: "227g (8 oz)",
+                origin: "Product of the Philippines",
+                image:
+                  "https://vibe.filesafe.space/1792247333609381621/attachments/71761364-bedd-423b-83e9-0fcf0b2538dc.png",
+                description:
+                  "Fine, delicate wheat flour vermicelli noodles traditionally used in classic Filipino Miswa soups with meatballs (Almondigas), patola (sponge gourd), or sardines. Cooks exceptionally fast, softening in savoury broth to create a hearty, comforting, thick soup.",
+                cookingTips:
+                  "Quick-cooking: add directly to a simmering pan of seasoned soup or boiling broth with sautéed garlic, onions, and meatballs or patola. Cook for just 2-3 minutes until tender and serve immediately.",
+              },
+              {
+                slug: "royal-premium-elbow-macaroni-400g",
+                name: "Royal Premium Elbow Macaroni",
+                brand: "Royal (Over 100 Years of Pasta Perfection)",
+                category: "Cooking Noodles",
+                size: "400g (0.88 lb)",
+                origin: "Product of the Philippines · Halal Certified",
+                image:
+                  "https://vibe.filesafe.space/1792247333609381621/attachments/93b55571-f026-46b7-9dc1-da0a85aedf29.png",
+                description:
+                  "The beloved pantry staple for authentic Filipino Sopas (creamy chicken macaroni soup) and baked macaroni. Made from premium quality semolina wheat with a special formula designed to stay firm even when overcooked (up to 14 minutes), keeping its shape in rich, simmering broths.",
+                cookingTips:
+                  "For classic Chicken Sopas: boil in salted water for 8-10 minutes, or add directly to shredded chicken broth simmered with evaporated milk, hotdogs, carrots, and cabbage.",
+              },
+              {
+                slug: "royal-premium-salad-macaroni-400g",
+                name: "Royal Premium Salad Macaroni",
+                brand: "Royal (Over 100 Years of Pasta Perfection)",
+                category: "Cooking Noodles",
+                size: "400g (0.88 lb)",
+                origin: "Product of the Philippines · Halal Certified",
+                image:
+                  "https://vibe.filesafe.space/1792247333609381621/attachments/36900628-132a-4d71-b3fd-ae41a68b2d54.png",
+                description:
+                  "Specially crafted short-cut macaroni tubes for traditional Filipino Macaroni Salad and Sweet Chicken Macaroni Salad. Stays firm and plump even when overcooked (up to 15 minutes) or chilled in creamy dressings with condensed milk, mayonnaise, pineapple tidbits, raisins, and cheese.",
+                cookingTips:
+                  "Cook in rolling boiling salted water for 9-11 minutes until al dente. Drain thoroughly and let cool completely before tossing with mayonnaise, sweetened condensed milk, fruit cocktail, and shredded chicken or cheese.",
+              },
+              {
+                slug: "buenas-flour-sticks-pancit-kanton-454g",
+                name: "Buenas Flour Sticks Pancit Kanton",
+                brand: "Buenas (Gem Foods International)",
+                category: "Cooking Noodles",
+                size: "Compact Size · 454g (16 oz)",
+                origin: "Product of the Philippines · Export Quality",
+                image:
+                  "https://vibe.filesafe.space/1792247333609381621/attachments/50b2e94e-94ce-4864-95af-31155df012c5.png",
+                description:
+                  "Traditional Philippine wheat flour sticks (Pancit Canton) packed in an eco-friendly compact format with less packaging while maintaining the full 454g portion. Sturdy, golden-fried noodles that soak up garlic, soy sauce, calamansi, and rich stock without becoming mushy.",
+                cookingTips:
+                  "Boil 6 cups of water or seasoned broth. Add the pancit kanton noodles for 1 minute to soften, drain, then toss into your sautéed meat, shrimp, shredded cabbage, carrots, and oyster/soy sauce mixture until sauce is absorbed.",
+              },
+              {
+                slug: "pearl-delight-flour-sticks-pancit-canton-227g",
+                name: "Pearl Delight Flour Sticks Pancit Canton",
+                brand: "Pearl Delight (PearlFoods Int'l)",
+                category: "Cooking Noodles",
+                size: "227g (8 oz)",
+                origin: "Product of the Philippines",
+                image:
+                  "https://vibe.filesafe.space/1792247333609381621/attachments/6fe9701c-1842-49bd-b43f-aa0ba8ce01c5.png",
+                description:
+                  "Classic Filipino-style pre-fried wheat flour sticks (Rouleau de Farine) in a handy 227g portion for quick family lunches and dinners. Absorbs savoury chicken or pork stock swiftly while delivering a springy, pleasant chew.",
+                cookingTips:
+                  "Sauté garlic, onions, pork or chicken strips, shrimp, and sliced vegetables. Pour in 1.5 cups of broth seasoned with soy sauce and calamansi, bring to a boil, then add the flour sticks and simmer until the liquid is fully absorbed.",
+              },
             ],
           },
           {

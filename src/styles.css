@@ -5,7 +5,7 @@
 @custom-variant dark (&:is(.dark *));
 
 /*
- * Sumang Oriental Store — Warm Market design system.
+ * Sumang Oriental Store - Warm Market design system.
  * Terracotta + golden amber on warm cream, with a leaf-green accent.
  * Display: Fraunces. Body: Hanken Grotesk. Loaded via <link> in __root.tsx.
  */
@@ -56,7 +56,7 @@
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-ring: var(--sidebar-ring);
 
-  /* Brand tokens — constant across light/dark */
+  /* Brand tokens - constant across light/dark */
   --color-terracotta: var(--terracotta);
   --color-terracotta-foreground: var(--terracotta-foreground);
   --color-amber: var(--amber);
