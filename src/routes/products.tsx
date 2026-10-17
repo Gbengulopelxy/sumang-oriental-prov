@@ -24,13 +24,13 @@ export const Route = createFileRoute("/products")({
   validateSearch: (search) => searchSchema.parse(search),
   head: () => ({
     meta: [
-      { title: "Products — Sumang Oriental Store" },
+      { title: "Products - Sumang Oriental Store" },
       {
         name: "description",
         content:
-          "Browse Asian and African food by country — Nigerian, Ghanaian, Kenyan, Cameroonian, Filipino, Indian, Korean and Chinese — plus spices and seasonings. Order by WhatsApp or contact form.",
+          "Browse Asian and African food by country - Nigerian, Ghanaian, Kenyan, Cameroonian, Filipino, Indian, Korean and Chinese - plus spices and seasonings. Order by WhatsApp or contact form.",
       },
-      { property: "og:title", content: "Products — Sumang Oriental Store" },
+      { property: "og:title", content: "Products - Sumang Oriental Store" },
       {
         property: "og:description",
         content:
@@ -102,7 +102,7 @@ function ProductsPage() {
           Asian &amp; African food, by country
         </h1>
         <p className="mt-4 text-muted-foreground">
-          Start with a food section, then tap a country to see its catalogue — or search the whole
+          Start with a food section, then tap a country to see its catalogue - or search the whole
           range below. This is an overview, not a full inventory, so if you can't see what you need
           just ask and we'll do our best to get it in for you.
         </p>
@@ -169,7 +169,7 @@ function ProductsPage() {
         )}
       </nav>
 
-      {/* Root — pick a food section */}
+      {/* Root - pick a food section */}
       {!section && (
         <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {FOOD_SECTIONS.map((s) => {
@@ -239,7 +239,7 @@ function ProductsPage() {
         </div>
       )}
 
-      {/* Section — country grid (African / Asian food) */}
+      {/* Section - country grid (African / Asian food) */}
       {section && section.countries && !country && (
         <div className="mt-8">
           <div className="mb-6 flex items-end justify-between gap-4">
@@ -286,7 +286,7 @@ function ProductsPage() {
         </div>
       )}
 
-      {/* Country — sub-categories + flat catalogue */}
+      {/* Country - sub-categories + flat catalogue */}
       {section && section.countries && country && !sub && (
         <div className="mt-8 space-y-10">
           <div>
@@ -341,12 +341,12 @@ function ProductsPage() {
               </div>
             ) : (
               <p className="text-sm text-muted-foreground">
-                More products coming soon — ask us about anything you need in the meantime.
+                More products coming soon - ask us about anything you need in the meantime.
               </p>
             )}
           </div>
 
-          {/* Flat catalogue — common items (also keeps search deep-link focus working) */}
+          {/* Flat catalogue - common items (also keeps search deep-link focus working) */}
           <FlatCatalogue
             accent={section.accent}
             title={`Common ${country.name} ingredients`}
@@ -357,7 +357,7 @@ function ProductsPage() {
         </div>
       )}
 
-      {/* Sub-category — product cards */}
+      {/* Sub-category - product cards */}
       {section && country && sub && (
         <SubCategoryProducts
           accent={section.accent}
@@ -422,7 +422,7 @@ function FlatCatalogue({
         <div>
           <h2 className="text-xl font-semibold text-foreground sm:text-2xl">{title}</h2>
           <p className="mt-1 max-w-xl text-sm text-muted-foreground">
-            An overview of what we typically stock — search above or ask if you need something
+            An overview of what we typically stock - search above or ask if you need something
             specific.
           </p>
         </div>

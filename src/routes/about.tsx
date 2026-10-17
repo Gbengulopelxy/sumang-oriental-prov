@@ -5,17 +5,17 @@ import { STORE, whatsappLink } from "@/lib/store";
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "About — Sumang Oriental Store" },
+      { title: "About - Sumang Oriental Store" },
       {
         name: "description",
         content:
-          "Meet Sumang — the family behind Sumang Oriental Store, a small African and Asian food shop on Wellington Road, Rhyl.",
+          "Meet Sumang - the family behind Sumang Oriental Store, a small African and Asian food shop on Wellington Road, Rhyl.",
       },
-      { property: "og:title", content: "About — Sumang Oriental Store" },
+      { property: "og:title", content: "About - Sumang Oriental Store" },
       {
         property: "og:description",
         content:
-          "Meet Sumang — the family behind Sumang Oriental Store, a small African and Asian food shop on Wellington Road, Rhyl.",
+          "Meet Sumang - the family behind Sumang Oriental Store, a small African and Asian food shop on Wellington Road, Rhyl.",
       },
     ],
   }),
@@ -40,7 +40,7 @@ function AboutPage() {
             <p className="mt-5 text-muted-foreground">
               Sumang Oriental Store is a small, family-run African and Asian food shop on Wellington
               Road. {STORE.ownerName} started the shop to bring the ingredients he grew up with
-              closer to home — the spices, grains, sauces and everyday favourites that can be hard
+              closer to home - the spices, grains, sauces and everyday favourites that can be hard
               to find on the high street.
             </p>
             <p className="mt-4 text-muted-foreground">
@@ -84,7 +84,7 @@ function AboutPage() {
             {
               icon: Store,
               title: "Family-run",
-              body: "You'll deal with the people who own the shop — personal service and honest advice.",
+              body: "You'll deal with the people who own the shop - personal service and honest advice.",
             },
             {
               icon: Truck,

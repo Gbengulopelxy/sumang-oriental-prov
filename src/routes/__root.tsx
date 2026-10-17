@@ -84,14 +84,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         name: "description",
         content:
-          "A family-run African and Asian food shop on Wellington Road, Rhyl — spices, grains, sauces and everyday favourites.",
+          "A family-run African and Asian food shop on Wellington Road, Rhyl - spices, grains, sauces and everyday favourites.",
       },
       { name: "author", content: "Sumang Oriental Store" },
       { property: "og:title", content: "Sumang Oriental Store" },
       {
         property: "og:description",
         content:
-          "A family-run African and Asian food shop on Wellington Road, Rhyl — spices, grains, sauces and everyday favourites.",
+          "A family-run African and Asian food shop on Wellington Road, Rhyl - spices, grains, sauces and everyday favourites.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

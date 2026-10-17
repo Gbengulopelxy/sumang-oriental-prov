@@ -15,7 +15,7 @@ export function SiteFooter() {
             </p>
             <p className="mt-3 max-w-sm text-sm text-cream/70">
               A family-run African and Asian food shop on Wellington Road, Rhyl. Spices, grains,
-              sauces and everyday favourites — order by WhatsApp, phone or our contact form.
+              sauces and everyday favourites - order by WhatsApp, phone or our contact form.
             </p>
             <a
               href={whatsappLink("Hello Sumang, I'd like to ask about your products.")}

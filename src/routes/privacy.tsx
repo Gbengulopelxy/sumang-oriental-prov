@@ -19,13 +19,13 @@ const PRIVACY_POLICY = [
 export const Route = createFileRoute("/privacy")({
   head: () => ({
     meta: [
-      { title: "Privacy Policy — Sumang Oriental Store" },
+      { title: "Privacy Policy - Sumang Oriental Store" },
       {
         name: "description",
         content:
           "How Sumang Oriental Store collects, uses and protects your personal information when you contact us or order through this website.",
       },
-      { property: "og:title", content: "Privacy Policy — Sumang Oriental Store" },
+      { property: "og:title", content: "Privacy Policy - Sumang Oriental Store" },
       {
         property: "og:description",
         content: "How Sumang Oriental Store collects, uses and protects your personal information.",

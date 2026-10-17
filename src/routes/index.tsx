@@ -15,15 +15,15 @@ import { ProductSearch } from "@/components/product-search";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Sumang Oriental Store — Asian & African Food Shop in Rhyl" },
+      { title: "Sumang Oriental Store - Asian & African Food Shop in Rhyl" },
       {
         name: "description",
         content:
-          "Family-run Asian and African food shop on Wellington Road, Rhyl. Nigerian, Ghanaian, Filipino, Indian, Korean and more — order by WhatsApp, phone or our contact form.",
+          "Family-run Asian and African food shop on Wellington Road, Rhyl. Nigerian, Ghanaian, Filipino, Indian, Korean and more - order by WhatsApp, phone or our contact form.",
       },
       {
         property: "og:title",
-        content: "Sumang Oriental Store — Asian & African Food Shop in Rhyl",
+        content: "Sumang Oriental Store - Asian & African Food Shop in Rhyl",
       },
       {
         property: "og:description",
@@ -65,11 +65,11 @@ function Index() {
               {STORE.address.town} · {STORE.address.region}
             </span>
             <h1 className="mt-5 text-4xl font-semibold leading-tight sm:text-5xl lg:text-6xl">
-              Good food from two worlds — Asian &amp; African.
+              Good food from two worlds - Asian &amp; African.
             </h1>
             <p className="mt-5 text-lg text-cream/85">
               Sumang Oriental Store is a family-run shop on Wellington Road, Rhyl, bringing together
-              the flavours of Asia and Africa — from Nigerian staples to Korean pantry and Filipino
+              the flavours of Asia and Africa - from Nigerian staples to Korean pantry and Filipino
               favourites. Tell us what you're after, and we'll get it ready.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
@@ -101,7 +101,7 @@ function Index() {
               </p>
               <ProductSearch />
               <p className="mt-2 text-xs text-cream/55">
-                Type a product — egusi, gochujang, basmati — and tap a result to jump straight to
+                Type a product - egusi, gochujang, basmati - and tap a result to jump straight to
                 it.
               </p>
             </div>
@@ -116,12 +116,12 @@ function Index() {
             {
               icon: MessageCircle,
               title: "Order your way",
-              body: "Message us on WhatsApp, call the shop or use our contact form — whatever's easiest.",
+              body: "Message us on WhatsApp, call the shop or use our contact form - whatever's easiest.",
             },
             {
               icon: Truck,
               title: "Local delivery",
-              body: "Around Rhyl and nearby — ask about delivery with your order and we'll sort it out.",
+              body: "Around Rhyl and nearby - ask about delivery with your order and we'll sort it out.",
             },
             {
               icon: MapPin,
@@ -141,7 +141,7 @@ function Index() {
         </div>
       </section>
 
-      {/* Category explorer — revamp */}
+      {/* Category explorer - revamp */}
       <CategoryExplorer />
 
       {/* CTA band */}
@@ -149,7 +149,7 @@ function Index() {
         <div className="rounded-2xl bg-terracotta px-6 py-10 text-center text-terracotta-foreground sm:px-12">
           <h2 className="text-2xl font-semibold sm:text-3xl">Can't see what you need?</h2>
           <p className="mx-auto mt-3 max-w-xl text-sm text-terracotta-foreground/85">
-            Tell {STORE.ownerName} what you're looking for — we stock more than we list and can
+            Tell {STORE.ownerName} what you're looking for - we stock more than we list and can
             order in most things.
           </p>
           <div className="mt-6 flex flex-wrap justify-center gap-3">
@@ -211,7 +211,7 @@ function CategoryExplorer() {
           </Link>
         </div>
 
-        {/* Root — pick a food section */}
+        {/* Root - pick a food section */}
         {!section && (
           <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {FOOD_SECTIONS.map((s) => {
@@ -275,7 +275,7 @@ function CategoryExplorer() {
           </div>
         )}
 
-        {/* Section — country grid */}
+        {/* Section - country grid */}
         {section && section.countries && !country && (
           <div className="mt-10">
             <div className="mb-6 flex items-end justify-between gap-4">

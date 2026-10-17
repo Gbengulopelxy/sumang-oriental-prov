@@ -77,7 +77,7 @@ export function ProductSearch({ className = "" }: { className?: string }) {
           onChange={(e) => setQuery(e.target.value)}
           onFocus={() => results.length && setOpen(true)}
           onKeyDown={onKey}
-          placeholder="Search products — egusi, gochujang, basmati…"
+          placeholder="Search products - egusi, gochujang, basmati…"
           className="w-full bg-transparent text-sm text-foreground placeholder:text-muted-foreground/70 focus:outline-none"
           aria-label="Search products"
           aria-expanded={open}

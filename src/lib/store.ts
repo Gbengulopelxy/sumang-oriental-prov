@@ -21,7 +21,7 @@ export const STORE = {
   mapsUrl:
     "https://www.google.com/maps/search/?api=1&query=" +
     encodeURIComponent("12 Wellington Road, Rhyl, LL18 1BG"),
-  hoursNote: "Opening hours can change — please call ahead to confirm.",
+  hoursNote: "Opening hours can change - please call ahead to confirm.",
   hours: [
     { day: "Mon – Fri", time: "9:00 – 18:00" },
     { day: "Saturday", time: "9:00 – 19:00" },
@@ -121,18 +121,18 @@ export const FOOD_SECTIONS: FoodSection[] = [
     name: "African Food",
     tagline: "West, Central & East African staples",
     blurb:
-      "Everyday favourites and hard-to-find ingredients from across the continent — tap a country to browse the catalogue.",
+      "Everyday favourites and hard-to-find ingredients from across the continent - tap a country to browse the catalogue.",
     accent: "terracotta",
     countries: [
       {
         slug: "nigeria",
         name: "Nigeria",
         flag: "🇳🇬",
-        blurb: "Pantry staples of West African cooking — soups, swallows and suya.",
+        blurb: "Pantry staples of West African cooking - soups, swallows and suya.",
         items: [
           "Egusi (melon seeds)",
           "Yam flour (elubo / poundo)",
-          "Garri — yellow & white",
+          "Garri - yellow & white",
           "Palm oil",
           "Stockfish (okporoko)",
           "Dried crayfish",
@@ -148,7 +148,7 @@ export const FOOD_SECTIONS: FoodSection[] = [
         slug: "ghana",
         name: "Ghana",
         flag: "🇬🇭",
-        blurb: "Coastal classics — shito, kenkey and jollof.",
+        blurb: "Coastal classics - shito, kenkey and jollof.",
         items: [
           "Shito (pepper sauce)",
           "Groundnut paste",
@@ -168,7 +168,7 @@ export const FOOD_SECTIONS: FoodSection[] = [
         slug: "kenya",
         name: "Kenya",
         flag: "🇰🇪",
-        blurb: "East African favourites — ugali, irio and nyama choma.",
+        blurb: "East African favourites - ugali, irio and nyama choma.",
         items: [
           "Maize meal (ugali flour)",
           "Sukuma wiki (dried greens)",
@@ -188,7 +188,7 @@ export const FOOD_SECTIONS: FoodSection[] = [
         slug: "cameroon",
         name: "Cameroon",
         flag: "🇨🇲",
-        blurb: "Central African heat — ndolé, eru and mbongo.",
+        blurb: "Central African heat - ndolé, eru and mbongo.",
         items: [
           "Ndolé leaves",
           "Eru (wild leaves)",
@@ -211,14 +211,14 @@ export const FOOD_SECTIONS: FoodSection[] = [
     name: "Asian Food",
     tagline: "Filipino, Indian, Korean & Chinese pantry staples",
     blurb:
-      "Rice, noodles, sauces and store-cupboard staples from across Asia — tap a country to browse the catalogue.",
+      "Rice, noodles, sauces and store-cupboard staples from across Asia - tap a country to browse the catalogue.",
     accent: "amber",
     countries: [
       {
         slug: "philippines",
         name: "Philippines",
         flag: "🇵🇭",
-        blurb: "Filipino pantry — patis, bagoong and sinigang.",
+        blurb: "Filipino pantry - patis, bagoong and sinigang.",
         items: [
           "Jasmine rice",
           "Patis (fish sauce)",
@@ -243,7 +243,7 @@ export const FOOD_SECTIONS: FoodSection[] = [
             slug: "cooking-noodles",
             name: "Cooking Noodles",
             blurb:
-              "Pancit canton, bihon, sotanghon and miki — noodles for everyday Filipino dishes.",
+              "Pancit canton, bihon, sotanghon and miki - noodles for everyday Filipino dishes.",
             products: [
               {
                 slug: "super-q-special-pancit-canton-454g",
@@ -285,7 +285,21 @@ export const FOOD_SECTIONS: FoodSection[] = [
                 description:
                   "Traditional Filipino round yellow wheat miki noodles, ideal for classic Pancit Miki Guisado stir-fries and hearty noodle soups. Holds its firm, chewy texture excellently when simmered in savoury broths or tossed with meats and crisp vegetables.",
                 cookingTips:
-                  "For Pancit Miki stir-fry: parboil for 2–3 minutes (or add directly to simmering seasoned broth) until tender, then toss with sautéed garlic, onions, pork or chicken, cabbage, carrots, soy sauce, and calamansi.",
+                  "For Pancit Miki stir-fry: parboil for 2-3 minutes (or add directly to simmering seasoned broth) until tender, then toss with sautéed garlic, onions, pork or chicken, cabbage, carrots, soy sauce, and calamansi.",
+              },
+              {
+                slug: "royal-premium-spaghetti-400g",
+                name: "Royal Premium Spaghetti",
+                brand: "Royal (Over 100 Years of Pasta Perfection)",
+                category: "Cooking Noodles",
+                size: "Family Size · 400g (0.88 lb)",
+                origin: "Product of the Philippines · Halal Certified",
+                image:
+                  "https://vibe.filesafe.space/1792247333609381621/attachments/1c596a0c-80de-4b1b-87de-9b2ee3c7b5d7.png",
+                description:
+                  "The gold standard for authentic Filipino sweet spaghetti. Crafted from premium semolina wheat with a special formulation that stays firm even when overcooked (up to 14 minutes), preventing soggy noodles. Halal certified and trusted by Filipino households for over a century for birthdays, fiestas, and everyday family meals.",
+                cookingTips:
+                  "Cook in rolling boiling salted water for 9-11 minutes. Toss with sweet Filipino-style spaghetti sauce, sliced Filipino red hotdogs, ground pork or beef, and top generously with grated cheddar cheese.",
               },
             ],
           },
@@ -305,7 +319,7 @@ export const FOOD_SECTIONS: FoodSection[] = [
         slug: "india",
         name: "India",
         flag: "🇮🇳",
-        blurb: "Indian staples — dal, ghee and whole spices.",
+        blurb: "Indian staples - dal, ghee and whole spices.",
         items: [
           "Basmati rice",
           "Atta (chapati flour)",
@@ -325,7 +339,7 @@ export const FOOD_SECTIONS: FoodSection[] = [
         slug: "korea",
         name: "Korea",
         flag: "🇰🇷",
-        blurb: "Korean essentials — gochujang, kimchi and ramyeon.",
+        blurb: "Korean essentials - gochujang, kimchi and ramyeon.",
         items: [
           "Gochujang (red pepper paste)",
           "Gochugaru (chilli flakes)",
@@ -345,7 +359,7 @@ export const FOOD_SECTIONS: FoodSection[] = [
         slug: "china",
         name: "China",
         flag: "🇨🇳",
-        blurb: "Chinese pantry — soy, oyster and star anise.",
+        blurb: "Chinese pantry - soy, oyster and star anise.",
         items: [
           "Soy sauce (light & dark)",
           "Oyster sauce",
@@ -368,7 +382,7 @@ export const FOOD_SECTIONS: FoodSection[] = [
     name: "Spices & Seasonings",
     tagline: "Bold blends for two worlds of cooking",
     blurb:
-      "Fragrant blends for suya, yaji, curry and everything in between — the building blocks for Asian and African cooking.",
+      "Fragrant blends for suya, yaji, curry and everything in between - the building blocks for Asian and African cooking.",
     accent: "leaf",
     items: [
       "Suya spice & yaji",

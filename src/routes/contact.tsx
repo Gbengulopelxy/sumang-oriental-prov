@@ -10,13 +10,13 @@ import { STORE, whatsappLink } from "@/lib/store";
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact — Sumang Oriental Store" },
+      { title: "Contact - Sumang Oriental Store" },
       {
         name: "description",
         content:
           "Get in touch with Sumang Oriental Store in Rhyl. Send us a message, chat on WhatsApp, or call 07725 837575 to place an order or ask about our products.",
       },
-      { property: "og:title", content: "Contact — Sumang Oriental Store" },
+      { property: "og:title", content: "Contact - Sumang Oriental Store" },
       {
         property: "og:description",
         content:
@@ -97,7 +97,7 @@ function ContactPage() {
         <div className="rounded-2xl border border-border/70 bg-card p-6 shadow-sm sm:p-8">
           <h2 className="text-lg font-semibold text-foreground">Send us a message</h2>
           <p className="mt-1 text-sm text-muted-foreground">
-            This opens WhatsApp with your details filled in — just hit send there.
+            This opens WhatsApp with your details filled in - just hit send there.
           </p>
 
           <form onSubmit={handleSubmit(onSubmit)} className="mt-6 space-y-5" noValidate>
@@ -175,7 +175,7 @@ function ContactPage() {
 
             {submitted && (
               <p className="rounded-md bg-leaf/10 px-3 py-2 text-sm text-leaf">
-                Thanks — WhatsApp should be opening with your message. If nothing happened, call us
+                Thanks - WhatsApp should be opening with your message. If nothing happened, call us
                 on {STORE.phoneDisplay}.
               </p>
             )}
