@@ -545,32 +545,77 @@ function ProductCard({
           : "border-border/70 hover:-translate-y-0.5 hover:shadow-md")
       }
     >
-      <div className="relative aspect-[4/3] w-full overflow-hidden bg-secondary/40">
+      <div className="relative aspect-square w-full overflow-hidden bg-secondary/30">
         {product.image ? (
           <img
             src={product.image}
             alt={product.name}
             loading="lazy"
-            className="h-full w-full object-cover"
+            className="h-full w-full object-contain p-3 transition-transform hover:scale-105"
           />
         ) : (
           <div className="grid h-full w-full place-items-center bg-secondary/40">
             <span className="text-sm text-muted-foreground">Photo coming soon</span>
           </div>
         )}
+        {product.size && (
+          <span className="absolute top-3 right-3 rounded-md bg-background/90 px-2.5 py-1 text-xs font-semibold text-foreground shadow-sm backdrop-blur">
+            {product.size}
+          </span>
+        )}
       </div>
       <div className="flex flex-1 flex-col p-5">
-        <h3 className="text-base font-semibold text-foreground">{product.name}</h3>
-        <p className="mt-2 flex-1 text-sm text-muted-foreground">{product.description}</p>
-        <a
-          href={whatsappLink(`Hello Sumang, I'd like to order ${product.name}.`)}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="mt-5 inline-flex items-center justify-center gap-2 rounded-md bg-primary px-4 py-2.5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90"
-        >
-          <MessageCircle className="h-4 w-4" /> Order on WhatsApp
-        </a>
-        <p className="mt-2 text-center text-xs text-muted-foreground">{subName}</p>
+        <div className="flex flex-wrap items-center gap-2 text-xs">
+          <span
+            className={"rounded-full px-2.5 py-0.5 font-semibold " + ACCENT_CLASSES[accent].badge}
+          >
+            {product.category || subName}
+          </span>
+          {product.brand && (
+            <span className="text-muted-foreground font-medium">{product.brand}</span>
+          )}
+        </div>
+
+        <h3 className="mt-2.5 text-lg font-semibold text-foreground">{product.name}</h3>
+
+        {/* Spec badges for size & origin */}
+        <div className="mt-2.5 flex flex-wrap gap-2 text-xs text-muted-foreground">
+          {product.size && (
+            <span className="inline-flex items-center gap-1 rounded-md bg-secondary/70 px-2 py-0.5 font-medium text-foreground">
+              <span className="text-muted-foreground">Size:</span> {product.size}
+            </span>
+          )}
+          {product.origin && (
+            <span className="inline-flex items-center gap-1 rounded-md bg-secondary/70 px-2 py-0.5 font-medium text-foreground">
+              {product.origin}
+            </span>
+          )}
+        </div>
+
+        <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{product.description}</p>
+
+        {product.cookingTips && (
+          <div className="mt-3 rounded-lg border border-border/60 bg-secondary/30 p-2.5 text-xs text-foreground/90">
+            <span className="font-semibold text-terracotta">Cooking tip: </span>
+            {product.cookingTips}
+          </div>
+        )}
+
+        <div className="mt-5 pt-2">
+          <a
+            href={whatsappLink(
+              `Hello Sumang, I'd like to order ${product.name} (${product.size || product.category}).`,
+            )}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex w-full items-center justify-center gap-2 rounded-md bg-primary px-4 py-2.5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90"
+          >
+            <MessageCircle className="h-4 w-4" /> Order on WhatsApp
+          </a>
+          <p className="mt-2 text-center text-xs text-muted-foreground">
+            Category: <span className="font-medium text-foreground">{product.category}</span>
+          </p>
+        </div>
       </div>
     </div>
   );

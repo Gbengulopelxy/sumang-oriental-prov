@@ -66,12 +66,17 @@ export const ACCENT_CLASSES: Record<
   },
 };
 
-/** A sellable product: name, a short description, an optional photo, and
- *  the WhatsApp order message is generated from the name. */
+/** A sellable product: name, a short description, an optional photo, size/weight,
+ *  category details, and the WhatsApp order message is generated from the name. */
 export interface Product {
   slug: string;
   name: string;
+  brand?: string;
+  category: string;
+  size?: string;
   description: string;
+  cookingTips?: string;
+  origin?: string;
   /** Cloud-storage URL for the product photo. */
   image?: string;
 }
@@ -239,6 +244,22 @@ export const FOOD_SECTIONS: FoodSection[] = [
             name: "Cooking Noodles",
             blurb:
               "Pancit canton, bihon, sotanghon and miki — noodles for everyday Filipino dishes.",
+            products: [
+              {
+                slug: "super-q-special-pancit-canton-454g",
+                name: "Super Q Special Pancit Canton",
+                brand: "Super Q (福壽麵)",
+                category: "Cooking Noodles",
+                size: "454g (Net wt. 454g. +5%)",
+                origin: "Product of the Philippines",
+                image:
+                  "https://vibe.filesafe.space/1792247333609381621/attachments/753091b2-4b02-48d8-ad2c-7176548c5733.png",
+                description:
+                  "Special Chinese-style dried yellow wheat noodles, perfect for classic Filipino Pancit Canton stir-fries with vegetables, pork, chicken or prawns. Pre-fried wheat noodles that absorb broth and savoury sauces quickly while keeping their firm, springy bite.",
+                cookingTips:
+                  "Quick-cooking: simmer in chicken or pork broth with sautéed garlic, onions, soy sauce and calamansi/lemon for 3–5 minutes until tender and glossy.",
+              },
+            ],
           },
           {
             slug: "tins-instant-noodles",
