@@ -259,6 +259,20 @@ export const FOOD_SECTIONS: FoodSection[] = [
                 cookingTips:
                   "Quick-cooking: simmer in chicken or pork broth with sautéed garlic, onions, soy sauce and calamansi/lemon for 3–5 minutes until tender and glossy.",
               },
+              {
+                slug: "delicious-special-mami-miki-molo-noodles",
+                name: "Delicious Special Mami • Miki • Molo",
+                brand: "Delicious (Gold Label)",
+                category: "Cooking Noodles",
+                size: "Makes 5 plates (200g)",
+                origin: "Product of the Philippines",
+                image:
+                  "https://vibe.filesafe.space/1792247333609381621/attachments/4d27a94a-5406-4346-9f3d-c0de5a8d5057.png",
+                description:
+                  "Traditional Filipino flat yellow wheat noodles made with premium wheat flour and eggs. Crafted for authentic hot Chicken Mami noodle soup, stir-fried Pancit Miki, and savoury Molo dumpling soup. Firm, silky, and absorbs rich savory broths beautifully.",
+                cookingTips:
+                  "For classic Chicken Mami, simmer noodles in boiling chicken broth for 3–4 minutes. Serve topped with shredded chicken, boiled egg, toasted garlic flakes, and chopped spring onions.",
+              },
             ],
           },
           {
