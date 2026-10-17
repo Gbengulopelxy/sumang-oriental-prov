@@ -1,29 +1,44 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight, MapPin, Truck, MessageCircle, Phone } from "lucide-react";
-import { STORE, CATEGORIES, whatsappLink } from "@/lib/store";
+import { useState } from "react";
+import {
+  ArrowRight,
+  MapPin,
+  Truck,
+  MessageCircle,
+  Phone,
+  ChevronRight,
+  ArrowLeft,
+} from "lucide-react";
+import { STORE, FOOD_SECTIONS, ACCENT_CLASSES, whatsappLink, type Accent } from "@/lib/store";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Sumang Oriental Store — African & Asian Food Shop in Rhyl" },
+      { title: "Sumang Oriental Store — Asian & African Food Shop in Rhyl" },
       {
         name: "description",
         content:
-          "Family-run African and Asian food shop on Wellington Road, Rhyl. Spices, grains, sauces and everyday favourites — order by WhatsApp, phone or our contact form.",
+          "Family-run Asian and African food shop on Wellington Road, Rhyl. Nigerian, Ghanaian, Filipino, Indian, Korean and more — order by WhatsApp, phone or our contact form.",
       },
       {
         property: "og:title",
-        content: "Sumang Oriental Store — African & Asian Food Shop in Rhyl",
+        content: "Sumang Oriental Store — Asian & African Food Shop in Rhyl",
       },
       {
         property: "og:description",
         content:
-          "Family-run African and Asian food shop on Wellington Road, Rhyl. Order by WhatsApp, phone or our contact form.",
+          "Family-run Asian and African food shop on Wellington Road, Rhyl. Order by WhatsApp, phone or our contact form.",
       },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: Index,
 });
+
+function accentDot(accent: Accent) {
+  return ACCENT_CLASSES[accent].dot;
+}
 
 function Index() {
   const heroImg =
@@ -36,7 +51,7 @@ function Index() {
         <div className="absolute inset-0">
           <img
             src={heroImg}
-            alt="Shelves of African and Asian groceries inside Sumang Oriental Store"
+            alt="Shelves of Asian and African food inside Sumang Oriental Store"
             className="h-full w-full object-cover"
             loading="eager"
           />
@@ -49,11 +64,12 @@ function Index() {
               {STORE.address.town} · {STORE.address.region}
             </span>
             <h1 className="mt-5 text-4xl font-semibold leading-tight sm:text-5xl lg:text-6xl">
-              Spices, grains &amp; good things from two worlds.
+              Good food from two worlds — Asian &amp; African.
             </h1>
             <p className="mt-5 text-lg text-cream/85">
-              Sumang Oriental Store is a family-run African and Asian food shop on Wellington Road,
-              Rhyl. Tell us what you're after — we'll get it ready.
+              Sumang Oriental Store is a family-run shop on Wellington Road, Rhyl, bringing together
+              the flavours of Asia and Africa — from Nigerian staples to Korean pantry and Filipino
+              favourites. Tell us what you're after, and we'll get it ready.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <a
@@ -113,56 +129,8 @@ function Index() {
         </div>
       </section>
 
-      {/* Category preview */}
-      <section className="bg-secondary/40">
-        <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8">
-          <div className="flex flex-wrap items-end justify-between gap-4">
-            <div>
-              <p className="text-sm font-semibold uppercase tracking-wide text-terracotta">
-                What's on the shelves
-              </p>
-              <h2 className="mt-2 text-3xl font-semibold text-foreground">
-                African &amp; Asian food, sorted
-              </h2>
-            </div>
-            <Link
-              to="/products"
-              className="inline-flex items-center gap-2 text-sm font-semibold text-terracotta hover:underline"
-            >
-              See all categories <ArrowRight className="h-4 w-4" />
-            </Link>
-          </div>
-
-          <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {CATEGORIES.slice(0, 6).map((c) => (
-              <Link
-                key={c.slug}
-                to="/products"
-                className="group rounded-xl border border-border/70 bg-card p-6 transition-shadow hover:shadow-md"
-              >
-                <span
-                  className={
-                    "inline-flex rounded-full px-2.5 py-0.5 text-xs font-semibold " +
-                    (c.accent === "terracotta"
-                      ? "bg-terracotta/15 text-terracotta"
-                      : c.accent === "amber"
-                        ? "bg-amber/20 text-amber-foreground"
-                        : "bg-leaf/15 text-leaf")
-                  }
-                >
-                  {c.name}
-                </span>
-                <p className="mt-4 text-sm text-muted-foreground">{c.blurb}</p>
-                <p className="mt-4 text-xs text-muted-foreground">{c.items.length} example items</p>
-                <span className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-terracotta">
-                  Browse{" "}
-                  <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
-                </span>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
+      {/* Category explorer — revamp */}
+      <CategoryExplorer />
 
       {/* CTA band */}
       <section className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8">
@@ -191,5 +159,218 @@ function Index() {
         </div>
       </section>
     </div>
+  );
+}
+
+/** Interactive section → country → catalogue explorer for the homepage. */
+function CategoryExplorer() {
+  const [sectionSlug, setSectionSlug] = useState<string | null>(null);
+  const [countrySlug, setCountrySlug] = useState<string | null>(null);
+
+  const section = FOOD_SECTIONS.find((s) => s.slug === sectionSlug) ?? null;
+  const country = section?.countries?.find((c) => c.slug === countrySlug) ?? null;
+
+  const reset = () => {
+    setSectionSlug(null);
+    setCountrySlug(null);
+  };
+
+  const titleFor = (s: { name: string; tagline: string }) => (
+    <p className="text-sm font-semibold uppercase tracking-wide text-terracotta">{s.name}</p>
+  );
+
+  return (
+    <section className="bg-secondary/40">
+      <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8">
+        <div className="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <p className="text-sm font-semibold uppercase tracking-wide text-terracotta">
+              What's on the shelves
+            </p>
+            <h2 className="mt-2 text-3xl font-semibold text-foreground">
+              Asian &amp; African food, sorted
+            </h2>
+          </div>
+          <Link
+            to="/products"
+            className="inline-flex items-center gap-2 text-sm font-semibold text-terracotta hover:underline"
+          >
+            See all food <ArrowRight className="h-4 w-4" />
+          </Link>
+        </div>
+
+        {/* Root — pick a food section */}
+        {!section && (
+          <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {FOOD_SECTIONS.map((s) => {
+              const a = ACCENT_CLASSES[s.accent];
+              return (
+                <button
+                  key={s.slug}
+                  type="button"
+                  onClick={() => setSectionSlug(s.slug)}
+                  className={
+                    "group relative overflow-hidden rounded-xl border border-border/70 bg-card p-6 text-left shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md focus:outline-none focus-visible:ring-2 " +
+                    a.ring
+                  }
+                >
+                  <div
+                    className={
+                      "pointer-events-none absolute inset-0 bg-gradient-to-br opacity-70 " +
+                      a.gradient
+                    }
+                  />
+                  <div className="relative">
+                    {titleFor(s)}
+                    <p className="mt-3 text-sm font-medium text-foreground">{s.tagline}</p>
+                    <p className="mt-2 text-sm text-muted-foreground">{s.blurb}</p>
+
+                    {s.countries ? (
+                      <div className="mt-5 flex flex-wrap items-center gap-1.5 text-2xl leading-none">
+                        {s.countries.map((c) => (
+                          <span key={c.slug} aria-hidden="true">
+                            {c.flag}
+                          </span>
+                        ))}
+                        <span className="ml-1 text-xs font-medium text-muted-foreground">
+                          {s.countries.length} countries
+                        </span>
+                      </div>
+                    ) : (
+                      <div className="mt-5 flex flex-wrap gap-1.5">
+                        {s.items?.slice(0, 4).map((it) => (
+                          <span
+                            key={it}
+                            className="rounded-full bg-secondary/70 px-2 py-0.5 text-xs text-secondary-foreground"
+                          >
+                            {it}
+                          </span>
+                        ))}
+                        <span className="rounded-full bg-secondary/70 px-2 py-0.5 text-xs text-muted-foreground">
+                          +{(s.items?.length ?? 0) - 4} more
+                        </span>
+                      </div>
+                    )}
+
+                    <span className="mt-6 inline-flex items-center gap-1 text-sm font-semibold text-terracotta">
+                      Browse{" "}
+                      <ChevronRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+                    </span>
+                  </div>
+                </button>
+              );
+            })}
+          </div>
+        )}
+
+        {/* Section — country grid */}
+        {section && section.countries && !country && (
+          <div className="mt-10">
+            <div className="mb-6 flex items-end justify-between gap-4">
+              <div>
+                <h3 className="text-2xl font-semibold text-foreground">{section.name}</h3>
+                <p className="mt-1 text-sm text-muted-foreground">{section.blurb}</p>
+              </div>
+              <button
+                type="button"
+                onClick={reset}
+                className="inline-flex shrink-0 items-center gap-1 text-sm font-medium text-muted-foreground hover:text-foreground"
+              >
+                <ArrowLeft className="h-4 w-4" /> Back
+              </button>
+            </div>
+
+            <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+              {section.countries.map((c) => (
+                <button
+                  key={c.slug}
+                  type="button"
+                  onClick={() => setCountrySlug(c.slug)}
+                  className={
+                    "group flex flex-col rounded-xl border border-border/70 bg-card p-5 text-left shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md focus:outline-none focus-visible:ring-2 " +
+                    ACCENT_CLASSES[section.accent].ring
+                  }
+                >
+                  <span className="text-4xl leading-none" aria-hidden="true">
+                    {c.flag}
+                  </span>
+                  <span className="mt-3 text-base font-semibold text-foreground">{c.name}</span>
+                  <p className="mt-1 text-sm text-muted-foreground">{c.blurb}</p>
+                  <span className="mt-4 inline-flex items-center gap-1.5 text-xs font-medium text-muted-foreground">
+                    <span className={"h-1.5 w-1.5 rounded-full " + accentDot(section.accent)} />
+                    {c.items.length} items
+                  </span>
+                  <span className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-terracotta">
+                    View catalogue{" "}
+                    <ChevronRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+                  </span>
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {/* Country catalogue (or flat catalogue for spices) */}
+        {section && ((section.countries && country) || !section.countries) && (
+          <div className="mt-10">
+            <div className="mb-6 flex items-end justify-between gap-4">
+              <div>
+                <h3 className="text-2xl font-semibold text-foreground">
+                  {country ? `${country.flag}  ${country.name} food` : section.name}
+                </h3>
+                <p className="mt-1 max-w-xl text-sm text-muted-foreground">
+                  {country ? country.blurb : section.blurb}
+                </p>
+              </div>
+              <button
+                type="button"
+                onClick={() => (country ? setCountrySlug(null) : reset())}
+                className="inline-flex shrink-0 items-center gap-1 text-sm font-medium text-muted-foreground hover:text-foreground"
+              >
+                <ArrowLeft className="h-4 w-4" /> Back
+              </button>
+            </div>
+
+            <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              {(country ? country.items : (section.items ?? [])).map((item) => (
+                <div
+                  key={item}
+                  className={
+                    "flex items-center gap-2.5 rounded-lg border border-border/60 bg-card px-3.5 py-2.5 text-sm text-foreground/90 " +
+                    ACCENT_CLASSES[section.accent].soft
+                  }
+                >
+                  <span
+                    className={"h-1.5 w-1.5 shrink-0 rounded-full " + accentDot(section.accent)}
+                  />
+                  {item}
+                </div>
+              ))}
+            </div>
+
+            <div className="mt-8 flex flex-wrap items-center gap-3">
+              <a
+                href={whatsappLink(
+                  `Hello Sumang, I'd like to ask about ${
+                    country ? `${country.name} food` : section.name
+                  }.`,
+                )}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-md bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90"
+              >
+                <MessageCircle className="h-4 w-4" /> Ask about these on WhatsApp
+              </a>
+              <Link
+                to="/products"
+                className="inline-flex items-center gap-1 text-sm font-semibold text-terracotta hover:underline"
+              >
+                See the full range <ArrowRight className="h-4 w-4" />
+              </Link>
+            </div>
+          </div>
+        )}
+      </div>
+    </section>
   );
 }

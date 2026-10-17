@@ -6,7 +6,7 @@ export const STORE = {
   name: "Sumang Oriental Store",
   shortName: "Sumang",
   ownerName: "Sumang",
-  tagline: "African & Asian Food Shop",
+  tagline: "Asian & African Food Shop",
   phoneDisplay: "07725 837575",
   phoneTel: "+447725837575",
   whatsapp: "447725837575",
@@ -35,78 +35,269 @@ export function whatsappLink(message?: string): string {
   return message ? `${base}?text=${encodeURIComponent(message)}` : base;
 }
 
-export type CategoryAccent = "terracotta" | "amber" | "leaf";
+/** Accent colours shared across the food sections. */
+export type Accent = "terracotta" | "amber" | "leaf";
 
-export interface Category {
+/** Tailwind class sets for each accent, used on the products + home pages. */
+export const ACCENT_CLASSES: Record<
+  Accent,
+  { badge: string; dot: string; ring: string; gradient: string; soft: string }
+> = {
+  terracotta: {
+    badge: "bg-terracotta/15 text-terracotta",
+    dot: "bg-terracotta",
+    ring: "ring-terracotta/30",
+    gradient: "from-terracotta/20 to-terracotta/5",
+    soft: "bg-terracotta/10",
+  },
+  amber: {
+    badge: "bg-amber/20 text-amber-foreground",
+    dot: "bg-amber",
+    ring: "ring-amber/30",
+    gradient: "from-amber/25 to-amber/5",
+    soft: "bg-amber/10",
+  },
+  leaf: {
+    badge: "bg-leaf/15 text-leaf",
+    dot: "bg-leaf",
+    ring: "ring-leaf/30",
+    gradient: "from-leaf/20 to-leaf/5",
+    soft: "bg-leaf/10",
+  },
+};
+
+/** A country (or cuisine) with its flag emoji and a sample catalogue. */
+export interface Country {
   slug: string;
   name: string;
+  flag: string;
   blurb: string;
   items: string[];
-  accent: CategoryAccent;
 }
 
-export const CATEGORIES: Category[] = [
+/** A top-level food section. African & Asian food are organised by country;
+ *  Spices & Seasonings is a flat catalogue. */
+export interface FoodSection {
+  slug: string;
+  name: string;
+  tagline: string;
+  blurb: string;
+  accent: Accent;
+  /** Country drill-down for African & Asian food. */
+  countries?: Country[];
+  /** Flat catalogue for sections not split by country (e.g. spices). */
+  items?: string[];
+}
+
+export const FOOD_SECTIONS: FoodSection[] = [
   {
-    slug: "african-specialities",
-    name: "African Specialities",
-    blurb: "Everyday favourites and hard-to-find ingredients from across West and Central Africa.",
-    items: [
-      "Palm oil",
-      "Egusi seeds",
-      "Yam flour (elubo)",
-      "Plantain",
-      "Dried & smoked fish",
-      "Scotch bonnet peppers",
-    ],
+    slug: "african-food",
+    name: "African Food",
+    tagline: "West, Central & East African staples",
+    blurb:
+      "Everyday favourites and hard-to-find ingredients from across the continent — tap a country to browse the catalogue.",
     accent: "terracotta",
+    countries: [
+      {
+        slug: "nigeria",
+        name: "Nigeria",
+        flag: "🇳🇬",
+        blurb: "Pantry staples of West African cooking — soups, swallows and suya.",
+        items: [
+          "Egusi (melon seeds)",
+          "Yam flour (elubo / poundo)",
+          "Garri — yellow & white",
+          "Palm oil",
+          "Stockfish (okporoko)",
+          "Dried crayfish",
+          "Scotch bonnet (ata rodo)",
+          "Ogbono seeds",
+          "Dried bitter leaves",
+          "Semovita",
+          "Suya spice",
+          "Indomie-style noodles",
+        ],
+      },
+      {
+        slug: "ghana",
+        name: "Ghana",
+        flag: "🇬🇭",
+        blurb: "Coastal classics — shito, kenkey and jollof.",
+        items: [
+          "Shito (pepper sauce)",
+          "Groundnut paste",
+          "Gari (Ghana style)",
+          "Dried shrimp & prawns",
+          "Jollof spice",
+          "Prekese",
+          "Kenkey / banku flour",
+          "Palm soup base",
+          "Koose (bean) flour",
+          "Cocoa powder",
+          "Okra (dried)",
+          "Smoked fish",
+        ],
+      },
+      {
+        slug: "kenya",
+        name: "Kenya",
+        flag: "🇰🇪",
+        blurb: "East African favourites — ugali, irio and nyama choma.",
+        items: [
+          "Maize meal (ugali flour)",
+          "Sukuma wiki (dried greens)",
+          "Pilau spice",
+          "Chapati flour (atta)",
+          "Nyama choma spice",
+          "Kenyan tea (Ketepa)",
+          "Dengu (lentils)",
+          "Githeri beans",
+          "Matoke (plantain)",
+          "Mursik cultures",
+          "Mukimo mix",
+          "Dhania (coriander)",
+        ],
+      },
+      {
+        slug: "cameroon",
+        name: "Cameroon",
+        flag: "🇨🇲",
+        blurb: "Central African heat — ndolé, eru and mbongo.",
+        items: [
+          "Ndolé leaves",
+          "Eru (wild leaves)",
+          "Bobolo (fermented cassava)",
+          "Achu (yellow cocoyam)",
+          "Smoked fish (poisson braisé)",
+          "Mbongo spice",
+          "Cameroon pepper",
+          "Egusi (Cameroon style)",
+          "Bitter leaves",
+          "Palm nut soup base",
+          "Ndjà spice",
+          "Peppers (pèbè)",
+        ],
+      },
+    ],
   },
   {
-    slug: "asian-pantry",
-    name: "Asian Pantry",
-    blurb: "Rice, noodles and store-cupboard staples from South-East and East Asia.",
-    items: [
-      "Jasmine & basmati rice",
-      "Rice noodles",
-      "Soy & fish sauce",
-      "Rice vinegar",
-      "Sesame oil",
-      "Curry pastes",
-    ],
+    slug: "asian-food",
+    name: "Asian Food",
+    tagline: "Filipino, Indian, Korean & Chinese pantry staples",
+    blurb:
+      "Rice, noodles, sauces and store-cupboard staples from across Asia — tap a country to browse the catalogue.",
     accent: "amber",
+    countries: [
+      {
+        slug: "philippines",
+        name: "Philippines",
+        flag: "🇵🇭",
+        blurb: "Filipino pantry — patis, bagoong and sinigang.",
+        items: [
+          "Jasmine rice",
+          "Patis (fish sauce)",
+          "Bagoong (shrimp paste)",
+          "Sinigang mix",
+          "Adobo mix",
+          "Sisig seasoning",
+          "Coconut milk (gata)",
+          "Pancit noodles",
+          "Ube (purple yam)",
+          "Dried mango",
+          "Tuyo (dried fish)",
+          "Cane vinegar (sukang)",
+        ],
+      },
+      {
+        slug: "india",
+        name: "India",
+        flag: "🇮🇳",
+        blurb: "Indian staples — dal, ghee and whole spices.",
+        items: [
+          "Basmati rice",
+          "Atta (chapati flour)",
+          "Dal (lentils / toor)",
+          "Garam masala",
+          "Turmeric",
+          "Ghee",
+          "Mustard seeds",
+          "Tamarind paste",
+          "Besan (chana flour)",
+          "Poha",
+          "Curry leaves",
+          "Paneer",
+        ],
+      },
+      {
+        slug: "korea",
+        name: "Korea",
+        flag: "🇰🇷",
+        blurb: "Korean essentials — gochujang, kimchi and ramyeon.",
+        items: [
+          "Gochujang (red pepper paste)",
+          "Gochugaru (chilli flakes)",
+          "Kimchi",
+          "Ramyeon (instant noodles)",
+          "Sesame oil",
+          "Doenjang (soybean paste)",
+          "Gim (seaweed)",
+          "Ssamjang",
+          "Tteok (rice cakes)",
+          "Dried anchovies",
+          "Japchae (sweet potato noodles)",
+          "Korean soy sauce",
+        ],
+      },
+      {
+        slug: "china",
+        name: "China",
+        flag: "🇨🇳",
+        blurb: "Chinese pantry — soy, oyster and star anise.",
+        items: [
+          "Soy sauce (light & dark)",
+          "Oyster sauce",
+          "Hoisin sauce",
+          "Sichuan peppercorns",
+          "Dried shiitake",
+          "Star anise",
+          "Five-spice",
+          "Lo mein noodles",
+          "Rice vinegar",
+          "Black bean sauce",
+          "Dried bok choy",
+          "Jasmine tea",
+        ],
+      },
+    ],
   },
   {
     slug: "spices-seasonings",
     name: "Spices & Seasonings",
-    blurb: "Bold, fragrant blends for suya, yaji, curry and everything in between.",
+    tagline: "Bold blends for two worlds of cooking",
+    blurb:
+      "Fragrant blends for suya, yaji, curry and everything in between — the building blocks for Asian and African cooking.",
+    accent: "leaf",
     items: [
       "Suya spice & yaji",
-      "Curry powder",
-      "Dried chillies",
+      "Nigerian curry powder",
+      "Dried chillies (whole)",
       "Ground ginger",
       "Garlic powder",
-      "Dawadawa",
+      "Dawadawa (iru)",
+      "Thyme & curry blend",
+      "Nutmeg",
+      "Coriander (dhania)",
+      "Paprika",
+      "Cumin",
+      "Crayfish seasoning",
     ],
-    accent: "leaf",
-  },
-  {
-    slug: "grains-flours",
-    name: "Grains & Flours",
-    blurb: "Flours, beans and grains for fufu, porridge and everyday meals.",
-    items: ["Garri", "Fufu flour", "Beans", "Black-eyed peas", "Semolina", "Oats"],
-    accent: "terracotta",
-  },
-  {
-    slug: "sauces-condiments",
-    name: "Sauces & Condiments",
-    blurb: "Ready-to-use pepper sauces, shito and chilli oils with real bite.",
-    items: ["Pepper sauce", "Ata din din", "Shito", "Sambal", "Chilli oil", "Palm-oil stew base"],
-    accent: "amber",
-  },
-  {
-    slug: "drinks-teas",
-    name: "Drinks & Teas",
-    blurb: "Hibiscus (zobo), malt drinks, coconut water and warming teas.",
-    items: ["Hibiscus / zobo", "Malt drinks", "Coconut water", "Ginger tea", "Green tea", "Bissap"],
-    accent: "leaf",
   },
 ];
+
+/** Flatten every section's items for a quick count / search on the products page. */
+export function totalItems(section: FoodSection): number {
+  if (section.countries) {
+    return section.countries.reduce((n, c) => n + c.items.length, 0);
+  }
+  return section.items?.length ?? 0;
+}
