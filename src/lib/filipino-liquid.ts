@@ -71,4 +71,74 @@ export const FILIPINO_LIQUID_CONDIMENTS: Product[] = [
     cookingTips:
       "Ideal for Philippine Kinilaw (fresh fish ceviche) and homemade Atchara (pickled green papaya), preserving the crisp texture and bright flavor of raw vegetables and fresh seafood.",
   },
+  {
+    slug: "silver-swan-soy-sauce-385ml",
+    name: "Silver Swan Soy Sauce",
+    brand: "Silver Swan (Halal Certified · Malabon City)",
+    category: "Condiments & Sauces · Liquid",
+    size: "385 ml",
+    origin: "Product of the Philippines · Silver Swan Mfg. Co.",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/92ddc73d-f9df-42a1-bae2-82bf5e15e097.png",
+    description:
+      "One of the Philippines' most beloved soy sauces since 1942. Made from high-grade soybean extract, wheat, and iodized salt, Silver Swan is famous for its smooth, balanced salty-sweet umami profile that enhances stir-fries, stews, and table dipping sauces without overpowering delicate ingredients.",
+    cookingTips:
+      "The go-to soy sauce for authentic Filipino Pancit Bihon and Pancit Canton, or paired with calamansi and chili as a dip for siomai and lumpia.",
+  },
+  {
+    slug: "datu-puti-spiced-vinegar-350ml",
+    name: "Datu Puti Spiced Vinegar",
+    brand: "Datu Puti (NutriAsia · 5% Acidity)",
+    category: "Condiments & Sauces · Liquid",
+    size: "350 ml (11.83 fl oz)",
+    origin: "Product of the Philippines",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/d5e70c0a-c582-44a9-a34b-12c66945463d.png",
+    description:
+      "Naturally fermented sugarcane vinegar infused with whole hot chili peppers, garlic, and onions for a zesty, fiery kick at 5% natural acidity. An indispensable Philippine condiment ready to pour straight from the bottle.",
+    cookingTips:
+      "The ultimate sawsawan dipping vinegar for crispy chicharon, fried fish, lechon kawali, and lumpia shanghai.",
+  },
+  {
+    slug: "datu-puti-toyomansi-soy-sauce-with-calamansi-750ml",
+    name: "Datu Puti Toyomansi (Soy Sauce with Calamansi)",
+    brand: "Datu Puti (NutriAsia)",
+    category: "Condiments & Sauces · Liquid",
+    size: "750 ml (25.36 fl oz) · Glass Bottle",
+    origin: "Product of the Philippines",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/998c92e9-0be8-4e7f-840d-3756204c453c.png",
+    description:
+      "A masterfully pre-blended Filipino kitchen staple combining rich Datu Puti soy sauce with authentic Philippine calamansi (Philippine lime) puree. Delivers a vibrant, citrusy tang alongside deep savory umami in every spoonful.",
+    cookingTips:
+      "Ready to serve as an instant dipping sauce for grilled pork belly (inihaw na liempo), chicken inasal, and dim sum, or use as a tenderizing citrus marinade for beef bistek tagalog.",
+  },
+  {
+    slug: "mothers-best-patismansi-fish-sauce-with-calamansi-750ml",
+    name: "Mother's Best Patismansi (Fish Sauce with Philippine Lemon)",
+    brand: "Mother's Best (HDR Foods Corp.)",
+    category: "Condiments & Sauces · Liquid",
+    size: "750 ml (26.45 fl oz / 1 pt 9.35 fl oz) · Glass Bottle",
+    origin: "Product of the Philippines",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/dd7021ed-13fd-4cd3-b477-2959eecbe921.png",
+    description:
+      "Premium round scads extract fish sauce (patis) expertly harmonized with natural Philippine calamansi lemon puree and cane vinegar. A classic, bright dipping sauce with an appetizing aroma and savory punch.",
+    cookingTips:
+      "A must-have accompaniment for fried or grilled fish (such as bangus/milkfish and tilapia), tinolang manok chicken soup, and fresh vegetable lumpia.",
+  },
+  {
+    slug: "mama-sitas-barbecue-marinade-680ml",
+    name: "Mama Sita's Barbecue Marinade",
+    brand: "Mama Sita's (Marigold Mfg. Corp. · Heirloom Recipes)",
+    category: "Condiments & Sauces · Liquid",
+    size: "680 ml · Glass Bottle",
+    origin: "Product of the Philippines · Natural Flavors",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/87d03857-0996-4c67-82e7-e28c3f14b708.png",
+    description:
+      "The legendary Philippine street-food barbecue marinade created from Teresita 'Mama Sita' Reyes' heirloom recipe. A special blend of cane sugar, garlic, soy sauce, and black pepper that caramelizes over hot charcoal into the signature sweet-savory glaze loved at Filipino gatherings.",
+    cookingTips:
+      "Marinate thinly sliced pork shoulder, chicken quarters, or beef ribs for at least 3 hours (or overnight) before grilling or broiling. Baste generously while cooking for that authentic Manila street-food flavor.",
+  },
 ];

@@ -43,11 +43,11 @@ export function SubCategoryView({
         </button>
       </div>
 
-      {/* Folders / Groups */}
+      {/* Product Groups / Listings */}
       {groups.length > 0 && (
         <div className="mb-8">
           <p className="mb-3 text-xs font-semibold uppercase tracking-wide text-primary">
-            Folders inside {sub.name}
+            Product Listings inside {sub.name}
           </p>
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {groups.map((g) => (
@@ -67,7 +67,6 @@ export function SubCategoryView({
                       ACCENT_CLASSES[accent].badge
                     }
                   >
-                    <span>📁</span>
                     <span>{g.name}</span>
                   </span>
                   <span className="text-xs font-medium text-muted-foreground">
@@ -76,7 +75,7 @@ export function SubCategoryView({
                 </div>
                 {g.blurb && <p className="mt-3 text-sm text-muted-foreground">{g.blurb}</p>}
                 <span className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-primary">
-                  Open {g.name}{" "}
+                  View products{" "}
                   <ChevronRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
                 </span>
               </button>
@@ -142,7 +141,7 @@ export function SubCategoryGroupProducts({
           <div className="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wide text-primary">
             <span>{sub.name}</span>
             <ChevronRight className="h-3 w-3 opacity-60" />
-            <span>📁 {group.name}</span>
+            <span>{group.name}</span>
           </div>
           <h2 className="mt-1 text-2xl font-semibold text-foreground">{group.name}</h2>
           {group.blurb && (
