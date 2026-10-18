@@ -141,4 +141,74 @@ export const FILIPINO_LIQUID_CONDIMENTS: Product[] = [
     cookingTips:
       "Marinate thinly sliced pork shoulder, chicken quarters, or beef ribs for at least 3 hours (or overnight) before grilling or broiling. Baste generously while cooking for that authentic Manila street-food flavor.",
   },
+  {
+    slug: "datu-puti-spiced-vinegar-glass-750ml",
+    name: "Datu Puti Spiced Vinegar (Glass Bottle with Whole Chilies)",
+    brand: "Datu Puti (NutriAsia · 5% Acidity)",
+    category: "Condiments & Sauces · Liquid",
+    size: "750 ml (25.36 fl oz) · Glass Bottle",
+    origin: "Product of the Philippines",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/99530843-03e4-46b1-a3b7-a9f58f982442.png",
+    description:
+      "Natural cane vinegar infused with whole green finger chilies (siling haba), crushed garlic, and sliced onions visible right inside the bottle. Fermented to 5% natural acidity, this classic spicy sawsawan delivers a slow, appetizing heat and sharp aromatic punch loved at Filipino grills.",
+    cookingTips:
+      "The quintessential dip for Filipino street food and fried delicacies: pour into a ramekin with a pinch of salt and crushed black pepper, then dip crispy chicharon, lechon kawali, grilled pork belly (liempo), or kikiam.",
+  },
+  {
+    slug: "marca-pina-sukang-puti-cane-vinegar-1l",
+    name: "Marca Piña Sukang Puti (Natural Cane Vinegar)",
+    brand: "Marca Piña (Asim na Natural · Piñakamasarap)",
+    category: "Condiments & Sauces · Liquid",
+    size: "1 Litre (33.81 fl oz)",
+    origin: "Product of the Philippines · 5% Natural Acidity",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/593d510e-56d2-4087-b47e-7bce6e5dd2c5.png",
+    description:
+      "Heritage white cane vinegar naturally fermented from premium sugarcane to 5% acidity under the renowned 'Piñakamasarap' standard. Clear, crisp, and naturally tangy with no harsh chemical burn, preserving bright color and clean sour depth in cooking.",
+    cookingTips:
+      "Ideal for authentic Filipino Paksiw na Isda (stewed fish in vinegar and ginger), pickled atchara, kinilaw, or mixed with crushed garlic and sea salt as an everyday table dip.",
+  },
+  {
+    slug: "uncle-tom-sukang-iloko-nagasang-turmeric-vinegar-350ml",
+    name: "Uncle Tom Sukang Iloko Nagasang (Spiced Turmeric Vinegar)",
+    brand: "Uncle Tom (100% Pure · La Union)",
+    category: "Condiments & Sauces · Liquid",
+    size: "350 ml (11.83 fl oz) · Glass Bottle",
+    origin: "Proudly Made in La Union, Philippines",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/f8598a0e-0083-478a-bcb1-b126313bdce4.png",
+    description:
+      "Authentic artisanal Ilocano vinegar infused with whole chilies, garlic, whole black peppercorns, and freshly ground native turmeric (luyang dilaw). Celebrated across Northern Luzon for its vibrant golden color, earthy aroma, and spicy sour bite.",
+    cookingTips:
+      "The iconic dipping vinegar for Vigan empanada, crispy Ilocos bagnet, okoy shrimp fritters, and fried lumpiang toge.",
+  },
+  {
+    slug: "lauriat-deluxe-soy-sauce-1l",
+    name: "Silver Swan Lauriat De Luxe Soy Sauce",
+    brand: "Silver Swan (Golden Shell Awardee · First PGMC Enterprises)",
+    category: "Condiments & Sauces · Liquid",
+    size: "1 Litre / 34 fl oz (1000 ml) · Easy-Pour Handle Jug",
+    origin: "Product of the Philippines for Export · Buy Pinoy",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/5454a84d-a99f-4651-b55e-ab4c6cc55e39.png",
+    description:
+      "Silver Swan's premium export-grade 'Lauriat' de luxe dark soy sauce in a sturdy jug with convenient grip handle. Expertly brewed from soybean extract and wheat to deliver deep mahogany color, silky sheen, and robust savory depth suitable for festive banquet dishes.",
+    cookingTips:
+      "Creates rich, lustrous color in slow-simmered dishes like Filipino Pork Humba, Chicken/Pork Adobo, Bistek Tagalog, and festive pancit stir-fries.",
+  },
+  {
+    slug: "monika-bagoong-balayan-fermented-fish-sauce-340g",
+    name: "Monika Bagoong Balayan (Fermented Fish Sauce)",
+    brand: "Monika Brand (Authentic Philippine Heritage)",
+    category: "Condiments & Sauces · Liquid",
+    size: "340g · Glass Bottle",
+    origin: "Product of the Philippines · ASCO Foods UK Importer",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/2cf34591-c9a2-41b9-8c5c-6a45861af5b5.png",
+    description:
+      "Traditional Batangas-style fermented anchovy sauce (Bagoong Balayan), slowly aged to develop a rich, earthy umami essence and thick savory brine. A celebrated provincial culinary staple across Southern Luzon.",
+    cookingTips:
+      "Serve as a classic dipping sauce seasoned with freshly squeezed calamansi, diced fresh tomatoes, and hot siling labuyo alongside grilled fish, steamed okra, and boiled eggplant, or stir into Dinengdeng and Pinakbet.",
+  },
 ];
