@@ -71,4 +71,46 @@ export const FILIPINO_PASTA_AND_SAUCES: Product[] = [
     cookingTips:
       "Brown minced garlic, onions, and ground meat, stir in sliced hot dogs or ham, pour in Del Monte Sweet Style Spaghetti Sauce, and simmer for 10-15 minutes. Pour over hot spaghetti noodles and finish with a heap of grated quick-melt cheese.",
   },
+  {
+    slug: "dagupan-sweet-guisado-bagoong-sauteed-shrimp-paste-250g",
+    name: "Dagupan Sweet Guisado Bagoong (Sauteed Shrimp Paste)",
+    brand: "Dagupan Brand (Authentic Philippine Heritage)",
+    category: "Condiments & Sauces · Paste & Sauces",
+    size: "250g / 8.82 oz · Glass Jar",
+    origin: "Product of Dagupan, Pangasinan, Philippines",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/13b01242-58de-4c20-b1d5-68e95b659eed.png",
+    description:
+      "Authentic sweet sautéed shrimp paste (bagoong alamang) hailing from Dagupan City, Pangasinan. Masterfully slow-cooked with garlic, onions, and natural sugar for that iconic caramelized sweet-salty umami flavor beloved across Philippine households.",
+    cookingTips:
+      "The classic pairing for tart green mangoes (mangga at bagoong), a sweet savory condiment alongside Kare-Kare stew, or folded into garlic fried rice for an effortless breakfast staple.",
+  },
+  {
+    slug: "mama-sitas-oyster-sauce-765g",
+    name: "Mama Sita's Oyster Sauce (Large Glass Bottle)",
+    brand: "Mama Sita's (Marigold Manufacturing Corporation)",
+    category: "Condiments & Sauces · Paste & Sauces",
+    size: "765g (27 oz) · Large Glass Bottle",
+    origin: "Product of the Philippines · Halal Certified",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/d352b1d3-7acc-4e5a-ad1f-e1dbb6bdaeb0.png",
+    description:
+      "A premium, full-bodied savory oyster sauce simmered to a rich, dark luster from real oyster extracts. Distinctly savory with a balanced sweetness that coats vegetables, meats, and noodles with an irresistible savory sheen.",
+    cookingTips:
+      "Drizzle directly over blanched Chinese broccoli (gai lan) or tender asparagus, stir into Filipino chop suey and pancit canton, or use as an essential rich base for beef and broccoli stir-fries and marinades.",
+  },
+  {
+    slug: "zamboanga-spicy-sauteed-shrimp-paste-ginisang-bagoong-250g",
+    name: "Zamboanga Spicy Ginisang Bagoong (Sauteed Shrimp Paste)",
+    brand: "Zamboanga (Pasteurized Heritage Recipe)",
+    category: "Condiments & Sauces · Paste & Sauces",
+    size: "250g e (8.8 oz) · Glass Jar",
+    origin: "Product of the Philippines · Traditional Vinta Heritage",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/9653e1a3-e3d0-4010-a562-5ca9b3e17522.png",
+    description:
+      "Traditional pasteurized sautéed shrimp paste inspired by the seafaring coastal traditions of Zamboanga. Prepared with carefully harvested tiny shrimp fry, aromatic garlic, and fiery red chili peppers for a bold, pungent, spicy kick.",
+    cookingTips:
+      "Sensational as a spicy sawsawan dip for steamed eggplant and okra, as an authentic flavoring base for Binagoongang Baboy (pork simmered in bagoong), or served alongside grilled pork belly.",
+  },
 ];
