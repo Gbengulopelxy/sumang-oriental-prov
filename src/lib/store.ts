@@ -288,7 +288,7 @@ export const FOOD_SECTIONS: FoodSection[] = [
             slug: "tins",
             name: "TINS",
             blurb:
-              "Filipino canned goods - Purefoods corned beef, Lady's Choice liver spread, Jersey ube & pandan creamers, Temple tausi, Century tuna, 555 sardines, and Cabalen laing.",
+              "Filipino canned goods - Purefoods corned beef, Lady's Choice liver spreads, Jersey fruit creamers, Del Monte pineapple juice, Century tuna, 555 sardines, and Cabalen laing.",
             products: FILIPINO_TINS,
           },
           {

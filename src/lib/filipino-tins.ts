@@ -211,4 +211,74 @@ export const FILIPINO_TINS: Product[] = [
     cookingTips:
       "Perfect for making Ube Leche Flan, Ube Halaya spreads, ube crinkles, and ube chiffon cakes. Also makes a spectacular drizzle over shaved-ice Halo-Halo, pancakes, or mixed into steamed milk for hot or iced Ube Lattes.",
   },
+  {
+    slug: "ladys-choice-filipino-style-beef-liver-spread-85g",
+    name: "Lady's Choice Filipino Style Beef Liver Spread",
+    brand: "Lady's Choice (Delicious Wholesome)",
+    category: "TINS · Canned Meats & Stew Seasoning",
+    size: "85g e · Halal Correct Certified · Can",
+    origin: "Heritage Filipino Recipe · Halal Correct Certified",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/03e2417f-9f3f-48d3-a298-1deb3933e1a3.png",
+    description:
+      "A Halal-certified variation of the beloved Filipino classic. Made from tender beef and fine beef liver gently spiced with tomato seasoning and aromatic spices. Rich, velvety, and deeply savoury, it delivers the signature hearty umami that turns ordinary tomato-based dishes into fiesta-quality stews.",
+    cookingTips:
+      "Stir 2 to 3 tablespoons into simmering Beef Caldereta, Mechado, or Afritada during the final 10 to 15 minutes of cooking to thicken the sauce and impart rich, savory depth. Also makes a satisfying, hearty spread warmed slightly inside hot breakfast pandesal.",
+  },
+  {
+    slug: "del-monte-100-percent-pineapple-juice-with-vitamins-ace-tall-can",
+    name: "Del Monte 100% Pineapple Juice with Vitamins A-C-E",
+    brand: "Del Monte Quality (100 Years Nourishing Goodness)",
+    category: "TINS · Canned Beverages & Juices",
+    size: "1.36L (46 fl oz) · Large Catering / Family Tall Tin",
+    origin: "Product of the Philippines · Plantation Harvest · Halal Certified",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/fd06ca4f-3807-4cc6-9c62-fdd4a531a9f5.png",
+    description:
+      "Pure, sun-drenched golden pineapple juice freshly harvested from Del Monte's famous Bukidnon plantation in Mindanao. 100% pure juice with absolutely no added sugar, fortified with essential Vitamins A, C, and E to support natural immunity. Sweet, briskly tart, and deeply refreshing.",
+    cookingTips:
+      "Chill the entire tin in the fridge and shake or pour over ice cubes for a revitalising tropical drink. Indispensable as an authentic tenderiser and flavour base in Filipino pork hamonado, chicken tocino marinades, and sweet-and-sour fish sauce.",
+  },
+  {
+    slug: "jersey-melon-flavoured-sweetened-condensed-creamer-390g",
+    name: "Jersey Melon Flavoured Sweetened Condensed Creamer",
+    brand: "Jersey Quality",
+    category: "TINS · Sweetened Condensed Creamer & Baking",
+    size: "Net Wt. 390g · Can",
+    origin: "Product of the Philippines · Dessert Specialty",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/05623bab-4dcd-4a22-b1c0-e1ef624ff973.png",
+    description:
+      "Sweet, luscious condensed creamer infused with the vibrant fragrance and honeydew sweetness of ripe Philippine cantaloupe melon. Boasts a sunny pastel-orange tone and a creamy, thick consistency that transforms cold refreshments and home bakes.",
+    cookingTips:
+      "The ultimate shortcut for Filipino Melon Samalamig (melon cooler drink): mix with cold water, shredded cantaloupe melon shreds, and ice. Also sensational poured over shaved ice, fruit cocktails, shaved-melon desserts, and summer ice candies.",
+  },
+  {
+    slug: "century-tuna-flakes-in-hot-and-spicy-sauce-180g",
+    name: "Century Tuna Flakes in Hot & Spicy Sauce",
+    brand: "Century Tuna (The Leading Tuna Brand)",
+    category: "TINS · Canned Seafood & Meats",
+    size: "180g / 6.35 oz · Easy-Open Can",
+    origin: "Product of the Philippines · Halal Certified",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/cac2473b-86d3-4f7c-9ca9-c5afcaad308a.png",
+    description:
+      "The all-time favourite fiery pantry staple from the Philippines' leading tuna brand. Flakes of wild-caught oceanic tuna steeped in a zesty, spiced oil infused with chili peppers, onion, garlic, and cracked pepper. Rich in Omega-3 DHA, low in cholesterol, with a fiery pepper punch that awakens any meal.",
+    cookingTips:
+      "Warm in a pan with diced red onions and a squeeze of calamansi or lemon, then serve immediately with steaming garlic fried rice (sinangag) and a fried egg. Also brilliant sautéed with sotanghon noodles or used as a zesty topping for hot crackers and pizza.",
+  },
+  {
+    slug: "jersey-mango-flavoured-sweetened-condensed-creamer-390g",
+    name: "Jersey Mango Flavoured Sweetened Condensed Creamer",
+    brand: "Jersey Quality",
+    category: "TINS · Sweetened Condensed Creamer & Baking",
+    size: "Net Wt. 390g · Can",
+    origin: "Product of the Philippines · Dessert Specialty",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/406cc9ad-7f82-4e5e-bbfd-308809da6591.png",
+    description:
+      "A tribute to the sweet golden Philippine Carabao mango. Rich, velvety sweetened condensed creamer infused with authentic tropical mango aroma and a warm golden hue. Thick, sweet, and bursting with sunny fruit flavour.",
+    cookingTips:
+      "Ideal for layering into Mango Float (Filipino Graham cake), mango gelatin molds, and mango bingsu or halo-halo. Whisk into hot milk or iced tea for a creamy tropical milk tea, or drizzle generously over warm waffles and fresh sliced fruits.",
+  },
 ];
