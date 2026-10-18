@@ -141,4 +141,74 @@ export const FILIPINO_TINS: Product[] = [
     cookingTips:
       "Empty contents into a small saucepan or microwave-safe bowl and heat until steaming and fragrant. Serve directly as an ulam over hot steamed rice alongside crispy lechon kawali, fried fish (daing na bangus), or grilled pork belly (liempo).",
   },
+  {
+    slug: "jersey-coconut-pandan-buko-pandan-condensed-creamer-390g",
+    name: "Jersey Coconut Pandan (Buko Pandan) Flavoured Condensed Creamer",
+    brand: "Jersey Quality",
+    category: "TINS · Sweetened Condensed Creamer & Baking",
+    size: "Net Wt. 390g · Can",
+    origin: "Product of the Philippines · Dessert Specialty",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/4b01484e-e2e8-428a-8c9c-81b918c2e737.png",
+    description:
+      "Rich, silky sweetened condensed creamer infused with the fragrant, grassy-sweet aroma of fragrant pandan leaves and luscious coconut (buko). Features an enticing light green hue and a velvety sweet richness that brings instant tropical elegance to Philippine bakery treats and drinks.",
+    cookingTips:
+      "The secret ingredient for heavenly Buko Pandan salad, jelly flans, and halo-halo toppings. Mix with shredded young coconut and green gulaman jelly cubes, or stir a generous spoonful into iced milk, matcha, coffee, or homemade ice candies.",
+  },
+  {
+    slug: "ladys-choice-filipino-style-liver-spread-85g",
+    name: "Lady's Choice Filipino Style Liver Spread",
+    brand: "Lady's Choice (Delicious Wholesome)",
+    category: "TINS · Canned Meats & Stew Bases",
+    size: "Short Tin · Sterilised Pork & Beef Meat Spread",
+    origin: "Product of the Philippines · Classic Recipe",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/ee7835c5-0349-4692-9775-db76658cf00f.png",
+    description:
+      "The indispensable flavor base of Philippine fiesta cooking. Specially crafted from finely ground beef, pork, and rich pork liver seasoned with tomato concentrate, breadcrumbs, and savory spices. Adds an irreplaceable velvety richness, deep savoury depth, and iconic body to slow-cooked meats.",
+    cookingTips:
+      "Essential for authentic Beef Caldereta, Pork Menudo, and Mechado: stir 2 to 3 tablespoons into the tomato sauce during the final 15 minutes of simmering. Also delicious spread generously warm inside freshly baked pandesal rolls for breakfast or merienda.",
+  },
+  {
+    slug: "purefoods-corned-beef-loaf-340g",
+    name: "Purefoods Corned Beef Loaf",
+    brand: "Purefoods (San Miguel Pure Foods Heritage)",
+    category: "TINS · Canned Meats & Breakfast Specialties",
+    size: "Net Wt. 12 oz (340g) · Trapezoidal Key-Open Can",
+    origin: "Distributed by San Miguel Pure Foods · Halal Certified",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/c9943351-c2bd-4b05-ad23-5b569bd82b29.png",
+    description:
+      "The premier canned meat classic trusted across Filipino households. Solid-pack cured beef loaf crafted with fine beef cuts, natural spices, and savory seasoning. Known for its firm, sliceable texture and savory, comforting flavor profile that pairs effortlessly with eggs and hot garlic rice.",
+    cookingTips:
+      "Use the included key to open the can, slide the loaf onto a cutting board, and cut into 1/2-inch thick slices. Pan-fry in a lightly oiled skillet over medium heat until both sides develop a crispy golden-brown crust. Serve with sinangag (garlic fried rice) and a sunny-side-up egg for a legendary Corned Beef 'Silog' breakfast.",
+  },
+  {
+    slug: "temple-brand-fermented-salted-black-beans-tausi-180g",
+    name: "Temple Brand Fermented Salted Black Beans (Tausi)",
+    brand: "Temple Brand (Since 1938 · Authentic Heritage)",
+    category: "TINS · Traditional Seasoning & Pantry Staples",
+    size: "Net Wt. 180g · Classic Lithographed Can",
+    origin: "Product of the Philippines · Authentic Fermented Tausi",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/4dde35a1-4d40-43ae-98b9-d56f635a9501.png",
+    description:
+      "Produced continuously since 1938, Temple Brand is the benchmark fermented black bean brand in the Philippines. Whole black soybeans cured and naturally fermented with iodized salt and water to produce intense, umami-rich savory fermented goodness that forms the backbone of Chinese-Filipino heritage dishes.",
+    cookingTips:
+      "Rinse lightly if you prefer milder saltiness, or add directly to the wok when sautéing garlic and ginger. Crucial for Fish with Tausi and Tofu, Braised Pork Spareribs with Black Beans, and Ginisang Ampalaya (sautéed bitter melon with egg and tausi).",
+  },
+  {
+    slug: "jersey-purple-yam-ube-condensed-creamer-390g",
+    name: "Jersey Purple Yam (Ube) Flavoured Condensed Creamer",
+    brand: "Jersey Quality",
+    category: "TINS · Sweetened Condensed Creamer & Baking",
+    size: "Net Wt. 390g · Can",
+    origin: "Product of the Philippines · Dessert Specialty",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/39963425-48ce-4334-9c87-b05bf6bb1b9f.png",
+    description:
+      "A vibrant Filipino baking and dessert sensation. Rich, velvety sweetened condensed creamer infused with authentic purple yam (ube) flavor and rich purple hue. Delivers the signature earthy, nutty-sweet notes of Philippine ube without needing to boil and mash whole yams.",
+    cookingTips:
+      "Perfect for making Ube Leche Flan, Ube Halaya spreads, ube crinkles, and ube chiffon cakes. Also makes a spectacular drizzle over shaved-ice Halo-Halo, pancakes, or mixed into steamed milk for hot or iced Ube Lattes.",
+  },
 ];
