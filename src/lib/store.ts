@@ -7,6 +7,7 @@ import { FILIPINO_LIQUID_CONDIMENTS } from "./filipino-liquid";
 import { FILIPINO_PASTA_AND_SAUCES } from "./filipino-pasta-sauces";
 import { FILIPINO_POWDER_MIXES } from "./filipino-powder-mixes";
 import { FILIPINO_TINS } from "./filipino-tins";
+import { FILIPINO_INSTANT_FOOD } from "./filipino-instant-food";
 
 export const STORE = {
   name: "Sumang Oriental Store",
@@ -283,6 +284,13 @@ export const FOOD_SECTIONS: FoodSection[] = [
             blurb:
               "Pancit canton, bihon, sotanghon and miki - noodles for everyday Filipino dishes.",
             products: FILIPINO_COOKING_NOODLES,
+          },
+          {
+            slug: "instant-food-soup-noodles",
+            name: "Instant Food (soup, noodles)",
+            blurb:
+              "Quick-prep Filipino favourites: Lucky Me! Pancit Canton (Kalamansi, Chilimansi, Extra Hot Chili), Instant Batchoy with crunchy chicharon bits, and Pinoy's Choice Super Mei! Chow Mein.",
+            products: FILIPINO_INSTANT_FOOD,
           },
           {
             slug: "tins",
