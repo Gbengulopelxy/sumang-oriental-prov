@@ -211,4 +211,74 @@ export const FILIPINO_LIQUID_CONDIMENTS: Product[] = [
     cookingTips:
       "Serve as a classic dipping sauce seasoned with freshly squeezed calamansi, diced fresh tomatoes, and hot siling labuyo alongside grilled fish, steamed okra, and boiled eggplant, or stir into Dinengdeng and Pinakbet.",
   },
+  {
+    slug: "good-sense-real-squeezed-calamansi-extract-150ml",
+    name: "Good Sense Real Squeezed Calamansi Extract",
+    brand: "Good Sense (100% Philippine Lemon · with Pulpbits)",
+    category: "Condiments & Sauces · Liquid",
+    size: "150 ml (5.07 US fl. oz.) · Glass Bottle",
+    origin: "Product of the Philippines",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/b9b5ec73-9ccf-4318-84f3-c322c8adb7fc.png",
+    description:
+      "100% pure Philippine calamansi extract freshly squeezed with real citrus pulpbits visible inside. Brings the intensely fragrant, tart, floral acidity of fresh native calamansi to your cooking without the hassle of slicing and squeezing fresh fruit.",
+    cookingTips:
+      "Always shake well before use. Mix directly with Datu Puti or Silver Swan soy sauce for instant Toyomansi dipping sauce, stir into cold water with honey for refreshing Calamansi juice, or use to brighten Bistek Tagalog and Pancit.",
+  },
+  {
+    slug: "datu-puti-sukang-maasim-cane-vinegar-1l",
+    name: "Datu Puti Vinegar (Sukang Maasim)",
+    brand: "Datu Puti (NutriAsia · 4.5% Acidity)",
+    category: "Condiments & Sauces · Liquid",
+    size: "1 Litre (33.81 fl. oz.)",
+    origin: "Product of the Philippines",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/c64fdae3-5338-4334-aac2-b39526175786.png",
+    description:
+      "The quintessential Filipino cane vinegar found in almost every home across the Philippines. Naturally fermented from sugarcane molasses to 4.5% acidity with a sharp, clean sour profile that defines authentic Philippine homestyle cooking.",
+    cookingTips:
+      "The definitive vinegar for authentic Pork and Chicken Adobo, Paksiw na Bangus, and Sinangag garlic fried rice dipping sauce when paired with crushed fresh garlic and sea salt.",
+  },
+  {
+    slug: "tuka-spiced-vinegar-regular-750ml",
+    name: "TU'KÂ Spiced Vinegar (Regular · Mauutal Ka Ta Talap!)",
+    brand: "TU'KÂ Spiced Vinegar (Artisanal Blend)",
+    category: "Condiments & Sauces · Liquid",
+    size: "750 ml (25.36 oz) · Glass Bottle",
+    origin: "Product of the Philippines",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/a9462d88-c0f7-476d-8fa0-3a27c7d97a11.png",
+    description:
+      "Artisanal Philippine spiced vinegar naturally brewed and infused with aromatics, garlic, and selected spices under the catchphrase 'Mauutal Ka Ta Talap!'. Offers a perfectly balanced sour, savory, and zesty bite with a rich dark amber hue.",
+    cookingTips:
+      "Shake well before use. An all-around table condiment for dipping crispy chicharon, lechon kawali, grilled pork belly (liempo), fried tilapia, and lumpia shanghai, or use as a salad dressing and marinade enhancer.",
+  },
+  {
+    slug: "good-sense-real-squeezed-spicy-calamansi-extract-150ml",
+    name: "Good Sense Real Squeezed Spicy Calamansi Extract with Chili",
+    brand: "Good Sense (Philippine Lemon with Chili · with Pulpbits)",
+    category: "Condiments & Sauces · Liquid",
+    size: "150 ml (5.07 US fl. oz.) · Glass Bottle",
+    origin: "Product of the Philippines",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/68c2f521-2834-4b24-a4fc-6694a8ab12b9.png",
+    description:
+      "Real squeezed Philippine calamansi citrus juice infused with spicy native chili and natural citrus pulpbits. Delivers an immediate blast of bright floral citrus followed by a fiery chili kick, creating the perfect ready-made spicy sawsawan base.",
+    cookingTips:
+      "Shake vigorously before pouring. Add a splash to soy sauce or fish sauce (patis) for the classic sawsawan with Inasal grilled chicken, grilled bangus, fried pork chops, and hot bowls of Arroz Caldo.",
+  },
+  {
+    slug: "tuka-spiced-vinegar-fiery-750ml",
+    name: "TU'KÂ Spiced Vinegar (Fiery 3-Chili · Mauutal Ka Ta Talap!)",
+    brand: "TU'KÂ Spiced Vinegar (Extra Hot Fiery Edition)",
+    category: "Condiments & Sauces · Liquid",
+    size: "750 ml (25.36 oz) · Glass Bottle",
+    origin: "Product of the Philippines",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/5c22b58c-2445-4edb-b0f0-585cfa77a2b7.png",
+    description:
+      "The extra spicy 'Fiery' 3-chili heat rating edition of TU'KÂ Spiced Vinegar. Loaded with crushed hot chili peppers, garlic, and native aromatics densely suspended throughout the bottle for those who crave serious authentic Philippine heat.",
+    cookingTips:
+      "Shake well before each pour to disperse the chili seeds and aromatics evenly. Outstanding dip for fatty fried dishes like crispy pata, lechon kawali, chicharon bulaklak, and Ilocos bagnet to cut through richness with fiery sour flavor.",
+  },
 ];
