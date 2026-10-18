@@ -5,7 +5,7 @@ export const FILIPINO_PASTA_AND_SAUCES: Product[] = [
     slug: "mang-tomas-all-purpose-sauce-550g",
     name: "Mang Tomas All-Purpose Sauce (Large Glass Bottle)",
     brand: "Mang Tomas (NutriAsia · UFC)",
-    category: "Condiments & Sauces · Pasta & Sauces",
+    category: "Condiments & Sauces · Paste & Sauces",
     size: "550g / 19.40 oz · Tall Glass Bottle",
     origin: "Product of the Philippines · Halal Certified",
     image:
@@ -19,7 +19,7 @@ export const FILIPINO_PASTA_AND_SAUCES: Product[] = [
     slug: "royal-rich-and-thick-spaghetti-sauce-filipino-style-900g",
     name: "Royal Rich & Thick Spaghetti Sauce (Filipino Style)",
     brand: "Royal (RFM Corporation · Heritage Brand)",
-    category: "Condiments & Sauces · Pasta & Sauces",
+    category: "Condiments & Sauces · Paste & Sauces",
     size: "900g (31.75 oz) · Pouch",
     origin: "Product of the Philippines · Halal Certified",
     image:
@@ -33,7 +33,7 @@ export const FILIPINO_PASTA_AND_SAUCES: Product[] = [
     slug: "andoks-litson-sauce-all-purpose-340g",
     name: "Andok's Litson Sauce (All Purpose Sauce)",
     brand: "Andok's (Pambansang Litson Manok Heritage)",
-    category: "Condiments & Sauces · Pasta & Sauces",
+    category: "Condiments & Sauces · Paste & Sauces",
     size: "340g / 12 fl. oz. · Glass Bottle",
     origin: "Product of the Philippines · A Property of Andok's",
     image:
@@ -47,7 +47,7 @@ export const FILIPINO_PASTA_AND_SAUCES: Product[] = [
     slug: "dagupan-spicy-guisado-bagoong-sauteed-shrimp-paste-250g",
     name: "Dagupan Spicy Guisado Bagoong (Sauteed Shrimp Paste)",
     brand: "Dagupan Brand (Authentic Philippine Heritage)",
-    category: "Condiments & Sauces · Pasta & Sauces",
+    category: "Condiments & Sauces · Paste & Sauces",
     size: "250g / 8.82 oz · Glass Jar",
     origin: "Product of Dagupan, Pangasinan, Philippines",
     image:
@@ -61,7 +61,7 @@ export const FILIPINO_PASTA_AND_SAUCES: Product[] = [
     slug: "del-monte-sweet-style-spaghetti-sauce-900g",
     name: "Del Monte Sweet Style Spaghetti Sauce",
     brand: "Del Monte Quality (100 Years of Nourishing Goodness)",
-    category: "Condiments & Sauces · Pasta & Sauces",
+    category: "Condiments & Sauces · Paste & Sauces",
     size: "900g · Stand-Up Pouch",
     origin: "Product of the Philippines · Made with 100% Real Tomatoes",
     image:

@@ -261,7 +261,7 @@ export const FOOD_SECTIONS: FoodSection[] = [
               },
               {
                 slug: "pasta-and-sauces",
-                name: "Pasta & Sauces",
+                name: "Paste & Sauces",
                 blurb:
                   "Iconic Filipino spaghetti sauces, savory Mang Tomas and Andok's all-purpose litson sauces, and spicy sautéed bagoong.",
                 products: FILIPINO_PASTA_AND_SAUCES,
