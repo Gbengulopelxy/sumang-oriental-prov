@@ -71,4 +71,74 @@ export const FILIPINO_TINS: Product[] = [
     cookingTips:
       "Guisado style is best: sauté minced garlic and onions in a little oil, pour in the entire can of 555 Sardines with its rich sauce, add a squeeze of calamansi or vinegar, and simmer for 3 minutes. Stir in chopped pechay, malunggay leaves, or cook with sotanghon/miswa noodles for a soul-warming rainy-day soup.",
   },
+  {
+    slug: "century-tuna-flakes-with-calamansi-flavour-180g",
+    name: "Century Tuna Flakes with Calamansi Flavour",
+    brand: "Century Tuna (The Leading Tuna Brand)",
+    category: "TINS · Canned Seafood & Meats",
+    size: "180g / 6.35 oz · Easy-Open Can",
+    origin: "Product of the Philippines · Halal Certified",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/ebb5edd3-7fe8-4a12-acf2-e037be348c41.png",
+    description:
+      "Succulent flakes of premium oceanic tuna infused with the bright, citrusy zing of real Philippine calamansi lime. Perfectly balanced savory seasoning with an uplifting citrus zest that cuts through the rich tuna meat. Rich in Omega-3 DHA, low in cholesterol, and packed with lean protein.",
+    cookingTips:
+      "Ready to eat straight out of the can with hot garlic rice (sinangag) or tucked into freshly toasted pandesal. Also fantastic tossed cold through a crisp green salad, mixed with diced red onions and mayonnaise for a zesty tuna sandwich spread, or stirred into hot pasta.",
+  },
+  {
+    slug: "555-spanish-style-sardines-in-soybean-oil-155g",
+    name: "555 Spanish Style Sardines in Soybean Oil",
+    brand: "555 Sardines (Ang Paborito ng Pamilyang Pilipino)",
+    category: "TINS · Canned Fish",
+    size: "155g (5.47 oz) · Can",
+    origin: "Product of the Philippines · Rich in Calcium & Omega-3",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/13ef8039-b9bf-44e1-b5de-5173161a5b76.png",
+    description:
+      "The classic yellow-label Philippine favorite. Choice whole sardines slow-steeped in golden soybean oil with sliced chili peppers, peppercorns, and pickling spices in the authentic Spanish escabeche tradition. Delivers a delicate spicy warmth, tender melt-in-your-mouth fish texture, and an aromatic spiced oil that elevates any meal.",
+    cookingTips:
+      "Serve warm over hot white rice, allowing the fragrant spiced oil to drizzle into the rice grains. Ideal for making Spanish Sardine Pasta: gently flake the sardines in a pan with sautéed garlic, capers, and black olives, then toss with cooked spaghetti and a squeeze of calamansi.",
+  },
+  {
+    slug: "century-tuna-flakes-in-caldereta-style-sauce-180g",
+    name: "Century Tuna Flakes in Caldereta Style Sauce",
+    brand: "Century Tuna (The Leading Tuna Brand)",
+    category: "TINS · Canned Seafood & Meats",
+    size: "180g / 6.35 oz · Easy-Open Can",
+    origin: "Product of the Philippines · Halal Certified",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/c38a7b87-8e5f-4ae3-999a-5eb533ee19be.png",
+    description:
+      "The rich, festive flavors of Philippine fiesta Caldereta stew reimagined with tender flakes of wild-caught oceanic tuna. Simmered in a thick, savory tomato gravy subtly spiced with chilies, bell peppers, garlic, and liver-style seasoning notes for that signature hearty caldereta umami. Packed with lean protein and Omega-3 DHA.",
+    cookingTips:
+      "Warm in a pan and serve alongside steaming jasmine rice for a fast, satisfying weekday lunch. To make it a full fiesta dish, sauté with diced potatoes, carrots, and green bell peppers before pouring in the can of caldereta tuna.",
+  },
+  {
+    slug: "mega-sardines-spanish-style-hot-155g",
+    name: "Mega Sardines Spanish Style (Hot) in Oil",
+    brand: "Mega Sardines (Guaranteed Fresh · From Catching to Canning)",
+    category: "TINS · Canned Fish",
+    size: "Net Wt. 155g (5.5 oz) · Easy-Open Can",
+    origin: "Product of the Philippines · Halal Certified · Source of Omega-3",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/584fb6d9-0b8b-455d-959b-fc1a0868eadb.png",
+    description:
+      "Packed fresh within 12 hours from catch to can. Mega's deep-blue label Spanish Style sardines feature tender, whole premium sardines immersed in spiced oil with hot chili peppers, peppercorns, and bay leaf. Famous for its clean, fresh fish flavor, firm texture, and a satisfying spicy kick.",
+    cookingTips:
+      "Pull the easy-open ring and spoon the sardines and spiced oil directly over steaming sinangag (garlic rice) or alongside fried eggs for a premier 'Silog' breakfast. Exceptional when flaked into an olive-oil aglio e olio pasta.",
+  },
+  {
+    slug: "cabalen-signatures-taro-leaves-in-coconut-milk-gatang-laing-150g",
+    name: "Cabalen Signatures Taro Leaves in Coconut Milk (Gatang Laing)",
+    brand: "Cabalen Signatures (Pampanga Heritage)",
+    category: "TINS · Ready-to-Eat Vegetable Specialties",
+    size: "Net Wt. 150g (5.29 oz) · No Preservatives",
+    origin: "Product of the Philippines · Authentic Bicolano Style",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/eba9622b-522a-44ae-9d0d-93bebd2f33c9.png",
+    description:
+      "An authentic Philippine culinary masterpiece from renowned heritage brand Cabalen. Tender, sun-dried taro leaves slowly simmered in rich, creamy coconut milk (kakang gata) with authentic shrimp paste (bagoong), ginger, and fiery siling labuyo chili peppers. Silky, rich, mildly spicy, and deeply comforting with zero preservatives.",
+    cookingTips:
+      "Empty contents into a small saucepan or microwave-safe bowl and heat until steaming and fragrant. Serve directly as an ulam over hot steamed rice alongside crispy lechon kawali, fried fish (daing na bangus), or grilled pork belly (liempo).",
+  },
 ];

@@ -288,7 +288,7 @@ export const FOOD_SECTIONS: FoodSection[] = [
             slug: "tins",
             name: "TINS",
             blurb:
-              "Filipino canned goods - Century tuna in adobo, 555 sardines, Del Monte fiesta fruit cocktail, and Señorita cooked peas.",
+              "Filipino canned goods - Century tuna (calamansi, caldereta, adobo), 555 & Mega Spanish-style sardines, Cabalen Laing, and Del Monte fruit cocktail.",
             products: FILIPINO_TINS,
           },
           {
