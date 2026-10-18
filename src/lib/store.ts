@@ -4,6 +4,7 @@
 
 import { FILIPINO_COOKING_NOODLES } from "./filipino-noodles";
 import { FILIPINO_LIQUID_CONDIMENTS } from "./filipino-liquid";
+import { FILIPINO_PASTA_AND_SAUCES } from "./filipino-pasta-sauces";
 
 export const STORE = {
   name: "Sumang Oriental Store",
@@ -257,6 +258,13 @@ export const FOOD_SECTIONS: FoodSection[] = [
                 blurb:
                   "Essential bottled soy sauces, cane vinegars, and classic paired value packs for authentic adobo, sawsawan dips, and marinades.",
                 products: FILIPINO_LIQUID_CONDIMENTS,
+              },
+              {
+                slug: "pasta-and-sauces",
+                name: "Pasta & Sauces",
+                blurb:
+                  "Iconic Filipino spaghetti sauces, savory Mang Tomas and Andok's all-purpose litson sauces, and spicy sautéed bagoong.",
+                products: FILIPINO_PASTA_AND_SAUCES,
               },
             ],
           },
