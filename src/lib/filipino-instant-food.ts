@@ -71,4 +71,74 @@ export const FILIPINO_INSTANT_FOOD: Product[] = [
     cookingTips:
       "Cook noodles in boiling water for 3 minutes. While cooking, blend the calamansi seasoning powder, sweet soy sauce, and golden oil packets onto a plate. Drain noodles thoroughly, toss until evenly coated, and enjoy hot with toasted garlic, sliced hard-boiled eggs, or hotdogs.",
   },
+  {
+    slug: "nissin-yakisoba-spicy-chicken-flavor-59g",
+    name: "Nissin Yakisoba Instant Pancit Spicy Chicken Flavor",
+    brand: "Nissin (Yakisoba Instant Pancit)",
+    category: "Instant Food (soup, noodles) · Yakisoba Stir-Fried",
+    size: "59g (2.08 oz) · With Real Vegetables",
+    origin: "Authentic Philippine Nissin Formulation",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/d383188d-c967-40ab-8919-1ba48884f019.png",
+    description:
+      "A beloved Japanese-Filipino fusion favorite. Flat, springy yakisoba noodles infused with savoury roasted chicken goodness, a zesty kick of spice, and real dehydrated vegetable flakes that rehydrate in the boiling water. Quick, distinctively smoky-savoury, and perfectly seasoned.",
+    cookingTips:
+      "Cook noodles and vegetable flakes in boiling water for 3 minutes. While boiling, blend the seasoning powder and rich flavouring oil together on a plate. Drain noodles thoroughly, transfer, and toss until every ribbon-style noodle is fully coated.",
+  },
+  {
+    slug: "lucky-me-pancit-canton-original-flavor-80g",
+    name: "Lucky Me! Pancit Canton Original Flavor",
+    brand: "Lucky Me! (The Undisputed Pinoy Favorite)",
+    category: "Instant Food (soup, noodles) · Pancit Canton",
+    size: "80g e · Instant Stir-Fried Noodles",
+    origin: "Product of the Philippines · Source of Protein & Iron",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/c3882e83-845e-47b9-b1a2-3d951abb0baa.png",
+    description:
+      "The legendary original blend that started the nationwide pancit canton craze across the Philippines. Deliciously mild, balanced savoury-sweet soy seasoning paired with rich infused garlic oil and springy wheat noodles. Ideal for kids and anyone who wants timeless Pinoy merienda comfort without heat.",
+    cookingTips:
+      "Boil noodles in water for 3 minutes. Blend the seasoning packet and aromatic oil sachet on a plate. Drain noodles well, tip onto the plate, and stir until completely coated. Top with shredded chicken, shrimp, or a golden fried egg.",
+  },
+  {
+    slug: "nissin-cup-noodles-hot-creamy-seafood-flavor-40g",
+    name: "Nissin Cup Noodles Hot Creamy Seafood Flavor",
+    brand: "Nissin Cup Noodles",
+    category: "Instant Food (soup, noodles) · Cup Noodle Soup",
+    size: "40g e · Instant Noodle Soup in a Cup",
+    origin: "Authentic Philippine Nissin Cup Heritage",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/4c57361e-7d06-4ca5-b3fa-9b3c78230bf7.png",
+    description:
+      "A cult-favorite Philippine convenience cup snack. Velvety, milky-rich seafood broth blended with a warm spicy chili kick, tender cup noodles, and savory marine notes. In its self-contained insulated cup, it is ready to enjoy anywhere with just hot water, no pots or strainer required.",
+    cookingTips:
+      "Peel open lid halfway, empty seasoning contents, and pour boiling water up to the inner fill line. Close the lid tightly and let steep for 3 minutes. Stir well from the bottom up to dissolve the creamy broth completely and enjoy piping hot.",
+  },
+  {
+    slug: "lucky-me-instant-mami-spicy-labuyo-chicken-55g",
+    name: "Lucky Me! Instant Mami Spicy Labuyo Chicken Flavor",
+    brand: "Lucky Me! (Spicier! Instant Mami)",
+    category: "Instant Food (soup, noodles) · Mami Noodle Soup",
+    size: "55g e · No Artificial Preservatives Added",
+    origin: "Product of the Philippines · Siling Labuyo Heat",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/8b658cde-a4a8-4afd-84b4-8018f8196338.png",
+    description:
+      "A fiery twist on classic Pinoy chicken mami noodle soup. Features authentic native Philippine siling labuyo (bird's eye chili) heat that warms the palate without overpowering the golden, savory simmered chicken broth and tender wavy mami egg noodles. Made with no preservatives added.",
+    cookingTips:
+      "Cook noodles in 2 cups (400ml) of boiling water for 3 minutes. Stir in the spicy chicken soup base packet and seasoned chili oil until thoroughly dissolved. Serve piping hot with blanched bok choy, shredded boiled chicken breast, and red onion rings.",
+  },
+  {
+    slug: "lucky-me-instant-mami-beef-na-beef-flavor-55g",
+    name: "Lucky Me! Instant Mami Beef na Beef Flavor",
+    brand: "Lucky Me! (High in Iron)",
+    category: "Instant Food (soup, noodles) · Mami Noodle Soup",
+    size: "55g e · Halal Certified · High in Iron",
+    origin: "Product of the Philippines · Rich Simmered Beef Broth",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/f8e45fa6-068d-41fe-9cf6-1f4ed1165466.png",
+    description:
+      "The undisputed Pinoy rainy-day comfort noodle soup. 'Beef na Beef' delivers an intensely hearty, slow-simmered beef bone and marrow flavor paired with sweet red onion accents and classic tender wavy mami noodles. Halal certified, fortified with iron, and universally loved across Filipino homes.",
+    cookingTips:
+      "Boil noodles in 2 cups (400ml) of boiling water for 3 minutes. Stir in the beef seasoning packet and aromatic marrow-flavored oil. Garnish with tender beef brisket slices, chopped spring onions, and a soft-boiled egg for a hearty meal.",
+  },
 ];
