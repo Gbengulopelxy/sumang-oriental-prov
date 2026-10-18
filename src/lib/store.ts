@@ -5,6 +5,7 @@
 import { FILIPINO_COOKING_NOODLES } from "./filipino-noodles";
 import { FILIPINO_LIQUID_CONDIMENTS } from "./filipino-liquid";
 import { FILIPINO_PASTA_AND_SAUCES } from "./filipino-pasta-sauces";
+import { FILIPINO_POWDER_MIXES } from "./filipino-powder-mixes";
 
 export const STORE = {
   name: "Sumang Oriental Store",
@@ -265,6 +266,13 @@ export const FOOD_SECTIONS: FoodSection[] = [
                 blurb:
                   "Iconic Filipino spaghetti sauces, savory Mang Tomas and Andok's all-purpose litson sauces, and spicy sautéed bagoong.",
                 products: FILIPINO_PASTA_AND_SAUCES,
+              },
+              {
+                slug: "powder-mixes",
+                name: "Powder Mixes",
+                blurb:
+                  "All-in-one seasoning granules, sinigang broth mixes, and dry seasoning blends to bring homestyle Filipino flavor to your cooking.",
+                products: FILIPINO_POWDER_MIXES,
               },
             ],
           },
