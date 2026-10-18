@@ -281,4 +281,18 @@ export const FILIPINO_TINS: Product[] = [
     cookingTips:
       "Ideal for layering into Mango Float (Filipino Graham cake), mango gelatin molds, and mango bingsu or halo-halo. Whisk into hot milk or iced tea for a creamy tropical milk tea, or drizzle generously over warm waffles and fresh sliced fruits.",
   },
+  {
+    slug: "century-tuna-flakes-in-oil-180g",
+    name: "Century Tuna Flakes in Oil",
+    brand: "Century Tuna (The Leading Tuna Brand)",
+    category: "TINS · Canned Seafood & Meats",
+    size: "180g / 6.35 oz · Easy-Open Can",
+    origin: "Product of the Philippines · Halal Certified",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/36a61643-e562-43fa-9e5a-e7b7fb385a49.png",
+    description:
+      "The quintessential classic from the Philippines' leading tuna brand. Delicate, succulent flakes of premium wild-caught oceanic tuna steeped in pure vegetable oil with subtle savory seasoning. Packed with heart-healthy Omega-3 DHA, low in cholesterol, and rich in lean protein.",
+    cookingTips:
+      "Delicious eaten straight from the can with hot garlic rice or packed into freshly toasted pandesal. For a comforting breakfast, sauté lightly with sliced onions, diced tomatoes, and a squeeze of calamansi, or drain and toss into crisp garden salads, macaroni tuna salads, and creamy tuna pasta.",
+  },
 ];
