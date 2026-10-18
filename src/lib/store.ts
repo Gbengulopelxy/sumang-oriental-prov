@@ -6,6 +6,7 @@ import { FILIPINO_COOKING_NOODLES } from "./filipino-noodles";
 import { FILIPINO_LIQUID_CONDIMENTS } from "./filipino-liquid";
 import { FILIPINO_PASTA_AND_SAUCES } from "./filipino-pasta-sauces";
 import { FILIPINO_POWDER_MIXES } from "./filipino-powder-mixes";
+import { FILIPINO_TINS } from "./filipino-tins";
 
 export const STORE = {
   name: "Sumang Oriental Store",
@@ -284,9 +285,11 @@ export const FOOD_SECTIONS: FoodSection[] = [
             products: FILIPINO_COOKING_NOODLES,
           },
           {
-            slug: "tins-instant-noodles",
-            name: "TINS Instant Noodles",
-            blurb: "Quick instant noodle packs and cups for a fast Filipino-style meal.",
+            slug: "tins",
+            name: "TINS",
+            blurb:
+              "Filipino canned goods - Century tuna in adobo, 555 sardines, Del Monte fiesta fruit cocktail, and Señorita cooked peas.",
+            products: FILIPINO_TINS,
           },
           {
             slug: "jars",
