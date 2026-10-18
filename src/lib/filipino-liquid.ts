@@ -281,4 +281,60 @@ export const FILIPINO_LIQUID_CONDIMENTS: Product[] = [
     cookingTips:
       "Shake well before each pour to disperse the chili seeds and aromatics evenly. Outstanding dip for fatty fried dishes like crispy pata, lechon kawali, chicharon bulaklak, and Ilocos bagnet to cut through richness with fiery sour flavor.",
   },
+  {
+    slug: "suka-pinakurat-extra-hot-spiced-coconut-vinegar-750ml",
+    name: "Suka Pinakurat Extra Hot Spiced Coconut Vinegar",
+    brand: "Green Gold Gourmet (Sawsawan ng Bayan · The Original)",
+    category: "Condiments & Sauces · Liquid",
+    size: "750 ml · Tall Glass Bottle",
+    origin: "Proudly Made in Iligan City, Philippines",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/dbfeb7bc-e663-4f78-a71a-304b9b21f24b.png",
+    description:
+      "The legendary Philippine coconut sap vinegar (suka tubâ) that took the archipelago by storm. Naturally fermented from 100% pure fermented coconut nectar and steeped with crushed hot siling labuyo chilies, native garlic, onions, ginger, and sweet peppers with zero artificial additives.",
+    cookingTips:
+      "Shake well before opening to suspend the settled aromatic spices. The gold standard sawsawan dip for whole roast lechon, lechon kawali, charcoal pork barbecue, grilled tuna belly, and crispy fried bangus.",
+  },
+  {
+    slug: "suka-pinakurat-extra-hot-spiced-coconut-vinegar-375ml",
+    name: "Suka Pinakurat Extra Hot Spiced Coconut Vinegar (Flask Bottle)",
+    brand: "Green Gold Gourmet (Sawsawan ng Bayan · The Original)",
+    category: "Condiments & Sauces · Liquid",
+    size: "375 ml · Glass Flask Bottle",
+    origin: "Proudly Made in Iligan City, Philippines",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/a9cde59d-7cff-46b5-8988-0b152aa4431e.png",
+    description:
+      "The beloved 375ml table-size flask bottle of the original Iligan City Pinakurat spiced coconut vinegar. Crafted from 85% fermented coconut sap infused with 6% native chilies, 4% garlic, 2% onions, 1% ginger, and sweet peppers for an unmistakable spicy sour punch.",
+    cookingTips:
+      "Always give the flask a vigorous shake before pouring into dipping bowls. Ideal table companion for chicharon, fried lumpiang shanghai, crispy calamares, and boiled eggs (tokwa't baboy).",
+  },
+  {
+    slug: "suka-pinakurat-sweetened-extra-hot-coconut-vinegar-250ml",
+    name: "Suka Pinakurat Sweetened Extra Hot Coconut Vinegar",
+    brand: "Green Gold Gourmet (Sweetened Pink Label Edition)",
+    category: "Condiments & Sauces · Liquid",
+    size: "250 ml · Glass Flask Bottle",
+    origin: "Product of Iligan City, Philippines",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/12911fa2-4320-477e-a2a0-6d55eb3a5262.png",
+    description:
+      "The signature Sweetened variant of Suka Pinakurat featuring the iconic pink label. Perfectly balances the sharp sourness of fermented coconut sap vinegar and fiery native chili heat with a mellow touch of pure cane sugar for a sweet, spicy, and tangy harmony.",
+    cookingTips:
+      "Shake well before use. The ultimate dipping condiment for crispy fried chicken, sweet Filipino longganisa, fried tofu, ukoy shrimp patties, and spring rolls.",
+  },
+  {
+    slug: "silver-swan-special-soy-sauce-jug-1l",
+    name: "Silver Swan Special Soy Sauce (Easy-Pour Handle Jug)",
+    brand: "Silver Swan (Golden Shell Awardee · Special Brew)",
+    category: "Condiments & Sauces · Liquid",
+    size: "1 Litre / 34 fl oz (1000 ml) · Heavy-Duty Handle Jug",
+    origin: "Product of the Philippines for Export · Buy Pinoy",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/ba72718f-86ed-4380-8117-75cea1fe540f.png",
+    description:
+      "The classic Silver Swan Special Soy Sauce presented in a robust ergonomic handle jug with the signature embossed swan motif. Brewed from selected soybean extract, wheat, and iodized salt for a lustrous deep dark color and rich, well-rounded savory umami profile.",
+    cookingTips:
+      "The workhorse soy sauce for large homestyle Filipino family cooking: perfect for generous pots of Chicken & Pork Adobo, Kaldereta, Asado, or paired with calamansi and garlic as a master dipping sauce.",
+  },
 ];
