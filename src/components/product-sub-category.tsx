@@ -212,9 +212,9 @@ export function ProductCard({
             alt={product.name}
             width={720}
             height={720}
-            loading="lazy"
+            loading="eager"
             decoding="async"
-            fetchPriority="low"
+            fetchPriority="high"
             onError={() => setImgOk(false)}
             className="h-full w-full object-contain p-3 transition-transform hover:scale-105"
           />
