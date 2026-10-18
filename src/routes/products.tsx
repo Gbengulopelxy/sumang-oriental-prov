@@ -1,22 +1,16 @@
 import { createFileRoute, useNavigate } from "@tanstack/react-router";
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
 import { z } from "zod";
 import { ArrowLeft, ChevronRight, MessageCircle } from "lucide-react";
 import { ProductSearch } from "@/components/product-search";
-import {
-  ACCENT_CLASSES,
-  FOOD_SECTIONS,
-  slugify,
-  whatsappLink,
-  type Accent,
-  type Product,
-  type SubCategory,
-} from "@/lib/store";
+import { SubCategoryView, SubCategoryGroupProducts } from "@/components/product-sub-category";
+import { ACCENT_CLASSES, FOOD_SECTIONS, slugify, whatsappLink, type Accent } from "@/lib/store";
 
 const searchSchema = z.object({
   section: z.string().optional(),
   country: z.string().optional(),
   sub: z.string().optional(),
+  group: z.string().optional(),
   focus: z.string().optional(),
 });
 
@@ -51,39 +45,80 @@ function accentSoft(accent: Accent) {
 }
 
 function ProductsPage() {
-  const { section: sectionSlug, country: countrySlug, sub: subSlug, focus } = Route.useSearch();
+  const {
+    section: sectionSlug,
+    country: countrySlug,
+    sub: subSlug,
+    group: groupSlug,
+    focus,
+  } = Route.useSearch();
   const navigate = useNavigate({ from: "/products" });
 
   const section = FOOD_SECTIONS.find((s) => s.slug === sectionSlug) ?? null;
   const country = section?.countries?.find((c) => c.slug === countrySlug) ?? null;
   const sub = country?.subCategories?.find((s) => s.slug === subSlug) ?? null;
+  const group = sub?.groups?.find((g) => g.slug === groupSlug) ?? null;
 
   const goSection = (slug: string) =>
     navigate({
       to: "/products",
-      search: { section: slug, country: undefined, sub: undefined, focus: undefined },
+      search: {
+        section: slug,
+        country: undefined,
+        sub: undefined,
+        group: undefined,
+        focus: undefined,
+      },
     });
   const goCountry = (slug: string) =>
     navigate({
       to: "/products",
-      search: (prev) => ({ ...prev, country: slug, sub: undefined, focus: undefined }),
+      search: (prev) => ({
+        ...prev,
+        country: slug,
+        sub: undefined,
+        group: undefined,
+        focus: undefined,
+      }),
     });
   const goSub = (slug: string) =>
-    navigate({ to: "/products", search: (prev) => ({ ...prev, sub: slug, focus: undefined }) });
+    navigate({
+      to: "/products",
+      search: (prev) => ({ ...prev, sub: slug, group: undefined, focus: undefined }),
+    });
+  const goGroup = (slug: string) =>
+    navigate({ to: "/products", search: (prev) => ({ ...prev, group: slug, focus: undefined }) });
   const backToSection = () =>
     navigate({
       to: "/products",
-      search: (prev) => ({ ...prev, country: undefined, sub: undefined, focus: undefined }),
+      search: (prev) => ({
+        ...prev,
+        country: undefined,
+        sub: undefined,
+        group: undefined,
+        focus: undefined,
+      }),
     });
   const backToCountry = () =>
     navigate({
       to: "/products",
-      search: (prev) => ({ ...prev, sub: undefined, focus: undefined }),
+      search: (prev) => ({ ...prev, sub: undefined, group: undefined, focus: undefined }),
+    });
+  const backToSub = () =>
+    navigate({
+      to: "/products",
+      search: (prev) => ({ ...prev, group: undefined, focus: undefined }),
     });
   const reset = () =>
     navigate({
       to: "/products",
-      search: { section: undefined, country: undefined, sub: undefined, focus: undefined },
+      search: {
+        section: undefined,
+        country: undefined,
+        sub: undefined,
+        group: undefined,
+        focus: undefined,
+      },
     });
 
   // When a search deep-link carries ?focus=…, scroll that item into view + highlight it.
@@ -91,7 +126,7 @@ function ProductsPage() {
     if (!focus) return;
     const el = document.getElementById(focus);
     if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
-  }, [focus, sectionSlug, countrySlug, subSlug]);
+  }, [focus, sectionSlug, countrySlug, subSlug, groupSlug]);
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 lg:px-8">
@@ -164,7 +199,24 @@ function ProductsPage() {
         {sub && (
           <>
             <ChevronRight className="h-4 w-4 opacity-60" />
-            <span className="rounded-md px-2 py-1 font-semibold text-foreground">{sub.name}</span>
+            <button
+              type="button"
+              onClick={backToSub}
+              className={
+                "rounded-md px-2 py-1 transition-colors " +
+                (groupSlug === undefined
+                  ? "font-semibold text-foreground"
+                  : "hover:bg-secondary hover:text-foreground")
+              }
+            >
+              {sub.name}
+            </button>
+          </>
+        )}
+        {group && (
+          <>
+            <ChevronRight className="h-4 w-4 opacity-60" />
+            <span className="rounded-md px-2 py-1 font-semibold text-foreground">{group.name}</span>
           </>
         )}
       </nav>
@@ -329,11 +381,12 @@ function ProductsPage() {
                     {sc.blurb && <p className="mt-3 text-sm text-muted-foreground">{sc.blurb}</p>}
                     <span className="mt-4 inline-flex items-center gap-1 text-xs font-medium text-muted-foreground">
                       <span className={"h-1.5 w-1.5 rounded-full " + accentDot(section.accent)} />
-                      {sc.products?.length ?? 0} product
-                      {(sc.products?.length ?? 0) === 1 ? "" : "s"}
+                      {sc.groups
+                        ? `${sc.groups.length} folder${sc.groups.length === 1 ? "" : "s"}`
+                        : `${sc.products?.length ?? 0} product${(sc.products?.length ?? 0) === 1 ? "" : "s"}`}
                     </span>
                     <span className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-primary">
-                      View products{" "}
+                      {sc.groups ? "Open folder" : "View products"}{" "}
                       <ChevronRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
                     </span>
                   </button>
@@ -357,14 +410,26 @@ function ProductsPage() {
         </div>
       )}
 
-      {/* Sub-category - product cards */}
-      {section && country && sub && (
-        <SubCategoryProducts
+      {/* Sub-category drill-down: groups (folders) OR direct product cards */}
+      {section && country && sub && !group && (
+        <SubCategoryView
           accent={section.accent}
           sub={sub}
           countryName={country.name}
           focus={focus}
           onBack={backToCountry}
+          onSelectGroup={goGroup}
+        />
+      )}
+
+      {/* Sub-category group (e.g. Liquid under Condiments & Sauces) */}
+      {section && country && sub && group && (
+        <SubCategoryGroupProducts
+          accent={section.accent}
+          sub={sub}
+          group={group}
+          focus={focus}
+          onBack={backToSub}
         />
       )}
 
@@ -455,174 +520,6 @@ function FlatCatalogue({
             </div>
           );
         })}
-      </div>
-    </div>
-  );
-}
-
-function SubCategoryProducts({
-  accent,
-  sub,
-  countryName,
-  focus,
-  onBack,
-}: {
-  accent: Accent;
-  sub: SubCategory;
-  countryName: string;
-  focus: string | undefined;
-  onBack: () => void;
-}) {
-  const products = sub.products ?? [];
-  return (
-    <div className="mt-8">
-      <div className="mb-6 flex items-end justify-between gap-4">
-        <div>
-          <h2 className="text-2xl font-semibold text-foreground">{sub.name}</h2>
-          {sub.blurb && <p className="mt-1 max-w-xl text-sm text-muted-foreground">{sub.blurb}</p>}
-        </div>
-        <button
-          type="button"
-          onClick={onBack}
-          className="inline-flex shrink-0 items-center gap-1 text-sm font-medium text-muted-foreground hover:text-foreground"
-        >
-          <ArrowLeft className="h-4 w-4" /> Back
-        </button>
-      </div>
-
-      {products.length === 0 ? (
-        <div className="rounded-2xl border border-dashed border-border/70 bg-secondary/30 p-10 text-center">
-          <p className="text-sm font-medium text-foreground">Products coming soon</p>
-          <p className="mx-auto mt-2 max-w-md text-sm text-muted-foreground">
-            We're adding {sub.name.toLowerCase()} from {countryName} to the catalogue. In the
-            meantime, ask us about what you need.
-          </p>
-          <a
-            href={whatsappLink(`Hello Sumang, I'd like to ask about ${sub.name}.`)}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-5 inline-flex items-center gap-2 rounded-md bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90"
-          >
-            <MessageCircle className="h-4 w-4" /> Ask about {sub.name} on WhatsApp
-          </a>
-        </div>
-      ) : (
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {products.map((p) => (
-            <ProductCard
-              key={p.slug}
-              product={p}
-              accent={accent}
-              focus={focus}
-              subName={sub.name}
-            />
-          ))}
-        </div>
-      )}
-    </div>
-  );
-}
-
-function ProductCard({
-  product,
-  accent,
-  focus,
-  subName,
-}: {
-  product: Product;
-  accent: Accent;
-  focus: string | undefined;
-  subName: string;
-}) {
-  const isFocus = focus ? product.slug === focus : false;
-  const [imgOk, setImgOk] = useState(true);
-  const showImg = Boolean(product.image) && imgOk;
-  return (
-    <div
-      id={product.slug}
-      className={
-        "flex flex-col overflow-hidden rounded-2xl border bg-card shadow-sm transition-all " +
-        (isFocus
-          ? "border-primary ring-2 " + ACCENT_CLASSES[accent].ring
-          : "border-border/70 hover:-translate-y-0.5 hover:shadow-md")
-      }
-    >
-      <div className="relative aspect-square w-full overflow-hidden bg-secondary/30">
-        {showImg ? (
-          <img
-            src={product.image}
-            alt={product.name}
-            width={720}
-            height={720}
-            loading="lazy"
-            decoding="async"
-            fetchPriority="low"
-            onError={() => setImgOk(false)}
-            className="h-full w-full object-contain p-3 transition-transform hover:scale-105"
-          />
-        ) : (
-          <div className="grid h-full w-full place-items-center bg-secondary/40">
-            <span className="text-sm text-muted-foreground">Photo coming soon</span>
-          </div>
-        )}
-        {product.size && (
-          <span className="absolute top-3 right-3 rounded-md bg-background/90 px-2.5 py-1 text-xs font-semibold text-foreground shadow-sm backdrop-blur">
-            {product.size}
-          </span>
-        )}
-      </div>
-      <div className="flex flex-1 flex-col p-5">
-        <div className="flex flex-wrap items-center gap-2 text-xs">
-          <span
-            className={"rounded-full px-2.5 py-0.5 font-semibold " + ACCENT_CLASSES[accent].badge}
-          >
-            {product.category || subName}
-          </span>
-          {product.brand && (
-            <span className="text-muted-foreground font-medium">{product.brand}</span>
-          )}
-        </div>
-
-        <h3 className="mt-2.5 text-lg font-semibold text-foreground">{product.name}</h3>
-
-        {/* Spec badges for size & origin */}
-        <div className="mt-2.5 flex flex-wrap gap-2 text-xs text-muted-foreground">
-          {product.size && (
-            <span className="inline-flex items-center gap-1 rounded-md bg-secondary/70 px-2 py-0.5 font-medium text-foreground">
-              <span className="text-muted-foreground">Size:</span> {product.size}
-            </span>
-          )}
-          {product.origin && (
-            <span className="inline-flex items-center gap-1 rounded-md bg-secondary/70 px-2 py-0.5 font-medium text-foreground">
-              {product.origin}
-            </span>
-          )}
-        </div>
-
-        <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{product.description}</p>
-
-        {product.cookingTips && (
-          <div className="mt-3 rounded-lg border border-border/60 bg-secondary/30 p-2.5 text-xs text-foreground/90">
-            <span className="font-semibold text-primary">Cooking tip: </span>
-            {product.cookingTips}
-          </div>
-        )}
-
-        <div className="mt-5 pt-2">
-          <a
-            href={whatsappLink(
-              `Hello Sumang, I'd like to order ${product.name} (${product.size || product.category}).`,
-            )}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex w-full items-center justify-center gap-2 rounded-md bg-primary px-4 py-2.5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90"
-          >
-            <MessageCircle className="h-4 w-4" /> Order on WhatsApp
-          </a>
-          <p className="mt-2 text-center text-xs text-muted-foreground">
-            Category: <span className="font-medium text-foreground">{product.category}</span>
-          </p>
-        </div>
       </div>
     </div>
   );

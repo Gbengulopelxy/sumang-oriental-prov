@@ -370,11 +370,12 @@ function CategoryExplorer() {
                     {sc.blurb && <p className="mt-3 text-sm text-muted-foreground">{sc.blurb}</p>}
                     <span className="mt-4 inline-flex items-center gap-1 text-xs font-medium text-muted-foreground">
                       <span className={"h-1.5 w-1.5 rounded-full " + accentDot(section.accent)} />
-                      {sc.products?.length ?? 0} product
-                      {(sc.products?.length ?? 0) === 1 ? "" : "s"}
+                      {sc.groups
+                        ? `${sc.groups.length} folder${sc.groups.length === 1 ? "" : "s"}`
+                        : `${sc.products?.length ?? 0} product${(sc.products?.length ?? 0) === 1 ? "" : "s"}`}
                     </span>
                     <span className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-primary">
-                      View products{" "}
+                      {sc.groups ? "Open folder" : "View products"}{" "}
                       <ChevronRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
                     </span>
                   </Link>
