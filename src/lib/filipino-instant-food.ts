@@ -351,4 +351,60 @@ export const FILIPINO_INSTANT_FOOD: Product[] = [
     cookingTips:
       "Pull back lid halfway, pour boiling water to the inside fill ridge, cover, and wait 3 minutes. Stir vigorously to dissolve the creamy broth powder completely for a silky, comforting seafood noodle experience.",
   },
+  {
+    slug: "nissin-cup-noodles-chicken-flavor-40g",
+    name: "Nissin Cup Noodles Chicken Flavor",
+    brand: "Nissin Cup Noodles",
+    category: "Instant Food (soup, noodles) · Cup Noodle Soup",
+    size: "40g e (170 Calories) · Mini Cup",
+    origin: "Authentic Philippine Nissin Cup Heritage",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/61ab26f1-6ccb-4c43-a59b-36780370b976.png",
+    description:
+      "The classic Pinoy chicken noodle soup in a convenient, portable mini cup. Features springy wavy noodles swimming in a golden, savoury simmered chicken broth accented with celery and sweet onion notes. A comforting staple for mid-afternoon snacks and rainy days.",
+    cookingTips:
+      "Peel back lid halfway and pour boiling water up to the inner fill line. Close lid and steep for 3 minutes. Stir thoroughly from the bottom up to dissolve the chicken soup base evenly, and enjoy hot.",
+  },
+  {
+    slug: "nissin-cup-noodles-sotanghon-chicken-flavor-30g",
+    name: "Nissin Cup Noodles Sotanghon Chicken Flavor",
+    brand: "Nissin Cup Noodles",
+    category: "Instant Food (soup, noodles) · Cup Sotanghon Soup",
+    size: "30g e (110 Calories) · Mini Cup",
+    origin: "Authentic Philippine Nissin Heritage",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/d9783d2f-1211-49fc-814d-458018a39acb.png",
+    description:
+      "A lighter, delicate Filipino favourite featuring translucent mung bean vermicelli (sotanghon) noodles immersed in a fragrant, golden chicken garlic broth. Light on calories yet deeply flavourful with toasted garlic undertones and springy cellophane noodles.",
+    cookingTips:
+      "Open lid halfway and pour boiling water up to the inside mark. Close lid and let steep for 3 minutes until the sotanghon turns clear and silky tender. Stir well to blend the golden broth and enjoy warm.",
+  },
+  {
+    slug: "mothers-best-cup-pinoy-champorado-40g",
+    name: "Mother's Best Cup Pinoy Champorado Chocolate Flavor Porridge",
+    brand: "Mother's Best (Cup Pinoy)",
+    category: "Instant Food (soup, noodles) · Instant Sweet Rice Porridge",
+    size: "40g (1.41 oz) · Just Add Hot Water",
+    origin: "Product of the Philippines · Classic Pinoy Breakfast",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/93c01273-9cfb-41b6-8bf9-41e8cfa71bd7.png",
+    description:
+      "The ultimate Filipino breakfast and merienda comfort food made instant. Pure cocoa blended with glutinous rice flakes to create rich, velvety chocolate rice porridge in minutes with just hot water. Sweet, chocolatey, and delightfully thick.",
+    cookingTips:
+      "Peel lid open, pour boiling water up to the inside water line, and stir immediately to blend the cocoa and rice flakes. Cover lid tightly for 3 to 4 minutes until thick and glossy. Swirl with evaporated milk or condensed milk, and pair with crispy dried fish (tuyo) for the traditional sweet-salty experience.",
+  },
+  {
+    slug: "nissin-cup-noodles-bulalo-flavor-40g",
+    name: "Nissin Cup Noodles Bulalo Flavor (with Patis & Calamansi)",
+    brand: "Nissin Cup Noodles",
+    category: "Instant Food (soup, noodles) · Cup Noodle Soup",
+    size: "40g e (170 Calories) · Mini Cup",
+    origin: "Authentic Philippine Nissin Cup Heritage",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/4498055f-a6f2-425f-91a7-39e903825b82.png",
+    description:
+      "Captures the iconic Batangas beef shank and bone marrow bulalo soup, uniquely accented with savoury patis (fish sauce) and bright native calamansi citrus. Hearty, rich beef broth meets a tangy zest that cuts through the marrow richness in every slurp.",
+    cookingTips:
+      "Peel lid open halfway and pour boiling water up to the inner fill ridge. Cover tightly and wait 3 minutes. Stir thoroughly from the bottom to release the rich bulalo marrow and citrus notes. Enjoy piping hot.",
+  },
 ];
