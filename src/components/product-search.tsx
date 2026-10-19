@@ -47,7 +47,13 @@ export function ProductSearch({ className = "" }: { className?: string }) {
     if (!r) return;
     navigate({
       to: "/products",
-      search: { section: r.sectionSlug, country: r.countrySlug, sub: r.subSlug, focus: r.itemSlug },
+      search: {
+        section: r.sectionSlug,
+        country: r.countrySlug,
+        sub: r.subSlug,
+        group: r.groupSlug,
+        focus: r.itemSlug,
+      },
     });
   };
 
@@ -118,6 +124,7 @@ export function ProductSearch({ className = "" }: { className?: string }) {
                   section: r.sectionSlug,
                   country: r.countrySlug,
                   sub: r.subSlug,
+                  group: r.groupSlug,
                   focus: r.itemSlug,
                 }}
                 onMouseEnter={() => setActive(i)}
@@ -137,7 +144,9 @@ export function ProductSearch({ className = "" }: { className?: string }) {
                 <span className="min-w-0 flex-1">
                   <span className="block truncate font-medium text-foreground">{r.item}</span>
                   <span className="block truncate text-xs text-muted-foreground">
-                    {r.countryName ? `${r.countryName} · ${r.sectionName}` : r.sectionName}
+                    {r.countryName
+                      ? `${[r.subName, r.groupName].filter(Boolean).join(" · ") || r.countryName} · ${r.sectionName}`
+                      : r.sectionName}
                   </span>
                 </span>
                 <ChevronRight className="h-4 w-4 shrink-0 text-muted-foreground" />

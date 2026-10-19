@@ -420,6 +420,8 @@ export interface SearchEntry {
   countryName?: string;
   subSlug?: string;
   subName?: string;
+  groupSlug?: string;
+  groupName?: string;
   flag?: string;
   accent: Accent;
 }
@@ -467,8 +469,10 @@ export function buildSearchIndex(): SearchEntry[] {
                 sectionName: section.name,
                 countrySlug: country.slug,
                 countryName: country.name,
-                subSlug: `${sub.slug}/${group.slug}`,
-                subName: `${sub.name} · ${group.name}`,
+                subSlug: sub.slug,
+                subName: sub.name,
+                groupSlug: group.slug,
+                groupName: group.name,
                 flag: country.flag,
                 accent: section.accent,
               });
