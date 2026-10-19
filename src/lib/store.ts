@@ -14,6 +14,8 @@ export const STORE = {
   shortName: "Sumang",
   ownerName: "Sumang",
   tagline: "Asian & African Food Shop",
+  logoUrl:
+    "https://vibe.filesafe.space/1792247333609381621/attachments/6c387237-eed7-48d1-874d-54aa555f69d9.png",
   phoneDisplay: "07725 837575",
   phoneTel: "+447725837575",
   whatsapp: "447725837575",

@@ -17,13 +17,18 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-50 border-b border-border/70 bg-background/80 backdrop-blur supports-[backdrop-filter]:bg-background/65">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
-        <Link to="/" className="flex items-baseline gap-2" onClick={() => setOpen(false)}>
-          <span className="font-display text-xl font-semibold tracking-tight text-foreground">
-            Sumang
-          </span>
-          <span className="hidden text-sm font-medium text-muted-foreground sm:inline">
-            Oriental Store
-          </span>
+        <Link
+          to="/"
+          className="flex items-center gap-3 transition-opacity hover:opacity-90"
+          onClick={() => setOpen(false)}
+        >
+          <img
+            src={STORE.logoUrl}
+            alt="Sumang Oriental Store"
+            className="h-10 w-auto max-w-[150px] object-contain sm:h-11 sm:max-w-[180px]"
+            loading="eager"
+            fetchPriority="high"
+          />
         </Link>
 
         <nav className="hidden items-center gap-1 md:flex">

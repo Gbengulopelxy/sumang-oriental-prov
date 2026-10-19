@@ -10,9 +10,17 @@ export function SiteFooter() {
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
         <div className="grid gap-10 md:grid-cols-[1.4fr_1fr_1fr]">
           <div>
-            <p className="font-display text-2xl font-semibold tracking-tight text-primary-foreground">
-              Sumang Oriental Store
-            </p>
+            <Link
+              to="/"
+              className="inline-block rounded-lg bg-white/95 p-2 shadow-sm transition-opacity hover:opacity-95"
+            >
+              <img
+                src={STORE.logoUrl}
+                alt="Sumang Oriental Store"
+                className="h-10 w-auto object-contain"
+                loading="lazy"
+              />
+            </Link>
             <p className="mt-3 max-w-sm text-sm text-primary-foreground/80">
               A family-run African and Asian food shop on Wellington Road, Rhyl. Spices, grains,
               sauces and everyday favourites - order by WhatsApp, phone or our contact form.
