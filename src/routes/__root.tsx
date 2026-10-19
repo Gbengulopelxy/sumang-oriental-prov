@@ -98,12 +98,20 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     ],
     links: [
       { rel: "preconnect", href: "https://vibe.filesafe.space" },
+      { rel: "dns-prefetch", href: "https://vibe.filesafe.space" },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       { rel: "stylesheet", href: appCss },
       {
         rel: "stylesheet",
         href: "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap",
+      },
+      // Preload the shop logo so the header renders instantly on every page.
+      {
+        rel: "preload",
+        as: "image",
+        href: "https://vibe.filesafe.space/1792247333609381621/attachments/6c387237-eed7-48d1-874d-54aa555f69d9.png",
+        fetchPriority: "high",
       },
     ],
   }),

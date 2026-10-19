@@ -194,6 +194,7 @@ export function ProductCard({
 }) {
   const isFocus = focus ? product.slug === focus : false;
   const [imgOk, setImgOk] = useState(true);
+  const [imgLoaded, setImgLoaded] = useState(false);
   const showImg = Boolean(product.image) && imgOk;
   return (
     <div
@@ -205,7 +206,12 @@ export function ProductCard({
           : "border-border/70 hover:-translate-y-0.5 hover:shadow-md")
       }
     >
-      <div className="relative aspect-square w-full overflow-hidden bg-secondary/30">
+      <div className="relative aspect-square w-full overflow-hidden bg-secondary/40">
+        {/* Skeleton shimmer shown until the photo has decoded, so the card
+            never looks empty even on a slow connection. */}
+        {!imgLoaded && showImg && (
+          <div className="absolute inset-0 animate-pulse bg-secondary/60" aria-hidden="true" />
+        )}
         {showImg ? (
           <img
             src={product.image}
@@ -216,7 +222,11 @@ export function ProductCard({
             decoding="async"
             fetchPriority="high"
             onError={() => setImgOk(false)}
-            className="h-full w-full object-contain p-3 transition-transform hover:scale-105"
+            onLoad={() => setImgLoaded(true)}
+            className={
+              "h-full w-full object-contain p-3 transition-all duration-500 " +
+              (imgLoaded ? "opacity-100 transition-transform hover:scale-105" : "opacity-0")
+            }
           />
         ) : (
           <div className="grid h-full w-full place-items-center bg-secondary/40">

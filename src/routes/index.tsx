@@ -37,6 +37,34 @@ export const Route = createFileRoute("/")({
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
+    links: [
+      // Preload the hero slideshow photos so they begin downloading the
+      // instant the home page opens, before CSS/JS finish parsing.
+      {
+        rel: "preload",
+        as: "image",
+        href: "https://vibe.filesafe.space/1792247333609381621/attachments/696cc062-3896-421d-9fd5-8e718a5cbc38.png",
+        fetchPriority: "high",
+      },
+      {
+        rel: "preload",
+        as: "image",
+        href: "https://vibe.filesafe.space/1792247333609381621/attachments/c7b40e6b-bc4f-4363-b93b-c9ec19e0704a.png",
+        fetchPriority: "high",
+      },
+      {
+        rel: "preload",
+        as: "image",
+        href: "https://vibe.filesafe.space/1792247333609381621/attachments/5e98311d-2a12-4ae9-b9d7-860bf7eff7a9.png",
+        fetchPriority: "high",
+      },
+      {
+        rel: "preload",
+        as: "image",
+        href: "https://vibe.filesafe.space/1792247333609381621/attachments/8fcb7872-0377-4999-8831-d3ab3894e28d.png",
+        fetchPriority: "high",
+      },
+    ],
   }),
   component: Index,
 });
@@ -105,9 +133,9 @@ function Index() {
                   src={img.url}
                   alt={img.alt}
                   className="h-full w-full object-cover object-center sm:object-[center_35%]"
-                  loading={idx === 0 ? "eager" : "lazy"}
+                  loading="eager"
                   decoding="async"
-                  fetchPriority={idx === 0 ? "high" : "low"}
+                  fetchPriority="high"
                 />
               </div>
             );

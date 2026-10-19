@@ -28,6 +28,14 @@ export const Route = createFileRoute("/about")({
           "https://vibe.filesafe.space/1792247333609381621/attachments/a3a36785-a229-41b9-8bff-ab4c2a1520dc.png",
       },
     ],
+    links: [
+      {
+        rel: "preload",
+        as: "image",
+        href: "https://vibe.filesafe.space/1792247333609381621/attachments/a3a36785-a229-41b9-8bff-ab4c2a1520dc.png",
+        fetchPriority: "high",
+      },
+    ],
   }),
   component: AboutPage,
 });
