@@ -61,13 +61,13 @@ function AboutPage() {
                 href={whatsappLink("Hello Sumang, I'd like to ask about your shop.")}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-md bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90"
+                className="btn-anim inline-flex items-center gap-2 rounded-md bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground hover:bg-primary/90"
               >
                 <MessageCircle className="h-4 w-4" /> Say hello
               </a>
               <a
                 href={`tel:${STORE.phoneTel}`}
-                className="inline-flex items-center gap-2 rounded-md border border-border bg-card px-5 py-3 text-sm font-semibold text-foreground transition-colors hover:bg-accent"
+                className="btn-anim inline-flex items-center gap-2 rounded-md border border-border bg-card px-5 py-3 text-sm font-semibold text-foreground hover:bg-accent"
               >
                 <Phone className="h-4 w-4" /> {STORE.phoneDisplay}
               </a>

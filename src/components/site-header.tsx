@@ -50,13 +50,13 @@ export function SiteHeader() {
             href={whatsappLink("Hello Sumang, I'd like to ask about your products.")}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded-md border border-leaf/40 bg-leaf/10 px-3 py-2 text-sm font-medium text-leaf transition-colors hover:bg-leaf/20"
+            className="btn-anim inline-flex items-center gap-2 rounded-md border border-leaf/40 bg-leaf/10 px-3 py-2 text-sm font-medium text-leaf hover:bg-leaf/20"
           >
             <MessageCircle className="h-4 w-4" /> WhatsApp
           </a>
           <a
             href={`tel:${STORE.phoneTel}`}
-            className="inline-flex items-center gap-2 rounded-md bg-primary px-3 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
+            className="btn-anim inline-flex items-center gap-2 rounded-md bg-primary px-3 py-2 text-sm font-medium text-primary-foreground hover:bg-primary/90"
           >
             <Phone className="h-4 w-4" /> Call
           </a>
@@ -96,13 +96,13 @@ export function SiteHeader() {
                 href={whatsappLink("Hello Sumang, I'd like to ask about your products.")}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2 rounded-md border border-leaf/40 bg-leaf/10 px-3 py-2 text-sm font-medium text-leaf"
+                className="btn-anim inline-flex items-center justify-center gap-2 rounded-md border border-leaf/40 bg-leaf/10 px-3 py-2 text-sm font-medium text-leaf"
               >
                 <MessageCircle className="h-4 w-4" /> WhatsApp
               </a>
               <a
                 href={`tel:${STORE.phoneTel}`}
-                className="inline-flex items-center justify-center gap-2 rounded-md bg-primary px-3 py-2 text-sm font-medium text-primary-foreground"
+                className="btn-anim inline-flex items-center justify-center gap-2 rounded-md bg-primary px-3 py-2 text-sm font-medium text-primary-foreground"
               >
                 <Phone className="h-4 w-4" /> {STORE.phoneDisplay}
               </a>

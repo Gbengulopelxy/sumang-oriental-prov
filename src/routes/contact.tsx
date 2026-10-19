@@ -166,7 +166,7 @@ function ContactPage() {
             <button
               type="submit"
               disabled={isSubmitting}
-              className="inline-flex w-full items-center justify-center gap-2 rounded-md bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90 disabled:opacity-60 sm:w-auto"
+              className="btn-anim inline-flex w-full items-center justify-center gap-2 rounded-md bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground hover:bg-primary/90 disabled:opacity-60 sm:w-auto"
             >
               <Send className="h-4 w-4" /> Send via WhatsApp
             </button>
@@ -186,7 +186,7 @@ function ContactPage() {
             href={whatsappLink("Hello Sumang, I'd like to ask about your products.")}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center gap-4 rounded-xl border border-leaf/40 bg-leaf/10 p-5 transition-colors hover:bg-leaf/20"
+            className="btn-anim flex items-center gap-4 rounded-xl border border-leaf/40 bg-leaf/10 p-5 hover:bg-leaf/20"
           >
             <span className="flex h-10 w-10 items-center justify-center rounded-full bg-leaf text-leaf-foreground">
               <MessageCircle className="h-5 w-5" />

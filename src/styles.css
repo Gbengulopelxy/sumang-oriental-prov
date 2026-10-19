@@ -194,3 +194,81 @@
 @utility text-balance {
   text-wrap: balance;
 }
+
+/* ---------- Motion: animated buttons (shine sweep + lift + press) ---------- */
+@keyframes shine-sweep {
+  0% {
+    transform: translateX(-130%) skewX(-14deg);
+  }
+  60%,
+  100% {
+    transform: translateX(260%) skewX(-14deg);
+  }
+}
+
+@utility btn-anim {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  transition:
+    transform 0.18s ease,
+    background-color 0.2s ease,
+    box-shadow 0.2s ease,
+    filter 0.2s ease,
+    opacity 0.2s ease;
+  will-change: transform;
+  &:hover {
+    transform: translateY(-1px);
+  }
+  &:active {
+    transform: scale(0.97);
+  }
+  &::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 45%;
+    pointer-events: none;
+    z-index: 1;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      color-mix(in oklab, white 55%, transparent),
+      transparent
+    );
+    transform: translateX(-130%) skewX(-14deg);
+  }
+  &:hover::after {
+    animation: shine-sweep 0.75s ease;
+  }
+}
+
+/* ---------- Sliding marquee banner ---------- */
+@keyframes marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@utility marquee-track {
+  display: inline-flex;
+  white-space: nowrap;
+  will-change: transform;
+  animation: marquee 28s linear infinite;
+}
+
+.marquee-pause:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track {
+    animation: none !important;
+  }
+}

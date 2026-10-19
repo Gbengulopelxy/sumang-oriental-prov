@@ -29,7 +29,7 @@ export function SiteFooter() {
               href={whatsappLink("Hello Sumang, I'd like to ask about your products.")}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-4 inline-flex items-center gap-2 rounded-md bg-card px-3.5 py-2 text-sm font-semibold text-primary shadow-sm transition-opacity hover:opacity-90"
+              className="btn-anim mt-4 inline-flex items-center gap-2 rounded-md bg-card px-3.5 py-2 text-sm font-semibold text-primary shadow-sm hover:opacity-90"
             >
               <MessageCircle className="h-4 w-4" /> Chat on WhatsApp
             </a>

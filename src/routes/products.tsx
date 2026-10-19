@@ -459,7 +459,7 @@ function ProductsPage() {
           href={whatsappLink("Hello Sumang, do you stock...")}
           target="_blank"
           rel="noopener noreferrer"
-          className="mt-5 inline-flex items-center gap-2 rounded-md bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90"
+          className="btn-anim mt-5 inline-flex items-center gap-2 rounded-md bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground hover:bg-primary/90"
         >
           <MessageCircle className="h-4 w-4" /> Message us on WhatsApp
         </a>

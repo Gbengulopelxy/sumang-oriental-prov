@@ -198,13 +198,13 @@ function PrivacyPage() {
         <div className="mt-4 flex flex-wrap gap-3 text-sm">
           <a
             href="tel:07725837575"
-            className="inline-flex items-center gap-2 rounded-md border border-border bg-card px-3 py-2 font-medium text-foreground hover:bg-accent"
+            className="btn-anim inline-flex items-center gap-2 rounded-md border border-border bg-card px-3 py-2 font-medium text-foreground hover:bg-accent"
           >
             <Phone className="h-4 w-4" /> 07725 837575
           </a>
           <a
             href="mailto:litosumang@yahoo.co.uk"
-            className="inline-flex items-center gap-2 rounded-md border border-border bg-card px-3 py-2 font-medium text-foreground hover:bg-accent"
+            className="btn-anim inline-flex items-center gap-2 rounded-md border border-border bg-card px-3 py-2 font-medium text-foreground hover:bg-accent"
           >
             <Mail className="h-4 w-4" /> Email
           </a>
@@ -212,7 +212,7 @@ function PrivacyPage() {
             href="https://wa.me/447725837575"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded-md border border-leaf/40 bg-leaf/10 px-3 py-2 font-medium text-leaf hover:bg-leaf/20"
+            className="btn-anim inline-flex items-center gap-2 rounded-md border border-leaf/40 bg-leaf/10 px-3 py-2 font-medium text-leaf hover:bg-leaf/20"
           >
             <MessageCircle className="h-4 w-4" /> WhatsApp
           </a>
@@ -220,7 +220,7 @@ function PrivacyPage() {
             href="https://www.google.com/maps/search/?api=1&query=12%20Wellington%20Road%2C%20Rhyl%2C%20LL18%201BG"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded-md border border-border bg-card px-3 py-2 font-medium text-foreground hover:bg-accent"
+            className="btn-anim inline-flex items-center gap-2 rounded-md border border-border bg-card px-3 py-2 font-medium text-foreground hover:bg-accent"
           >
             <MapPin className="h-4 w-4" /> Directions
           </a>

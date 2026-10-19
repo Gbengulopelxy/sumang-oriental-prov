@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState, useEffect } from "react";
+import { motion } from "motion/react";
 import {
   ArrowRight,
   MapPin,
@@ -13,6 +14,7 @@ import {
 } from "lucide-react";
 import { STORE, FOOD_SECTIONS, ACCENT_CLASSES, whatsappLink, type Accent } from "@/lib/store";
 import { ProductSearch } from "@/components/product-search";
+import { SlidingBanner } from "@/components/sliding-banner";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -78,6 +80,9 @@ function Index() {
     return () => clearInterval(timer);
   }, [isPaused]);
 
+  // Shared easing for the load + scroll slide animations.
+  const slideEase: [number, number, number, number] = [0.22, 1, 0.36, 1];
+
   return (
     <div>
       {/* Hero Section with dimmed authentic shop slideshow */}
@@ -108,51 +113,78 @@ function Index() {
             );
           })}
 
-          {/* Dimming scrim overlay - dims the background a bit so the shop image is fully visible and prominent */}
+          {/* Dimming scrim overlay */}
           <div className="absolute inset-0 z-20 pointer-events-none bg-black/45 md:bg-black/40" />
           <div className="absolute inset-0 z-20 pointer-events-none bg-gradient-to-r from-black/60 via-black/35 to-black/20" />
         </div>
 
-        {/* Static content overlay - container card background removed so the photo shows through fully */}
+        {/* Static content overlay - hero text slides in on load (static over the fading slideshow) */}
         <div className="relative z-30 mx-auto w-full max-w-6xl px-4 py-12 sm:px-6 sm:py-16 lg:py-20 lg:px-8">
           <div className="max-w-2xl text-white">
-            <span className="inline-flex items-center gap-2 rounded-full border border-white/30 bg-black/30 px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-white backdrop-blur-md drop-shadow-sm">
+            <motion.span
+              initial={{ opacity: 0, x: -48 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.6, ease: slideEase, delay: 0.05 }}
+              className="inline-flex items-center gap-2 rounded-full border border-white/30 bg-black/30 px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-white backdrop-blur-md drop-shadow-sm"
+            >
               <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
               {STORE.address.town} · {STORE.address.region}
-            </span>
-            <h1 className="mt-4 text-3xl font-semibold leading-tight text-white drop-shadow-md sm:text-4xl lg:text-5xl">
+            </motion.span>
+
+            <motion.h1
+              initial={{ opacity: 0, y: 28 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.7, ease: slideEase, delay: 0.18 }}
+              className="mt-4 text-3xl font-semibold leading-tight text-white drop-shadow-md sm:text-4xl lg:text-5xl"
+            >
               Good food from two worlds - Asian &amp; African.
-            </h1>
-            <p className="mt-4 text-base text-white/90 drop-shadow-sm sm:text-lg leading-relaxed">
+            </motion.h1>
+
+            <motion.p
+              initial={{ opacity: 0, y: 24 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.7, ease: slideEase, delay: 0.32 }}
+              className="mt-4 text-base text-white/90 drop-shadow-sm sm:text-lg leading-relaxed"
+            >
               Sumang Oriental Store is a family-run shop on Wellington Road, Rhyl, bringing together
               the flavours of Asia and Africa - from Nigerian staples to Korean pantry and Filipino
               favourites. Tell us what you're after, and we'll get it ready.
-            </p>
+            </motion.p>
 
-            <div className="mt-6 flex flex-wrap gap-2.5 sm:gap-3">
+            <motion.div
+              initial={{ opacity: 0, y: 24 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.7, ease: slideEase, delay: 0.46 }}
+              className="mt-6 flex flex-wrap gap-2.5 sm:gap-3"
+            >
               <a
                 href={whatsappLink("Hello Sumang, I'd like to place an order.")}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-md bg-leaf px-4 py-2.5 sm:px-5 sm:py-3 text-sm font-semibold text-leaf-foreground shadow-md transition-all hover:brightness-110"
+                className="btn-anim inline-flex items-center gap-2 rounded-md bg-leaf px-4 py-2.5 sm:px-5 sm:py-3 text-sm font-semibold text-leaf-foreground shadow-md hover:brightness-110"
               >
                 <MessageCircle className="h-4 w-4" /> Order on WhatsApp
               </a>
               <a
                 href={`tel:${STORE.phoneTel}`}
-                className="inline-flex items-center gap-2 rounded-md border border-white/30 bg-white/95 px-4 py-2.5 sm:px-5 sm:py-3 text-sm font-semibold text-foreground shadow-md backdrop-blur-sm transition-all hover:bg-white"
+                className="btn-anim inline-flex items-center gap-2 rounded-md border border-white/30 bg-white/95 px-4 py-2.5 sm:px-5 sm:py-3 text-sm font-semibold text-foreground shadow-md backdrop-blur-sm hover:bg-white"
               >
                 <Phone className="h-4 w-4" /> {STORE.phoneDisplay}
               </a>
               <Link
                 to="/contact"
-                className="inline-flex items-center gap-2 rounded-md border border-white/40 bg-black/35 px-4 py-2.5 sm:px-5 sm:py-3 text-sm font-semibold text-white shadow-md backdrop-blur-md transition-all hover:bg-black/50"
+                className="btn-anim inline-flex items-center gap-2 rounded-md border border-white/40 bg-black/35 px-4 py-2.5 sm:px-5 sm:py-3 text-sm font-semibold text-white shadow-md backdrop-blur-md hover:bg-black/50"
               >
                 Contact form <ArrowRight className="h-4 w-4" />
               </Link>
-            </div>
+            </motion.div>
 
-            <div className="mt-6 max-w-xl">
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.7, ease: slideEase, delay: 0.6 }}
+              className="mt-6 max-w-xl"
+            >
               <p className="mb-2 text-xs font-semibold uppercase tracking-wider text-white/90 drop-shadow-sm">
                 Search our shelves
               </p>
@@ -163,16 +195,20 @@ function Index() {
                 Type a product - egusi, gochujang, basmati - and tap a result to jump straight to
                 it.
               </p>
-            </div>
+            </motion.div>
 
             {/* Slideshow Controls & Thumbnail indicators */}
-            <div className="mt-6 pt-4 border-t border-white/20 flex items-center justify-between gap-3 flex-wrap">
+            <motion.div
+              initial={{ opacity: 0, y: 16 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.7, ease: slideEase, delay: 0.74 }}
+              className="mt-6 pt-4 border-t border-white/20 flex items-center justify-between gap-3 flex-wrap"
+            >
               <div className="flex items-center gap-2">
                 <button
                   type="button"
                   onClick={() => setIsPaused((prev) => !prev)}
-                  className="inline-flex items-center gap-1.5 rounded-full border border-white/30 bg-black/40 px-3 py-1 text-xs font-medium text-white hover:bg-black/60 transition-colors shadow-sm backdrop-blur-md"
-                  aria-label={isPaused ? "Play slideshow" : "Pause slideshow"}
+                  className="inline-flex items-center gap-1.5 rounded-full border border-white/30 bg-black/40 px-3 py-1 text-xs font-medium text-white hover:bg-black/60 shadow-sm backdrop-blur-md"
                 >
                   {isPaused ? (
                     <Play className="h-3 w-3 text-emerald-400" />
@@ -187,7 +223,6 @@ function Index() {
                 </span>
               </div>
 
-              {/* Slide indicators / preview dots */}
               <div className="flex items-center gap-1.5" role="tablist" aria-label="Shop photos">
                 {HERO_IMAGES.map((img, idx) => (
                   <button
@@ -205,13 +240,22 @@ function Index() {
                   />
                 ))}
               </div>
-            </div>
+            </motion.div>
           </div>
         </div>
       </section>
 
-      {/* Highlights */}
-      <section className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8">
+      {/* Sliding marquee banner */}
+      <SlidingBanner />
+
+      {/* Highlights - slide in on scroll */}
+      <motion.section
+        initial={{ opacity: 0, y: 32 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true, amount: 0.2 }}
+        transition={{ duration: 0.6, ease: slideEase }}
+        className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8"
+      >
         <div className="grid gap-6 sm:grid-cols-3">
           {[
             {
@@ -240,13 +284,19 @@ function Index() {
             </div>
           ))}
         </div>
-      </section>
+      </motion.section>
 
       {/* Category explorer - revamp */}
       <CategoryExplorer />
 
-      {/* CTA band */}
-      <section className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8">
+      {/* CTA band - slide in on scroll */}
+      <motion.section
+        initial={{ opacity: 0, y: 32 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true, amount: 0.2 }}
+        transition={{ duration: 0.6, ease: slideEase }}
+        className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8"
+      >
         <div className="rounded-2xl bg-primary px-6 py-10 text-center text-primary-foreground sm:px-12 shadow-sm">
           <h2 className="text-2xl font-semibold sm:text-3xl">Can't see what you need?</h2>
           <p className="mx-auto mt-3 max-w-xl text-sm text-primary-foreground/85">
@@ -258,19 +308,19 @@ function Index() {
               href={whatsappLink("Hello Sumang, do you stock...")}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-md bg-card px-5 py-2.5 text-sm font-semibold text-primary shadow-sm transition-opacity hover:opacity-90"
+              className="btn-anim inline-flex items-center gap-2 rounded-md bg-card px-5 py-2.5 text-sm font-semibold text-primary shadow-sm hover:opacity-90"
             >
               <MessageCircle className="h-4 w-4" /> WhatsApp us
             </a>
             <Link
               to="/contact"
-              className="inline-flex items-center gap-2 rounded-md border border-primary-foreground/40 px-5 py-2.5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary-foreground/10"
+              className="btn-anim inline-flex items-center gap-2 rounded-md border border-primary-foreground/40 px-5 py-2.5 text-sm font-semibold text-primary-foreground hover:bg-primary-foreground/10"
             >
               Use the contact form
             </Link>
           </div>
         </div>
-      </section>
+      </motion.section>
     </div>
   );
 }
@@ -292,8 +342,16 @@ function CategoryExplorer() {
     <p className="text-sm font-semibold uppercase tracking-wide text-primary">{s.name}</p>
   );
 
+  const slideEase: [number, number, number, number] = [0.22, 1, 0.36, 1];
+
   return (
-    <section className="bg-secondary/40">
+    <motion.section
+      initial={{ opacity: 0, y: 32 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, amount: 0.15 }}
+      transition={{ duration: 0.6, ease: slideEase }}
+      className="bg-secondary/40"
+    >
       <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
@@ -507,7 +565,7 @@ function CategoryExplorer() {
                 )}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-md bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90"
+                className="btn-anim inline-flex items-center gap-2 rounded-md bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground hover:bg-primary/90"
               >
                 <MessageCircle className="h-4 w-4" /> Ask about these on WhatsApp
               </a>
@@ -521,6 +579,6 @@ function CategoryExplorer() {
           </div>
         )}
       </div>
-    </section>
+    </motion.section>
   );
 }
