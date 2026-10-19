@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import {
   ArrowRight,
   MapPin,
@@ -11,6 +11,21 @@ import {
 } from "lucide-react";
 import { STORE, FOOD_SECTIONS, ACCENT_CLASSES, whatsappLink, type Accent } from "@/lib/store";
 import { ProductSearch } from "@/components/product-search";
+
+const HERO_IMAGES = [
+  {
+    url: "https://vibe.filesafe.space/1792247333609381621/attachments/3f08ae7b-a0da-4658-97b9-ee03d343dd38.png",
+    alt: "Shelves stocked with snacks and noodles inside Sumang Oriental Store, Rhyl",
+  },
+  {
+    url: "https://vibe.filesafe.space/1792247333609381621/attachments/4b78c53e-d532-4c2d-9207-5d9fa23d7ae8.png",
+    alt: "Aisles of Filipino noodles, crackers, and grocery staples at Sumang Oriental Store",
+  },
+  {
+    url: "https://vibe.filesafe.space/1792247333609381621/attachments/e9523aca-666a-492b-9ce8-6a1b7455c805.png",
+    alt: "Freezers and authentic spices and seasonings at Sumang Oriental Store",
+  },
+];
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -42,24 +57,39 @@ function accentDot(accent: Accent) {
 }
 
 function Index() {
-  const heroImg =
-    "https://vibe.filesafe.space/1792247333609381621/assets/c1d1b2e8-1fe2-43c1-bc75-514a91d76ec0.png";
+  const [currentSlide, setCurrentSlide] = useState(0);
+
+  useEffect(() => {
+    const timer = setInterval(() => {
+      setCurrentSlide((prev) => (prev + 1) % HERO_IMAGES.length);
+    }, 3000);
+    return () => clearInterval(timer);
+  }, []);
 
   return (
     <div>
       {/* Hero */}
-      <section className="relative overflow-hidden bg-cream">
+      <section className="relative overflow-hidden bg-coffee">
         <div className="absolute inset-0">
-          <img
-            src={heroImg}
-            alt="Shelves of Asian and African food inside Sumang Oriental Store"
-            className="h-full w-full object-cover"
-            width={1376}
-            height={768}
-            fetchPriority="high"
-            decoding="async"
-          />
-          <div className="absolute inset-0 bg-gradient-to-r from-coffee/80 via-coffee/55 to-coffee/10" />
+          {HERO_IMAGES.map((img, idx) => {
+            const isActive = idx === currentSlide;
+            return (
+              <img
+                key={img.url}
+                src={img.url}
+                alt={img.alt}
+                className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-1000 ease-in-out ${
+                  isActive ? "opacity-100 z-10" : "opacity-0 z-0 pointer-events-none"
+                }`}
+                width={1024}
+                height={1365}
+                fetchPriority={idx === 0 ? "high" : "low"}
+                decoding="async"
+              />
+            );
+          })}
+          {/* Readability scrim over the changing images */}
+          <div className="absolute inset-0 z-20 bg-gradient-to-r from-coffee/90 via-coffee/70 to-coffee/40" />
         </div>
 
         <div className="relative mx-auto max-w-6xl px-4 py-20 sm:px-6 lg:py-28 lg:px-8">
@@ -107,6 +137,24 @@ function Index() {
                 Type a product - egusi, gochujang, basmati - and tap a result to jump straight to
                 it.
               </p>
+            </div>
+
+            {/* Subtle slide indicators */}
+            <div
+              className="mt-6 flex items-center gap-2"
+              aria-label="Hero background slideshow indicators"
+            >
+              {HERO_IMAGES.map((_, i) => (
+                <button
+                  key={i}
+                  type="button"
+                  onClick={() => setCurrentSlide(i)}
+                  aria-label={`Show shop photo ${i + 1}`}
+                  className={`h-1.5 rounded-full transition-all duration-500 ${
+                    i === currentSlide ? "w-8 bg-leaf" : "w-2 bg-cream/40 hover:bg-cream/70"
+                  }`}
+                />
+              ))}
             </div>
           </div>
         </div>
