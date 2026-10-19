@@ -17,6 +17,16 @@ export const Route = createFileRoute("/about")({
         content:
           "Meet Sumang - the family behind Sumang Oriental Store, a small African and Asian food shop on Wellington Road, Rhyl.",
       },
+      {
+        property: "og:image",
+        content:
+          "https://vibe.filesafe.space/1792247333609381621/attachments/a3a36785-a229-41b9-8bff-ab4c2a1520dc.png",
+      },
+      {
+        name: "twitter:image",
+        content:
+          "https://vibe.filesafe.space/1792247333609381621/attachments/a3a36785-a229-41b9-8bff-ab4c2a1520dc.png",
+      },
     ],
   }),
   component: AboutPage,
@@ -24,7 +34,7 @@ export const Route = createFileRoute("/about")({
 
 function AboutPage() {
   const portrait =
-    "https://vibe.filesafe.space/1792247333609381621/assets/d552dd74-efb7-4507-af93-c487de6e0e18.png";
+    "https://vibe.filesafe.space/1792247333609381621/attachments/a3a36785-a229-41b9-8bff-ab4c2a1520dc.png";
 
   return (
     <div>
@@ -64,12 +74,14 @@ function AboutPage() {
             </div>
           </div>
 
-          <div className="overflow-hidden rounded-2xl shadow-md ring-1 ring-border/60">
+          <div className="overflow-hidden rounded-2xl shadow-lg ring-1 ring-border/60 bg-muted">
             <img
               src={portrait}
               alt={`Sumang, owner of ${STORE.name}`}
-              className="aspect-[4/3] h-full w-full object-cover"
+              className="aspect-[4/5] sm:aspect-square lg:aspect-[4/5] h-full w-full object-cover object-top"
               loading="eager"
+              decoding="async"
+              fetchPriority="high"
             />
           </div>
         </div>
