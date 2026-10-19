@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import {
   ArrowRight,
   MapPin,
@@ -8,26 +8,9 @@ import {
   Phone,
   ChevronRight,
   ArrowLeft,
-  Pause,
-  Play,
 } from "lucide-react";
 import { STORE, FOOD_SECTIONS, ACCENT_CLASSES, whatsappLink, type Accent } from "@/lib/store";
 import { ProductSearch } from "@/components/product-search";
-
-const HERO_IMAGES = [
-  {
-    url: "https://vibe.filesafe.space/1792247333609381621/attachments/3f08ae7b-a0da-4658-97b9-ee03d343dd38.png",
-    alt: "Shelves stocked with snacks and noodles inside Sumang Oriental Store, Rhyl",
-  },
-  {
-    url: "https://vibe.filesafe.space/1792247333609381621/attachments/4b78c53e-d532-4c2d-9207-5d9fa23d7ae8.png",
-    alt: "Aisles of Filipino noodles, crackers, and grocery staples at Sumang Oriental Store",
-  },
-  {
-    url: "https://vibe.filesafe.space/1792247333609381621/attachments/e9523aca-666a-492b-9ce8-6a1b7455c805.png",
-    alt: "Freezers and authentic spices and seasonings at Sumang Oriental Store",
-  },
-];
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -59,52 +42,28 @@ function accentDot(accent: Accent) {
 }
 
 function Index() {
-  const [currentSlide, setCurrentSlide] = useState(0);
-  const [isPaused, setIsPaused] = useState(false);
-  const [isHovered, setIsHovered] = useState(false);
-  const paused = isPaused || isHovered;
-
-  useEffect(() => {
-    if (paused) return;
-    const timer = setInterval(() => {
-      setCurrentSlide((prev) => (prev + 1) % HERO_IMAGES.length);
-    }, 3000);
-    return () => clearInterval(timer);
-  }, [paused]);
+  const heroImg =
+    "https://vibe.filesafe.space/1792247333609381621/assets/c1d1b2e8-1fe2-43c1-bc75-514a91d76ec0.png";
 
   return (
     <div>
       {/* Hero */}
-      <section
-        className="relative overflow-hidden bg-coffee"
-        onMouseEnter={() => setIsHovered(true)}
-        onMouseLeave={() => setIsHovered(false)}
-      >
+      <section className="relative overflow-hidden bg-cream">
         <div className="absolute inset-0">
-          {HERO_IMAGES.map((img, idx) => {
-            const isActive = idx === currentSlide;
-            return (
-              <img
-                key={img.url}
-                src={img.url}
-                alt={img.alt}
-                className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-1000 ease-in-out ${
-                  isActive ? "opacity-100 z-10" : "opacity-0 z-0 pointer-events-none"
-                }`}
-                width={1024}
-                height={1365}
-                fetchPriority={idx === 0 ? "high" : "low"}
-                decoding="async"
-              />
-            );
-          })}
-          {/* Readability scrim over the changing images */}
-          <div className="absolute inset-0 z-20 bg-gradient-to-r from-coffee/90 via-coffee/70 to-coffee/40" />
+          <img
+            src={heroImg}
+            alt="Shelves of Asian and African food inside Sumang Oriental Store"
+            className="h-full w-full object-cover"
+            width={1376}
+            height={768}
+            fetchPriority="high"
+            decoding="async"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-coffee/80 via-coffee/55 to-coffee/10" />
         </div>
 
         <div className="relative mx-auto max-w-6xl px-4 py-20 sm:px-6 lg:py-28 lg:px-8">
-          {/* Static text panel: stays fixed and readable while the background slideshow cross-fades */}
-          <div className="max-w-xl rounded-2xl border border-cream/15 bg-coffee/55 p-6 text-cream backdrop-blur-md sm:p-8">
+          <div className="max-w-xl text-cream">
             <span className="inline-flex items-center gap-2 rounded-full border border-cream/30 bg-cream/10 px-3 py-1 text-xs font-medium uppercase tracking-wide backdrop-blur">
               {STORE.address.town} · {STORE.address.region}
             </span>
@@ -148,50 +107,6 @@ function Index() {
                 Type a product - egusi, gochujang, basmati - and tap a result to jump straight to
                 it.
               </p>
-            </div>
-
-            {/* Slideshow controls: thumbnail previews + pause/play */}
-            <div
-              className="mt-6 flex flex-wrap items-center gap-3"
-              aria-label="Hero background slideshow controls"
-            >
-              <button
-                type="button"
-                onClick={() => setIsPaused((p) => !p)}
-                aria-label={isPaused ? "Play slideshow" : "Pause slideshow"}
-                aria-pressed={isPaused}
-                className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-cream/30 bg-cream/10 text-cream backdrop-blur transition-colors hover:bg-cream/20 focus:outline-none focus-visible:ring-2 focus-visible:ring-leaf"
-              >
-                {isPaused ? <Play className="h-4 w-4" /> : <Pause className="h-4 w-4" />}
-              </button>
-
-              <div className="flex items-center gap-2">
-                {HERO_IMAGES.map((img, i) => {
-                  const isActive = i === currentSlide;
-                  return (
-                    <button
-                      key={img.url}
-                      type="button"
-                      onClick={() => setCurrentSlide(i)}
-                      aria-label={`Show shop photo ${i + 1}`}
-                      aria-pressed={isActive}
-                      className={`relative h-12 w-16 overflow-hidden rounded-md border transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-leaf ${
-                        isActive
-                          ? "border-leaf ring-2 ring-leaf/40"
-                          : "border-cream/20 opacity-60 hover:opacity-100 hover:border-cream/50"
-                      }`}
-                    >
-                      <img
-                        src={img.url}
-                        alt={img.alt}
-                        className="h-full w-full object-cover"
-                        loading="lazy"
-                        decoding="async"
-                      />
-                    </button>
-                  );
-                })}
-              </div>
             </div>
           </div>
         </div>
