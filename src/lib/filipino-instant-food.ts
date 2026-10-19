@@ -211,4 +211,74 @@ export const FILIPINO_INSTANT_FOOD: Product[] = [
     cookingTips:
       "Boil noodles in 2 cups (400ml) of boiling water for 3 minutes. Stir in the savory chicken-egg soup base and golden aromatic seasoning oil. Top with a sliced hard-boiled egg, shredded chicken breast, and fried garlic flakes.",
   },
+  {
+    slug: "nissin-yakisoba-cup-spicy-chicken-flavor",
+    name: "Nissin Yakisoba Instant Pancit Spicy Chicken Flavor Cup",
+    brand: "Nissin (Yakisoba Instant Pancit Cup)",
+    category: "Instant Food (soup, noodles) · Yakisoba Stir-Fried Cup",
+    size: "60g Cup · Convenient Ready-to-Drain Cup",
+    origin: "Authentic Philippine Nissin Cup Formulation",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/bb97cdc0-f43a-40ac-a244-798c98c7b4a6.png",
+    description:
+      "The iconic Japanese-Filipino stir-fried noodles in a convenient, self-contained cup. Features flat, wavy yakisoba noodles infused with zesty roasted chicken spice, dehydrated vegetables, and savory sauce sachets with easy drain holes on the lid for on-the-go snacking.",
+    cookingTips:
+      "Open lid halfway, remove seasoning and oil sachets. Add boiling water to the fill line, close lid, and let steep for 3 minutes. Drain water thoroughly through the special lid drain perforations. Pour in seasoning and oil, mix well, and eat straight from the cup.",
+  },
+  {
+    slug: "nissin-cup-noodles-beef-flavor-40g",
+    name: "Nissin Cup Noodles Beef Flavor",
+    brand: "Nissin Cup Noodles",
+    category: "Instant Food (soup, noodles) · Cup Noodle Soup",
+    size: "40g e · Instant Noodle Soup in a Cup",
+    origin: "Authentic Philippine Nissin Cup Heritage",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/660c6e60-80c8-4d92-964b-f5d0be243cf2.png",
+    description:
+      "The classic Philippine convenience store cup noodle. Delivers a deeply comforting, savory simmered beef broth with tender wavy noodles, sweet onion notes, and aromatic spices in an insulated mini cup. Ready in 3 minutes wherever hot water is available.",
+    cookingTips:
+      "Peel lid open halfway and pour boiling water up to the inner fill mark. Cover and let stand for 3 minutes. Stir thoroughly from the bottom to blend the rich beef broth evenly and enjoy steaming hot.",
+  },
+  {
+    slug: "lucky-me-instant-mami-chicken-na-chicken-flavor-55g",
+    name: "Lucky Me! Instant Mami Chicken na Chicken Flavor",
+    brand: "Lucky Me! (The Classic Pinoy Comfort)",
+    category: "Instant Food (soup, noodles) · Mami Noodle Soup",
+    size: "55g e · Source of Vitamin A · No Preservatives",
+    origin: "Product of the Philippines · Homestyle Chicken Broth",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/a857e38b-b115-4874-b492-a7063aec0c91.png",
+    description:
+      "The gold standard of Filipino homestyle chicken noodle soup. 'Chicken na Chicken' features a delightfully golden, naturally savory chicken broth aroma with sweet scallion accents and delicate wavy mami noodles. Fortified with Vitamin A and made without artificial preservatives.",
+    cookingTips:
+      "Boil noodles in 2 cups (400ml) of water for 3 minutes. Stir in the seasoning base and golden chicken oil. Elevate with shredded chicken, a slice of hard-boiled egg, toasted garlic, and chopped spring onions.",
+  },
+  {
+    slug: "mothers-best-cup-pinoy-chicken-arrozcaldo-40g",
+    name: "Mother's Best Cup Pinoy Chicken Arrozcaldo Porridge",
+    brand: "Mother's Best (Cup Pinoy)",
+    category: "Instant Food (soup, noodles) · Instant Rice Porridge",
+    size: "40g (1.41 oz) · Just Add Hot Water",
+    origin: "Product of the Philippines · Authentic Lugaw Classic",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/cebcaf28-b276-4a0d-9b64-c5e3efa9ada4.png",
+    description:
+      "Traditional Philippine chicken arroz caldo (ginger-chicken rice porridge) made effortless. Real glutinous rice flakes simmered in fragrant ginger, garlic, and savory chicken broth with real chives. Thickens luxuriously in minutes in its own portable cup—pure Pinoy comfort on rainy or busy days.",
+    cookingTips:
+      "Peel lid open, pour boiling water up to the inside water line, and stir immediately to blend the rice flakes and seasoning. Cover lid tightly for 3 to 4 minutes until thick and velvety. Stir well and garnish with a squeeze of calamansi or fried garlic if desired.",
+  },
+  {
+    slug: "nissin-yakisoba-cup-savory-beef-flavor",
+    name: "Nissin Yakisoba Instant Pancit Savory Beef Flavor Cup",
+    brand: "Nissin (Yakisoba Instant Pancit Cup)",
+    category: "Instant Food (soup, noodles) · Yakisoba Stir-Fried Cup",
+    size: "60g Cup · Convenient Ready-to-Drain Cup",
+    origin: "Authentic Philippine Nissin Cup Formulation",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/6915351e-61d4-47c7-a5ae-54d45cb5e2df.png",
+    description:
+      "Savory roasted beef flavor infused into flat yakisoba noodles with dehydrated vegetable flakes in an all-in-one cup format. Specially designed with built-in drainage holes on the lid for quick, mess-free water removal before tossing in the seasoned soy and aromatic oil.",
+    cookingTips:
+      "Peel lid halfway and take out the seasoning packets. Add boiling water up to the inner ridge, close lid, and let stand 3 minutes. Drain hot water out through the perforations, pour in seasoning powder and flavored oil, mix thoroughly, and enjoy directly from the cup.",
+  },
 ];
