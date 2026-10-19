@@ -80,12 +80,12 @@ function Index() {
 
   return (
     <div>
-      {/* Hero Section with light, authentic shop slideshow */}
+      {/* Hero Section with dimmed authentic shop slideshow */}
       <section
-        className="relative overflow-hidden bg-cream min-h-[620px] sm:min-h-[680px] lg:min-h-[720px] flex items-center"
+        className="relative overflow-hidden bg-coffee min-h-[620px] sm:min-h-[680px] lg:min-h-[720px] flex items-center"
         aria-label="Welcome to Sumang Oriental Store"
       >
-        {/* Slideshow background - preserves light image graphic without dark muting */}
+        {/* Slideshow background - dimmed a bit so background image shows fully while text is crisp */}
         <div className="absolute inset-0 z-0">
           {HERO_IMAGES.map((img, idx) => {
             const isActive = idx === currentSlide;
@@ -108,20 +108,22 @@ function Index() {
             );
           })}
 
-          {/* Very light, airy scrim overlay to keep images clean & authentic while guaranteeing contrast */}
-          <div className="absolute inset-0 z-20 pointer-events-none bg-gradient-to-r from-background/95 via-background/80 to-background/30 md:from-background/95 md:via-background/70 md:to-transparent" />
+          {/* Dimming scrim overlay - dims the background a bit so the shop image is fully visible and prominent */}
+          <div className="absolute inset-0 z-20 pointer-events-none bg-black/45 md:bg-black/40" />
+          <div className="absolute inset-0 z-20 pointer-events-none bg-gradient-to-r from-black/60 via-black/35 to-black/20" />
         </div>
 
-        {/* Static content overlay - does NOT slide or move when photos change */}
+        {/* Static content overlay - container card background removed so the photo shows through fully */}
         <div className="relative z-30 mx-auto w-full max-w-6xl px-4 py-12 sm:px-6 sm:py-16 lg:py-20 lg:px-8">
-          <div className="max-w-xl rounded-2xl border border-primary/20 bg-background/90 p-6 sm:p-8 shadow-xl backdrop-blur-md">
-            <span className="inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-primary">
+          <div className="max-w-2xl text-white">
+            <span className="inline-flex items-center gap-2 rounded-full border border-white/30 bg-black/30 px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-white backdrop-blur-md drop-shadow-sm">
+              <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
               {STORE.address.town} · {STORE.address.region}
             </span>
-            <h1 className="mt-4 text-3xl font-semibold leading-tight text-foreground sm:text-4xl lg:text-5xl">
+            <h1 className="mt-4 text-3xl font-semibold leading-tight text-white drop-shadow-md sm:text-4xl lg:text-5xl">
               Good food from two worlds - Asian &amp; African.
             </h1>
-            <p className="mt-4 text-base text-muted-foreground sm:text-lg">
+            <p className="mt-4 text-base text-white/90 drop-shadow-sm sm:text-lg leading-relaxed">
               Sumang Oriental Store is a family-run shop on Wellington Road, Rhyl, bringing together
               the flavours of Asia and Africa - from Nigerian staples to Korean pantry and Filipino
               favourites. Tell us what you're after, and we'll get it ready.
@@ -132,52 +134,54 @@ function Index() {
                 href={whatsappLink("Hello Sumang, I'd like to place an order.")}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-md bg-leaf px-4 py-2.5 sm:px-5 sm:py-3 text-sm font-semibold text-leaf-foreground shadow-sm transition-opacity hover:opacity-90"
+                className="inline-flex items-center gap-2 rounded-md bg-leaf px-4 py-2.5 sm:px-5 sm:py-3 text-sm font-semibold text-leaf-foreground shadow-md transition-all hover:brightness-110"
               >
                 <MessageCircle className="h-4 w-4" /> Order on WhatsApp
               </a>
               <a
                 href={`tel:${STORE.phoneTel}`}
-                className="inline-flex items-center gap-2 rounded-md border border-border bg-card px-4 py-2.5 sm:px-5 sm:py-3 text-sm font-semibold text-foreground shadow-sm transition-opacity hover:opacity-90"
+                className="inline-flex items-center gap-2 rounded-md border border-white/30 bg-white/95 px-4 py-2.5 sm:px-5 sm:py-3 text-sm font-semibold text-foreground shadow-md backdrop-blur-sm transition-all hover:bg-white"
               >
                 <Phone className="h-4 w-4" /> {STORE.phoneDisplay}
               </a>
               <Link
                 to="/contact"
-                className="inline-flex items-center gap-2 rounded-md border border-primary/30 bg-primary/10 px-4 py-2.5 sm:px-5 sm:py-3 text-sm font-semibold text-primary transition-colors hover:bg-primary/20"
+                className="inline-flex items-center gap-2 rounded-md border border-white/40 bg-black/35 px-4 py-2.5 sm:px-5 sm:py-3 text-sm font-semibold text-white shadow-md backdrop-blur-md transition-all hover:bg-black/50"
               >
                 Contact form <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
 
-            <div className="mt-6">
-              <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-foreground/80">
+            <div className="mt-6 max-w-xl">
+              <p className="mb-2 text-xs font-semibold uppercase tracking-wider text-white/90 drop-shadow-sm">
                 Search our shelves
               </p>
-              <ProductSearch />
-              <p className="mt-2 text-xs text-muted-foreground">
+              <div className="rounded-xl border border-white/30 bg-white/95 p-1 shadow-lg backdrop-blur-md text-foreground">
+                <ProductSearch />
+              </div>
+              <p className="mt-2 text-xs text-white/80 drop-shadow-sm">
                 Type a product - egusi, gochujang, basmati - and tap a result to jump straight to
                 it.
               </p>
             </div>
 
             {/* Slideshow Controls & Thumbnail indicators */}
-            <div className="mt-6 pt-4 border-t border-border/60 flex items-center justify-between gap-3 flex-wrap">
+            <div className="mt-6 pt-4 border-t border-white/20 flex items-center justify-between gap-3 flex-wrap">
               <div className="flex items-center gap-2">
                 <button
                   type="button"
                   onClick={() => setIsPaused((prev) => !prev)}
-                  className="inline-flex items-center gap-1.5 rounded-full border border-border bg-card/90 px-3 py-1 text-xs font-medium text-foreground hover:bg-card transition-colors shadow-xs"
+                  className="inline-flex items-center gap-1.5 rounded-full border border-white/30 bg-black/40 px-3 py-1 text-xs font-medium text-white hover:bg-black/60 transition-colors shadow-sm backdrop-blur-md"
                   aria-label={isPaused ? "Play slideshow" : "Pause slideshow"}
                 >
                   {isPaused ? (
-                    <Play className="h-3 w-3 text-primary" />
+                    <Play className="h-3 w-3 text-emerald-400" />
                   ) : (
-                    <Pause className="h-3 w-3 text-primary" />
+                    <Pause className="h-3 w-3 text-emerald-400" />
                   )}
                   <span>{isPaused ? "Play" : "Pause"}</span>
                 </button>
-                <span className="text-xs text-muted-foreground hidden sm:inline">
+                <span className="text-xs text-white/85 drop-shadow-sm hidden sm:inline">
                   {HERO_IMAGES[currentSlide]?.label ?? "Shop photo"} ({currentSlide + 1}/
                   {HERO_IMAGES.length})
                 </span>
@@ -195,8 +199,8 @@ function Index() {
                     onClick={() => setCurrentSlide(idx)}
                     className={`h-2 rounded-full transition-all duration-300 ${
                       idx === currentSlide
-                        ? "w-6 bg-primary"
-                        : "w-2 bg-muted-foreground/30 hover:bg-muted-foreground/50"
+                        ? "w-6 bg-emerald-400"
+                        : "w-2 bg-white/40 hover:bg-white/70"
                     }`}
                   />
                 ))}
