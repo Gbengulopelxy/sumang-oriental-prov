@@ -103,7 +103,8 @@ function Index() {
         </div>
 
         <div className="relative mx-auto max-w-6xl px-4 py-20 sm:px-6 lg:py-28 lg:px-8">
-          <div className="max-w-xl text-cream">
+          {/* Static text panel: stays fixed and readable while the background slideshow cross-fades */}
+          <div className="max-w-xl rounded-2xl border border-cream/15 bg-coffee/55 p-6 text-cream backdrop-blur-md sm:p-8">
             <span className="inline-flex items-center gap-2 rounded-full border border-cream/30 bg-cream/10 px-3 py-1 text-xs font-medium uppercase tracking-wide backdrop-blur">
               {STORE.address.town} · {STORE.address.region}
             </span>
