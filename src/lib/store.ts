@@ -289,7 +289,7 @@ export const FOOD_SECTIONS: FoodSection[] = [
             slug: "instant-food-soup-noodles",
             name: "Instant Food (soup, noodles)",
             blurb:
-              "Quick-prep Filipino favourites: Lucky Me! Pancit Canton (Original, Kalamansi, Chilimansi, Extra Hot), Instant Mami (Beef na Beef, Spicy Labuyo Chicken), Batchoy with chicharon bits, and Nissin (Yakisoba, Creamy Seafood Cup).",
+              "Quick-prep Filipino favourites: Lucky Me! Pancit Canton, Instant Mami (Beef na Beef, Spicy Labuyo Beef, Chicken with Egg 'Itnok'), Bulalo bone marrow, thick Batangas Lomi, Batchoy, and Nissin (Yakisoba, Creamy Seafood Cup).",
             products: FILIPINO_INSTANT_FOOD,
           },
           {

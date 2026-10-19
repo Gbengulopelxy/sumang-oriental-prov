@@ -141,4 +141,74 @@ export const FILIPINO_INSTANT_FOOD: Product[] = [
     cookingTips:
       "Boil noodles in 2 cups (400ml) of boiling water for 3 minutes. Stir in the beef seasoning packet and aromatic marrow-flavored oil. Garnish with tender beef brisket slices, chopped spring onions, and a soft-boiled egg for a hearty meal.",
   },
+  {
+    slug: "lucky-me-instant-mami-spicy-labuyo-beef-50g",
+    name: "Lucky Me! Instant Mami Spicy Labuyo Beef Flavor",
+    brand: "Lucky Me! (Spicier! Instant Mami)",
+    category: "Instant Food (soup, noodles) · Mami Noodle Soup",
+    size: "50g e · Source of Iron · No Preservatives",
+    origin: "Product of the Philippines · Siling Labuyo Heat",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/6b0e6bd5-115b-4e92-a206-514660d9ed0d.png",
+    description:
+      "A boldly fiery twist on classic Pinoy beef mami. Combines deeply savory slow-simmered beef broth with the stinging warmth of authentic Philippine siling labuyo (bird's eye chili). Springy wavy noodles absorb the spicy broth for a rich, warming rainy-day meal.",
+    cookingTips:
+      "Cook noodles in 2 cups (400ml) of boiling water for 3 minutes. Stir in the spicy beef soup base packet and seasoned chili oil until thoroughly blended. Garnish with sliced beef, bok choy, and spring onions for extra richness.",
+  },
+  {
+    slug: "nissin-yakisoba-savory-beef-flavor-59g",
+    name: "Nissin Yakisoba Instant Pancit Savory Beef Flavor",
+    brand: "Nissin (Yakisoba Instant Pancit)",
+    category: "Instant Food (soup, noodles) · Yakisoba Stir-Fried",
+    size: "59g (2.08 oz) · With Real Vegetables",
+    origin: "Authentic Philippine Nissin Formulation",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/d534a1c8-d783-4c39-bc90-faaa0ef3195b.png",
+    description:
+      "Popular Japanese-Filipino stir-fried noodles featuring flat ribbon yakisoba noodles infused with rich, savory roasted beef goodness and real dehydrated vegetable flakes that soften as they cook. Tossed dry in a seasoned soy and garlic oil glaze for a hearty merienda snack.",
+    cookingTips:
+      "Boil noodles and vegetable flakes in briskly boiling water for 3 minutes. While cooking, blend the savory beef seasoning powder and flavoured oil on a plate. Drain noodles completely, transfer, and toss until evenly coated.",
+  },
+  {
+    slug: "lucky-me-bulalo-beef-bone-marrow-flavor-55g",
+    name: "Lucky Me! Instant Bulalo Beef Bone Marrow Flavor",
+    brand: "Lucky Me! (True to Taste)",
+    category: "Instant Food (soup, noodles) · Bulalo Noodle Soup",
+    size: "55g e · Cooks in 2 Minutes · No Preservatives",
+    origin: "Product of the Philippines · Southern Tagalog Bulalo Heritage",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/8c801985-f85e-4ca1-b863-98c60a8202c4.png",
+    description:
+      "Inspired by the famous Batangas bulalo. Captures the rich, comforting taste of beef shank and melted bone marrow simmered for hours with sweet native onions and peppercorns. Cooks tender in only 2 minutes with springy egg noodles swimming in golden, comforting beef broth.",
+    cookingTips:
+      "Boil noodles in 2 cups (400ml) of water for just 2 minutes. Stir in the bulalo soup base and rich marrow oil. For an authentic roadside carinderia touch, serve with sweet corn rounds, pechay greens, and calamansi with patis on the side.",
+  },
+  {
+    slug: "lucky-me-lomi-chicken-seafood-flavor-65g",
+    name: "Lucky Me! Instant Lomi Chicken & Seafood in Rich & Thick Soup",
+    brand: "Lucky Me! (True to Taste)",
+    category: "Instant Food (soup, noodles) · Lomi Thick Noodle Soup",
+    size: "65g e · Thick Broth · No Preservatives Added",
+    origin: "Product of the Philippines · Batangas Lomi Style",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/8fdd3092-225a-40a0-8d09-ae4e3d648647.png",
+    description:
+      "A faithful instant recreation of the beloved Batangas lomi. Features thick, flat, chewy miki-style egg noodles served in a signature velvety, thick egg-drop style broth bursting with savory chicken and seafood flavor. Deeply warming, filling, and comforting.",
+    cookingTips:
+      "Boil noodles in 2 cups (400ml) of water for 3 minutes. Pour in the lomi seasoning and thickening base while stirring continuously until the soup turns rich and glossy. Crack a raw egg and swirl gently into the steaming broth, topping with toasted garlic and kalamansi.",
+  },
+  {
+    slug: "lucky-me-instant-mami-itnok-chicken-with-egg-55g",
+    name: "Lucky Me! Instant Mami Itnok Chicken with Egg Flavor",
+    brand: "Lucky Me! (Itnok Heritage)",
+    category: "Instant Food (soup, noodles) · Mami Noodle Soup",
+    size: "55g e · No Artificial Preservatives Added",
+    origin: "Product of the Philippines · Itlog at Manok Classic",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/015c3f97-4c06-49eb-b213-84e3a7ed338f.png",
+    description:
+      "The nostalgic 'Itnok' (Itlog at Manok - Chicken with Egg) flavor is a staple of Filipino childhoods. Smooth, golden chicken broth enriched with egg-flavor notes, delicate green onion aroma, and wavy mami noodles. Gentle, savory, and pure comfort in every warm spoonful.",
+    cookingTips:
+      "Boil noodles in 2 cups (400ml) of boiling water for 3 minutes. Stir in the savory chicken-egg soup base and golden aromatic seasoning oil. Top with a sliced hard-boiled egg, shredded chicken breast, and fried garlic flakes.",
+  },
 ];
