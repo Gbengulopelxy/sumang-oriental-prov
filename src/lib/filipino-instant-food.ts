@@ -281,4 +281,74 @@ export const FILIPINO_INSTANT_FOOD: Product[] = [
     cookingTips:
       "Peel lid halfway and take out the seasoning packets. Add boiling water up to the inner ridge, close lid, and let stand 3 minutes. Drain hot water out through the perforations, pour in seasoning powder and flavored oil, mix thoroughly, and enjoy directly from the cup.",
   },
+  {
+    slug: "nissin-cup-noodles-seafood-flavor-40g",
+    name: "Nissin Cup Noodles Seafood Flavor",
+    brand: "Nissin Cup Noodles",
+    category: "Instant Food (soup, noodles) · Cup Noodle Soup",
+    size: "40g e · Instant Noodle Soup in a Cup",
+    origin: "Authentic Philippine Nissin Cup Heritage",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/b624d0d0-f3e8-4116-b4e8-a892871f993e.png",
+    description:
+      "The undisputed classic Philippine seafood cup noodle soup. Features springy, wavy noodles in a savory, ocean-fresh broth enriched with squid, crab, and marine seasoning notes. Packed in a compact insulated mini cup that is ready in just 3 minutes whenever hunger strikes.",
+    cookingTips:
+      "Peel open the cup lid halfway and pour boiling water up to the inner fill ridge. Cover tightly and let steep for 3 minutes. Stir thoroughly from the bottom to dissolve the savory seafood broth base completely and enjoy piping hot.",
+  },
+  {
+    slug: "lucky-me-instant-mami-beef-chilimansi-55g",
+    name: "Lucky Me! Instant Mami Beef Chilimansi Flavor",
+    brand: "Lucky Me! (Instant Noodle Soup)",
+    category: "Instant Food (soup, noodles) · Mami Noodle Soup",
+    size: "55g e · No Preservatives Added",
+    origin: "Product of the Philippines · Beef, Chili & Calamansi Fusion",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/77022c78-6b18-40f2-9b25-31d57b5e6dd0.png",
+    description:
+      "A tantalizing fusion of rich, slow-simmered beef broth infused with the bright citrus tang of native calamansi and the spicy heat of siling labuyo (Philippine bird's eye chili). Tender wavy egg noodles soak in the zesty, savory-sour soup for a vibrant twist on rainy-day comfort.",
+    cookingTips:
+      "Cook noodles in 2 cups (400ml) of boiling water for 3 minutes. Stir in the beef chilimansi seasoning packet and flavoured oil until fully dissolved. Best topped with tender simmered beef slices, red onion slivers, and blanched pechay.",
+  },
+  {
+    slug: "nissin-cup-noodles-spicy-seafood-flavor-40g",
+    name: "Nissin Cup Noodles Spicy Seafood Flavor",
+    brand: "Nissin Cup Noodles",
+    category: "Instant Food (soup, noodles) · Cup Noodle Soup",
+    size: "40g e (180 Calories) · Mini Cup",
+    origin: "Authentic Philippine Nissin Cup Heritage",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/8a8a9e4c-6217-4e9b-b126-7dd8547a22c9.png",
+    description:
+      "For those who crave marine richness with an extra spicy kick. Savory seafood broth spiked with fiery chili pepper flakes, delicate seafood aroma, and chewy wavy mini cup noodles. A warming snack favorite across convenience stores throughout the Philippines.",
+    cookingTips:
+      "Peel open lid halfway, add boiling water up to the inside line, and cover for 3 minutes. Stir well from the base so the spicy seafood seasoning distributes evenly. Savor the warm chili kick alongside cold iced tea.",
+  },
+  {
+    slug: "nissin-cup-noodles-batchoy-flavor-40g",
+    name: "Nissin Cup Noodles Batchoy Flavor",
+    brand: "Nissin Cup Noodles",
+    category: "Instant Food (soup, noodles) · Cup Noodle Soup",
+    size: "40g e (170 Calories) · Mini Cup",
+    origin: "Product of the Philippines · Iloilo Heritage Recipe",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/3a837465-479e-4d37-9f81-44f84afbd7f3.png",
+    description:
+      "Inspired by the beloved La Paz Batchoy of Western Visayas. Rich, deeply comforting pork broth accented with toasted garlic and savory chicharon essence, paired with fine wavy cup noodles. Instant warmth and authentic Filipino soul food in a convenient handheld cup.",
+    cookingTips:
+      "Peel open lid halfway and pour boiling water up to the inner fill line. Close lid and allow to stand for 3 minutes. Stir thoroughly to incorporate the rich batchoy broth and garlic aroma. Delicious topped with crushed pork cracklings if on hand.",
+  },
+  {
+    slug: "nissin-cup-noodles-creamy-seafood-flavor-40g",
+    name: "Nissin Cup Noodles Creamy Seafood Flavor",
+    brand: "Nissin Cup Noodles",
+    category: "Instant Food (soup, noodles) · Cup Noodle Soup",
+    size: "40g e · Mini Cup",
+    origin: "Authentic Philippine Nissin Cup Heritage",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/e92518e5-97e2-4495-ac12-4c1145531cb4.png",
+    description:
+      "The milder, velvety sister to Nissin's spicy seafood cup. Delivers a silken, milky-rich seafood chowder-style broth blended with tender wavy noodles, savory crab-shrimp sweetness, and delicate seasoning. Gentle, comforting, and adored by kids and adults alike.",
+    cookingTips:
+      "Pull back lid halfway, pour boiling water to the inside fill ridge, cover, and wait 3 minutes. Stir vigorously to dissolve the creamy broth powder completely for a silky, comforting seafood noodle experience.",
+  },
 ];
