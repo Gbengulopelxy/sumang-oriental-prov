@@ -8,6 +8,8 @@ import {
   Phone,
   ChevronRight,
   ArrowLeft,
+  Pause,
+  Play,
 } from "lucide-react";
 import { STORE, FOOD_SECTIONS, ACCENT_CLASSES, whatsappLink, type Accent } from "@/lib/store";
 import { ProductSearch } from "@/components/product-search";
@@ -58,18 +60,26 @@ function accentDot(accent: Accent) {
 
 function Index() {
   const [currentSlide, setCurrentSlide] = useState(0);
+  const [isPaused, setIsPaused] = useState(false);
+  const [isHovered, setIsHovered] = useState(false);
+  const paused = isPaused || isHovered;
 
   useEffect(() => {
+    if (paused) return;
     const timer = setInterval(() => {
       setCurrentSlide((prev) => (prev + 1) % HERO_IMAGES.length);
     }, 3000);
     return () => clearInterval(timer);
-  }, []);
+  }, [paused]);
 
   return (
     <div>
       {/* Hero */}
-      <section className="relative overflow-hidden bg-coffee">
+      <section
+        className="relative overflow-hidden bg-coffee"
+        onMouseEnter={() => setIsHovered(true)}
+        onMouseLeave={() => setIsHovered(false)}
+      >
         <div className="absolute inset-0">
           {HERO_IMAGES.map((img, idx) => {
             const isActive = idx === currentSlide;
@@ -139,22 +149,48 @@ function Index() {
               </p>
             </div>
 
-            {/* Subtle slide indicators */}
+            {/* Slideshow controls: thumbnail previews + pause/play */}
             <div
-              className="mt-6 flex items-center gap-2"
-              aria-label="Hero background slideshow indicators"
+              className="mt-6 flex flex-wrap items-center gap-3"
+              aria-label="Hero background slideshow controls"
             >
-              {HERO_IMAGES.map((_, i) => (
-                <button
-                  key={i}
-                  type="button"
-                  onClick={() => setCurrentSlide(i)}
-                  aria-label={`Show shop photo ${i + 1}`}
-                  className={`h-1.5 rounded-full transition-all duration-500 ${
-                    i === currentSlide ? "w-8 bg-leaf" : "w-2 bg-cream/40 hover:bg-cream/70"
-                  }`}
-                />
-              ))}
+              <button
+                type="button"
+                onClick={() => setIsPaused((p) => !p)}
+                aria-label={isPaused ? "Play slideshow" : "Pause slideshow"}
+                aria-pressed={isPaused}
+                className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-cream/30 bg-cream/10 text-cream backdrop-blur transition-colors hover:bg-cream/20 focus:outline-none focus-visible:ring-2 focus-visible:ring-leaf"
+              >
+                {isPaused ? <Play className="h-4 w-4" /> : <Pause className="h-4 w-4" />}
+              </button>
+
+              <div className="flex items-center gap-2">
+                {HERO_IMAGES.map((img, i) => {
+                  const isActive = i === currentSlide;
+                  return (
+                    <button
+                      key={img.url}
+                      type="button"
+                      onClick={() => setCurrentSlide(i)}
+                      aria-label={`Show shop photo ${i + 1}`}
+                      aria-pressed={isActive}
+                      className={`relative h-12 w-16 overflow-hidden rounded-md border transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-leaf ${
+                        isActive
+                          ? "border-leaf ring-2 ring-leaf/40"
+                          : "border-cream/20 opacity-60 hover:opacity-100 hover:border-cream/50"
+                      }`}
+                    >
+                      <img
+                        src={img.url}
+                        alt={img.alt}
+                        className="h-full w-full object-cover"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </button>
+                  );
+                })}
+              </div>
             </div>
           </div>
         </div>
