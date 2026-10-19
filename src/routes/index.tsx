@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import {
   ArrowRight,
   MapPin,
@@ -8,6 +8,8 @@ import {
   Phone,
   ChevronRight,
   ArrowLeft,
+  Pause,
+  Play,
 } from "lucide-react";
 import { STORE, FOOD_SECTIONS, ACCENT_CLASSES, whatsappLink, type Accent } from "@/lib/store";
 import { ProductSearch } from "@/components/product-search";
@@ -41,72 +43,164 @@ function accentDot(accent: Accent) {
   return ACCENT_CLASSES[accent].dot;
 }
 
+const HERO_IMAGES = [
+  {
+    url: "https://vibe.filesafe.space/1792247333609381621/attachments/696cc062-3896-421d-9fd5-8e718a5cbc38.png",
+    alt: "Aisles and shelves of authentic Asian sauces, pastes and condiments at Sumang Oriental Store",
+    label: "Asian Sauces & Condiments",
+  },
+  {
+    url: "https://vibe.filesafe.space/1792247333609381621/attachments/c7b40e6b-bc4f-4363-b93b-c9ec19e0704a.png",
+    alt: "Well-stocked snack shelves, crackers, and pantry goods at Sumang Oriental Store",
+    label: "Snacks & Treats",
+  },
+  {
+    url: "https://vibe.filesafe.space/1792247333609381621/attachments/5e98311d-2a12-4ae9-b9d7-860bf7eff7a9.png",
+    alt: "Noodles, crackers, canned items and pantry essentials at Sumang Oriental Store",
+    label: "Noodles & Grains",
+  },
+  {
+    url: "https://vibe.filesafe.space/1792247333609381621/attachments/8fcb7872-0377-4999-8831-d3ab3894e28d.png",
+    alt: "East End spices, dried fish, seasonings and frozen foods at Sumang Oriental Store",
+    label: "Spices & Frozen Goods",
+  },
+] as const;
+
 function Index() {
-  const heroImg =
-    "https://vibe.filesafe.space/1792247333609381621/assets/c1d1b2e8-1fe2-43c1-bc75-514a91d76ec0.png";
+  const [currentSlide, setCurrentSlide] = useState(0);
+  const [isPaused, setIsPaused] = useState(false);
+
+  useEffect(() => {
+    if (isPaused) return;
+    const timer = setInterval(() => {
+      setCurrentSlide((prev) => (prev + 1) % HERO_IMAGES.length);
+    }, 3000);
+    return () => clearInterval(timer);
+  }, [isPaused]);
 
   return (
     <div>
-      {/* Hero */}
-      <section className="relative overflow-hidden bg-cream">
-        <div className="absolute inset-0">
-          <img
-            src={heroImg}
-            alt="Shelves of Asian and African food inside Sumang Oriental Store"
-            className="h-full w-full object-cover"
-            width={1376}
-            height={768}
-            fetchPriority="high"
-            decoding="async"
-          />
-          <div className="absolute inset-0 bg-gradient-to-r from-coffee/80 via-coffee/55 to-coffee/10" />
+      {/* Hero Section with light, authentic shop slideshow */}
+      <section
+        className="relative overflow-hidden bg-cream min-h-[620px] sm:min-h-[680px] lg:min-h-[720px] flex items-center"
+        aria-label="Welcome to Sumang Oriental Store"
+      >
+        {/* Slideshow background - preserves light image graphic without dark muting */}
+        <div className="absolute inset-0 z-0">
+          {HERO_IMAGES.map((img, idx) => {
+            const isActive = idx === currentSlide;
+            return (
+              <div
+                key={img.url}
+                className={`absolute inset-0 transition-opacity duration-1000 ease-in-out ${
+                  isActive ? "opacity-100 z-10" : "opacity-0 z-0 pointer-events-none"
+                }`}
+              >
+                <img
+                  src={img.url}
+                  alt={img.alt}
+                  className="h-full w-full object-cover object-center sm:object-[center_35%]"
+                  loading={idx === 0 ? "eager" : "lazy"}
+                  decoding="async"
+                  fetchPriority={idx === 0 ? "high" : "low"}
+                />
+              </div>
+            );
+          })}
+
+          {/* Very light, airy scrim overlay to keep images clean & authentic while guaranteeing contrast */}
+          <div className="absolute inset-0 z-20 pointer-events-none bg-gradient-to-r from-background/95 via-background/80 to-background/30 md:from-background/95 md:via-background/70 md:to-transparent" />
         </div>
 
-        <div className="relative mx-auto max-w-6xl px-4 py-20 sm:px-6 lg:py-28 lg:px-8">
-          <div className="max-w-xl text-cream">
-            <span className="inline-flex items-center gap-2 rounded-full border border-cream/30 bg-cream/10 px-3 py-1 text-xs font-medium uppercase tracking-wide backdrop-blur">
+        {/* Static content overlay - does NOT slide or move when photos change */}
+        <div className="relative z-30 mx-auto w-full max-w-6xl px-4 py-12 sm:px-6 sm:py-16 lg:py-20 lg:px-8">
+          <div className="max-w-xl rounded-2xl border border-primary/20 bg-background/90 p-6 sm:p-8 shadow-xl backdrop-blur-md">
+            <span className="inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-primary">
               {STORE.address.town} · {STORE.address.region}
             </span>
-            <h1 className="mt-5 text-4xl font-semibold leading-tight sm:text-5xl lg:text-6xl">
+            <h1 className="mt-4 text-3xl font-semibold leading-tight text-foreground sm:text-4xl lg:text-5xl">
               Good food from two worlds - Asian &amp; African.
             </h1>
-            <p className="mt-5 text-lg text-cream/85">
+            <p className="mt-4 text-base text-muted-foreground sm:text-lg">
               Sumang Oriental Store is a family-run shop on Wellington Road, Rhyl, bringing together
               the flavours of Asia and Africa - from Nigerian staples to Korean pantry and Filipino
               favourites. Tell us what you're after, and we'll get it ready.
             </p>
-            <div className="mt-8 flex flex-wrap gap-3">
+
+            <div className="mt-6 flex flex-wrap gap-2.5 sm:gap-3">
               <a
                 href={whatsappLink("Hello Sumang, I'd like to place an order.")}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-md bg-leaf px-5 py-3 text-sm font-semibold text-leaf-foreground transition-opacity hover:opacity-90"
+                className="inline-flex items-center gap-2 rounded-md bg-leaf px-4 py-2.5 sm:px-5 sm:py-3 text-sm font-semibold text-leaf-foreground shadow-sm transition-opacity hover:opacity-90"
               >
                 <MessageCircle className="h-4 w-4" /> Order on WhatsApp
               </a>
               <a
                 href={`tel:${STORE.phoneTel}`}
-                className="inline-flex items-center gap-2 rounded-md bg-cream px-5 py-3 text-sm font-semibold text-coffee transition-opacity hover:opacity-90"
+                className="inline-flex items-center gap-2 rounded-md border border-border bg-card px-4 py-2.5 sm:px-5 sm:py-3 text-sm font-semibold text-foreground shadow-sm transition-opacity hover:opacity-90"
               >
                 <Phone className="h-4 w-4" /> {STORE.phoneDisplay}
               </a>
               <Link
                 to="/contact"
-                className="inline-flex items-center gap-2 rounded-md border border-cream/40 px-5 py-3 text-sm font-semibold text-cream transition-colors hover:bg-cream/10"
+                className="inline-flex items-center gap-2 rounded-md border border-primary/30 bg-primary/10 px-4 py-2.5 sm:px-5 sm:py-3 text-sm font-semibold text-primary transition-colors hover:bg-primary/20"
               >
                 Contact form <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
 
-            <div className="mt-10 max-w-2xl">
-              <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-cream/70">
+            <div className="mt-6">
+              <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-foreground/80">
                 Search our shelves
               </p>
               <ProductSearch />
-              <p className="mt-2 text-xs text-cream/55">
+              <p className="mt-2 text-xs text-muted-foreground">
                 Type a product - egusi, gochujang, basmati - and tap a result to jump straight to
                 it.
               </p>
+            </div>
+
+            {/* Slideshow Controls & Thumbnail indicators */}
+            <div className="mt-6 pt-4 border-t border-border/60 flex items-center justify-between gap-3 flex-wrap">
+              <div className="flex items-center gap-2">
+                <button
+                  type="button"
+                  onClick={() => setIsPaused((prev) => !prev)}
+                  className="inline-flex items-center gap-1.5 rounded-full border border-border bg-card/90 px-3 py-1 text-xs font-medium text-foreground hover:bg-card transition-colors shadow-xs"
+                  aria-label={isPaused ? "Play slideshow" : "Pause slideshow"}
+                >
+                  {isPaused ? (
+                    <Play className="h-3 w-3 text-primary" />
+                  ) : (
+                    <Pause className="h-3 w-3 text-primary" />
+                  )}
+                  <span>{isPaused ? "Play" : "Pause"}</span>
+                </button>
+                <span className="text-xs text-muted-foreground hidden sm:inline">
+                  {HERO_IMAGES[currentSlide]?.label ?? "Shop photo"} ({currentSlide + 1}/
+                  {HERO_IMAGES.length})
+                </span>
+              </div>
+
+              {/* Slide indicators / preview dots */}
+              <div className="flex items-center gap-1.5" role="tablist" aria-label="Shop photos">
+                {HERO_IMAGES.map((img, idx) => (
+                  <button
+                    key={img.url}
+                    type="button"
+                    role="tab"
+                    aria-selected={idx === currentSlide}
+                    aria-label={`View photo ${idx + 1}: ${img.label}`}
+                    onClick={() => setCurrentSlide(idx)}
+                    className={`h-2 rounded-full transition-all duration-300 ${
+                      idx === currentSlide
+                        ? "w-6 bg-primary"
+                        : "w-2 bg-muted-foreground/30 hover:bg-muted-foreground/50"
+                    }`}
+                  />
+                ))}
+              </div>
             </div>
           </div>
         </div>
