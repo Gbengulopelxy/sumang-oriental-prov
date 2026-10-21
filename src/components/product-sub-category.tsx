@@ -267,7 +267,11 @@ export function ProductCard({
           )}
         </div>
 
-        <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{product.description}</p>
+        {product.description && (
+          <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+            {product.description}
+          </p>
+        )}
 
         {product.cookingTips && (
           <div className="mt-3 rounded-lg border border-border/60 bg-secondary/30 p-2.5 text-xs text-foreground/90">

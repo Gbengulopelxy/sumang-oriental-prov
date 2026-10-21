@@ -83,7 +83,7 @@ export interface Product {
   brand?: string;
   category: string;
   size?: string;
-  description: string;
+  description?: string;
   cookingTips?: string;
   origin?: string;
   /** Cloud-storage URL for the product photo. */
