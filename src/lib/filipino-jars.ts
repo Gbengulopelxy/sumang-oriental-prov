@@ -151,4 +151,55 @@ export const FILIPINO_JARS: Product[] = [
     image:
       "https://vibe.filesafe.space/1792247333609381621/attachments/6241904f-473f-4276-86d8-869202768bcb.png",
   },
+  {
+    slug: "monika-nata-de-coco-white-340g",
+    name: "Monika Coconut Gel in Extra Heavy Syrup (Nata de Coco White)",
+    brand: "Monika",
+    category: "Jars · Dessert Toppings & Preserves",
+    size: "340g (12 oz)",
+    origin: "Product of the Philippines · Classic Halo-Halo Nata de Coco",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/67aeeded-fa0b-4cbb-abe5-69b3fcf53e7e.png",
+  },
+  {
+    slug: "pearl-delight-tapioca-pearl-sago-in-syrup-340g",
+    name: "Pearl Delight Tapioca Pearl Sago in Syrup",
+    brand: "Pearl Delight",
+    category: "Jars · Dessert Toppings & Preserves",
+    size: "340g (12 oz)",
+    origin: "Product of the Philippines · Chewy Tapioca Pearls for Halo-Halo & Sago't Gulaman",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/ba7dab94-bc00-44eb-80c1-2bc8e147f48f.png",
+  },
+  {
+    slug: "pearl-delight-sweet-purple-yam-spread-ube-340g",
+    name: "Pearl Delight Sweet Purple Yam Spread (Ube Halaya)",
+    brand: "Pearl Delight",
+    category: "Jars · Spreads & Dessert Toppings",
+    size: "340g (12 oz)",
+    origin: "Product of the Philippines · Authentic Sweet Ube Puree",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/f7c9a003-c45f-4115-a51c-6d4d002fee48.png",
+  },
+  {
+    slug: "philippine-brand-guava-jam-320g",
+    name: "Philippine Brand Guava Jam",
+    brand: "Philippine Brand",
+    category: "Jars · Fruit Jams & Preserves",
+    size: "320g Jar",
+    origin: "Product of the Philippines · Profood International Corp.",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/c2f692bd-d7f8-44fe-8fd5-48c3d82e245a.png",
+  },
+  {
+    slug: "philippine-brand-mango-jam-320g",
+    name: "Philippine Brand Mango Jam",
+    brand: "Philippine Brand",
+    category: "Jars · Fruit Jams & Preserves",
+    size: "320g Jar",
+    origin:
+      "Product of the Philippines · Profood International Corp. · Made with Philippine Mangoes",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/7eacaaa2-9a89-44f9-a0ab-02fc99d3feb8.png",
+  },
 ];
