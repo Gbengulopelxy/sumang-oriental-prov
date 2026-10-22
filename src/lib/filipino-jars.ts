@@ -202,4 +202,24 @@ export const FILIPINO_JARS: Product[] = [
     image:
       "https://vibe.filesafe.space/1792247333609381621/attachments/7eacaaa2-9a89-44f9-a0ab-02fc99d3feb8.png",
   },
+  {
+    slug: "philippine-brand-tamarind-jam-320g",
+    name: "Philippine Brand Tamarind Jam",
+    brand: "Philippine Brand",
+    category: "Jars · Fruit Jams & Preserves",
+    size: "320g Jar",
+    origin: "Product of the Philippines · Profood International Corp. · Confiture de Tamarin",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/fd075b10-7019-45e7-83dc-e44d4b938a69.png",
+  },
+  {
+    slug: "ram-sweet-pickle-relish-405g",
+    name: "RAM Sweet Pickle Relish",
+    brand: "RAM",
+    category: "Jars · Pickles & Relish",
+    size: "405g (14.3 oz) · Drained Wt. 280g (9.8 oz)",
+    origin: "Product of the Philippines · Halal Certified",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/56652341-98e4-459a-a39d-3c94923ba957.png",
+  },
 ];
