@@ -306,7 +306,7 @@ export const FOOD_SECTIONS: FoodSection[] = [
             slug: "jars",
             name: "Jars",
             blurb:
-              "Filipino jarred staples - Buenas pickled atchara papaya, halo-halo fruit mix, sweet red munggo beans, Eden sandwich spread, and Florence bananas in syrup.",
+              "Filipino jarred staples - fruit preserves, halo-halo toppings, sandwich spreads, Lily's peanut butter, and Marisco Spanish sardines in glass jars.",
             products: FILIPINO_JARS,
           },
         ],

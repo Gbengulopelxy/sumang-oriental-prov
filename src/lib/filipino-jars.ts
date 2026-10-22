@@ -51,4 +51,54 @@ export const FILIPINO_JARS: Product[] = [
     image:
       "https://vibe.filesafe.space/1792247333609381621/attachments/ffae1703-d898-4cdd-ae5a-8ea919cf859a.png",
   },
+  {
+    slug: "florence-jackfruit-in-syrup-langka-340g",
+    name: "Florence Jackfruit in Syrup (Langka)",
+    brand: "Florence",
+    category: "Jars · Fruit Preserves & Dessert Mixes",
+    size: "340g (12 oz)",
+    origin: "Product of the Philippines · Ripe Jackfruit Sweet Langka",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/8f1beb97-1db4-45d2-82be-17f0c48f85a8.png",
+  },
+  {
+    slug: "florence-coconut-sport-strings-macapuno-340g",
+    name: "Florence Coconut Sport Strings in Syrup (Macapuno)",
+    brand: "Florence",
+    category: "Jars · Fruit Preserves & Dessert Mixes",
+    size: "340g (12 oz)",
+    origin: "Product of the Philippines · Sweet Shredded Macapuno",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/3d3bd7c4-d234-4e51-bb05-9b9d67c2db85.png",
+  },
+  {
+    slug: "ladys-choice-tuna-spread-470ml",
+    name: "Lady's Choice Tuna Spread",
+    brand: "Lady's Choice",
+    category: "Jars · Spreads & Dressings",
+    size: "470ml Jar",
+    origin: "Product of the Philippines · Made with Real Tuna",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/180c63c4-de6f-4689-951d-d22dd9ae0178.png",
+  },
+  {
+    slug: "lilys-classic-peanut-butter-296g",
+    name: "Lily's Classic Peanut Butter",
+    brand: "Lily's",
+    category: "Jars · Spreads & Dressings",
+    size: "296g (10.44 oz)",
+    origin: "Product of the Philippines · Halal Certified",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/8dd43bc6-9ac5-4f3d-94ba-497946877072.png",
+  },
+  {
+    slug: "marisco-spanish-style-sardines-hot-corn-oil-tomato-240g",
+    name: "Marisco Spanish Style Sardines in Hot Corn Oil & Tomato Sauce",
+    brand: "Marisco",
+    category: "Jars · Seafood Delicacies & Preserves",
+    size: "240g (8 oz)",
+    origin: "Product of the Philippines · Quality Homemade Since 1982",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/6e7b2ca6-13b5-4e2d-bdce-4b2bdde35bc5.png",
+  },
 ];
