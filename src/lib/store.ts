@@ -8,6 +8,7 @@ import { FILIPINO_PASTA_AND_SAUCES } from "./filipino-pasta-sauces";
 import { FILIPINO_POWDER_MIXES } from "./filipino-powder-mixes";
 import { FILIPINO_TINS } from "./filipino-tins";
 import { FILIPINO_INSTANT_FOOD } from "./filipino-instant-food";
+import { FILIPINO_JARS } from "./filipino-jars";
 
 export const STORE = {
   name: "Sumang Oriental Store",
@@ -304,7 +305,9 @@ export const FOOD_SECTIONS: FoodSection[] = [
           {
             slug: "jars",
             name: "Jars",
-            blurb: "Jams, preserves and jarred Filipino favourites.",
+            blurb:
+              "Filipino jarred staples - Buenas pickled atchara papaya, halo-halo fruit mix, sweet red munggo beans, Eden sandwich spread, and Florence bananas in syrup.",
+            products: FILIPINO_JARS,
           },
         ],
       },
