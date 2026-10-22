@@ -101,4 +101,54 @@ export const FILIPINO_JARS: Product[] = [
     image:
       "https://vibe.filesafe.space/1792247333609381621/attachments/6e7b2ca6-13b5-4e2d-bdce-4b2bdde35bc5.png",
   },
+  {
+    slug: "monika-sugar-palm-kaong-green-340g",
+    name: "Monika Sugar Palm Fruit in Heavy Syrup (Kaong Green)",
+    brand: "Monika",
+    category: "Jars · Dessert Toppings & Preserves",
+    size: "340g (12 oz)",
+    origin: "Product of the Philippines · Traditional Halo-Halo Kaong",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/34a6dae7-bd43-4e0e-995c-2cc483604359.png",
+  },
+  {
+    slug: "monika-sugar-palm-kaong-red-340g",
+    name: "Monika Sugar Palm Fruit in Heavy Syrup (Kaong Red)",
+    brand: "Monika",
+    category: "Jars · Dessert Toppings & Preserves",
+    size: "340g (12 oz)",
+    origin: "Product of the Philippines · Traditional Halo-Halo Kaong",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/5f5bf9d6-e590-4e58-9377-1097d8d04b6a.png",
+  },
+  {
+    slug: "monika-sugar-palm-kaong-white-340g",
+    name: "Monika Sugar Palm Fruit in Heavy Syrup (Kaong White)",
+    brand: "Monika",
+    category: "Jars · Dessert Toppings & Preserves",
+    size: "340g (12 oz)",
+    origin: "Product of the Philippines · Traditional Halo-Halo Kaong",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/3f405ee8-3320-40b7-b6b1-912f4fbb5af4.png",
+  },
+  {
+    slug: "monika-monamon-dilis-fermented-salted-herring-fish-340g",
+    name: "Monika Monamon Dilis Fermented Salted Herring Fish with Sauce",
+    brand: "Monika",
+    category: "Jars · Seafood Delicacies & Preserves",
+    size: "340g (Drained Weight 204g)",
+    origin: "Product of the Philippines · Authentic Bagoong Monamon",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/549f734e-175f-4b66-ac30-f8f985df0954.png",
+  },
+  {
+    slug: "monika-nata-de-coco-green-340g",
+    name: "Monika Coconut Gel in Heavy Syrup (Nata de Coco Green)",
+    brand: "Monika",
+    category: "Jars · Dessert Toppings & Preserves",
+    size: "340g (12 oz)",
+    origin: "Product of the Philippines · Sweet Coconut Gel Cubes",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/6241904f-473f-4276-86d8-869202768bcb.png",
+  },
 ];
