@@ -151,4 +151,54 @@ export const CHINESE_PASTE_AND_SAUCES: Product[] = [
     image:
       "https://vibe.filesafe.space/1792247333609381621/attachments/e511f20a-1f3a-4ddf-8a2b-bfb4afb13a23.png",
   },
+  {
+    slug: "lee-kum-kee-premium-oyster-sauce-510g",
+    name: "Lee Kum Kee Premium Oyster Sauce (510g)",
+    brand: "Lee Kum Kee",
+    category: "Paste & Sauces · Premium Oyster Sauce",
+    size: "510g Bottle",
+    origin: "Product of China · Traditional Hong Kong Recipe",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/c6eb3fa3-57d4-4473-b7f5-8dd642409bfd.png",
+  },
+  {
+    slug: "lee-kum-kee-premium-oyster-sauce-255g",
+    name: "Lee Kum Kee Premium Oyster Sauce (255g)",
+    brand: "Lee Kum Kee",
+    category: "Paste & Sauces · Premium Oyster Sauce",
+    size: "255g Bottle",
+    origin: "Product of China · Traditional Hong Kong Recipe",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/b0dc5d13-fc55-4907-b16e-e019d47a8d91.png",
+  },
+  {
+    slug: "lee-kum-kee-red-braising-sauce-410ml",
+    name: "Lee Kum Kee Red Braising Sauce (Moksi Meti Saus)",
+    brand: "Lee Kum Kee",
+    category: "Paste & Sauces · Braising & Cooking Sauces",
+    size: "410ml Bottle",
+    origin: "Product of China · Hong Kong Recipe · Vegan",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/75a83127-d022-4383-8a62-3cc1c4f4b6ba.png",
+  },
+  {
+    slug: "lee-kum-kee-rich-and-savoury-noodle-stir-fry-sauce-50g",
+    name: "Lee Kum Kee Hong Kong Style Rich & Savoury Noodle Stir-fry Sauce",
+    brand: "Lee Kum Kee",
+    category: "Paste & Sauces · Stir-Fry Sauces",
+    size: "50g Pouch · Serves 2",
+    origin: "Product of China · Hong Kong Style · With Premium Oyster Sauce",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/e6d49580-3466-4c02-88d9-e85954408f63.png",
+  },
+  {
+    slug: "lee-kum-kee-satay-soup-base-75g",
+    name: "Lee Kum Kee Satay Soup Base (Hot Pot & Soup Noodles)",
+    brand: "Lee Kum Kee",
+    category: "Paste & Sauces · Hot Pot & Soup Bases",
+    size: "75g Pouch",
+    origin: "Product of China · Hong Kong Recipe · Hot Pot & Noodles",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/0f606201-3e98-4341-b80c-047b88418fb7.png",
+  },
 ];
