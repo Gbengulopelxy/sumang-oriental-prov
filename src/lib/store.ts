@@ -9,6 +9,7 @@ import { FILIPINO_POWDER_MIXES } from "./filipino-powder-mixes";
 import { FILIPINO_TINS } from "./filipino-tins";
 import { FILIPINO_INSTANT_FOOD } from "./filipino-instant-food";
 import { FILIPINO_JARS } from "./filipino-jars";
+import { CHINESE_PASTE_AND_SAUCES } from "./chinese-paste-sauces";
 
 export const STORE = {
   name: "Sumang Oriental Store",
@@ -355,7 +356,7 @@ export const FOOD_SECTIONS: FoodSection[] = [
         slug: "china",
         name: "China",
         flag: "🇨🇳",
-        blurb: "Chinese pantry - soy, oyster and star anise.",
+        blurb: "Chinese pantry - soy, oyster, hoisin and authentic sauces.",
         items: [
           "Soy sauce (light & dark)",
           "Oyster sauce",
@@ -369,6 +370,23 @@ export const FOOD_SECTIONS: FoodSection[] = [
           "Black bean sauce",
           "Dried bok choy",
           "Jasmine tea",
+        ],
+        subCategories: [
+          {
+            slug: "condiments-and-sauces",
+            name: "Condiments & Sauces",
+            blurb:
+              "Classic Chinese sauces, bean pastes, marinades and wok essentials for authentic homestyle cooking.",
+            groups: [
+              {
+                slug: "paste-and-sauces",
+                name: "Paste & Sauces",
+                blurb:
+                  "Authentic Lee Kum Kee marinades, chilli bean toban djan pastes, chilli garlic blends, and classic hoisin sauces.",
+                products: CHINESE_PASTE_AND_SAUCES,
+              },
+            ],
+          },
         ],
       },
     ],
