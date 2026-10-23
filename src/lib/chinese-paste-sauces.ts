@@ -251,4 +251,54 @@ export const CHINESE_PASTE_AND_SAUCES: Product[] = [
     image:
       "https://vibe.filesafe.space/1792247333609381621/attachments/8f1c5221-2db8-4cc4-bcf1-26a027c957b7.png",
   },
+  {
+    slug: "lee-kum-kee-sweet-and-vinegar-spare-ribs-sauce-60g",
+    name: "Lee Kum Kee Sauce for Sweet & Vinegar Spare Ribs",
+    brand: "Lee Kum Kee",
+    category: "Paste & Sauces · Spare Ribs & Glazes",
+    size: "60g Pouch",
+    origin: "Product of China · Chinese Provincial Cuisine",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/332f695f-2622-4799-bbf7-aa4a40d27222.png",
+  },
+  {
+    slug: "lee-kum-kee-sweet-soy-sauce-dim-sum-rice-207ml",
+    name: "Lee Kum Kee Sweet Soy Sauce for Dim Sum & Rice",
+    brand: "Lee Kum Kee",
+    category: "Paste & Sauces · Sweet Soy Sauces",
+    size: "207ml Bottle",
+    origin: "Product of China · Hong Kong Recipe · Vegan",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/b7d00ee7-c50a-413b-9383-2a119ad24b14.png",
+  },
+  {
+    slug: "lee-kum-kee-gluten-free-teriyaki-sauce-368g",
+    name: "Lee Kum Kee Gluten Free Teriyaki Sauce",
+    brand: "Lee Kum Kee",
+    category: "Paste & Sauces · Teriyaki & Glazes",
+    size: "368g Jar",
+    origin: "Product of China · Gluten Free Certified · Vegan",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/fae23a8e-1c53-4116-b583-9722fc821251.png",
+  },
+  {
+    slug: "lee-kum-kee-shanghai-tomato-garlic-stir-fry-sauce-70g",
+    name: "Lee Kum Kee Shanghai Style Tomato Garlic Stir-fry Sauce",
+    brand: "Lee Kum Kee",
+    category: "Paste & Sauces · Stir-Fry Sauces",
+    size: "70g Pouch · Serves 2",
+    origin: "Product of China · Shanghai Style · Vegetarian",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/61d2be05-8516-44f3-9011-446e62a90841.png",
+  },
+  {
+    slug: "lee-kum-kee-tom-yum-soup-base-80g",
+    name: "Lee Kum Kee Tom Yum Soup Base (Hot Pot & Soup Noodles)",
+    brand: "Lee Kum Kee",
+    category: "Paste & Sauces · Hot Pot & Soup Bases",
+    size: "80g Pouch",
+    origin: "Product of China · Hong Kong Recipe · Hot Pot & Noodles",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/2ef79d91-b7e6-40d8-a1f6-e6a050d25d35.png",
+  },
 ];
