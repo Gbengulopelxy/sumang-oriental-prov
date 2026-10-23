@@ -201,4 +201,54 @@ export const CHINESE_PASTE_AND_SAUCES: Product[] = [
     image:
       "https://vibe.filesafe.space/1792247333609381621/attachments/0f606201-3e98-4341-b80c-047b88418fb7.png",
   },
+  {
+    slug: "lee-kum-kee-spare-rib-sauce-397g",
+    name: "Lee Kum Kee Spare Rib Sauce",
+    brand: "Lee Kum Kee",
+    category: "Paste & Sauces · Barbecue & Marinades",
+    size: "397g Jar",
+    origin: "Product of China · Hong Kong Recipe · Vegan",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/6eeff9de-3302-4662-8850-cb3a33deba05.png",
+  },
+  {
+    slug: "lee-kum-kee-sichuan-spicy-garlic-stir-fry-sauce-80g",
+    name: "Lee Kum Kee Sichuan Style Spicy Garlic Stir-fry Sauce",
+    brand: "Lee Kum Kee",
+    category: "Paste & Sauces · Stir-Fry Sauces",
+    size: "80g Pouch · Serves 2",
+    origin: "Product of China · Sichuan Style · Vegetarian / Vegan",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/fcc57872-94e0-4e1c-b310-74693b463d31.png",
+  },
+  {
+    slug: "lee-kum-kee-shanghai-sticky-sweet-vinegar-stir-fry-sauce-60g",
+    name: "Lee Kum Kee Shanghai Style Sticky Sweet Vinegar Stir-fry Sauce",
+    brand: "Lee Kum Kee",
+    category: "Paste & Sauces · Stir-Fry Sauces",
+    size: "60g Pouch · Serves 2",
+    origin: "Product of China · Shanghai Style · Vegan",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/ea1508eb-cba7-4e11-ae91-d3780de2319e.png",
+  },
+  {
+    slug: "lee-kum-kee-sweet-and-sour-sauce-240g",
+    name: "Lee Kum Kee Sweet & Sour Sauce",
+    brand: "Lee Kum Kee",
+    category: "Paste & Sauces · Dipping & Cooking Sauces",
+    size: "240g Bottle",
+    origin: "Product of China · Hong Kong Recipe · Vegan",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/3d032d0a-194d-46eb-84fd-0b732e152810.png",
+  },
+  {
+    slug: "lee-kum-kee-hong-kong-sweet-and-sour-stir-fry-sauce-80g",
+    name: "Lee Kum Kee Hong Kong Style Sweet & Sour Stir-fry Sauce",
+    brand: "Lee Kum Kee",
+    category: "Paste & Sauces · Stir-Fry Sauces",
+    size: "80g Pouch · Serves 2",
+    origin: "Product of China · Hong Kong Style · Vegan",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/8f1c5221-2db8-4cc4-bcf1-26a027c957b7.png",
+  },
 ];
