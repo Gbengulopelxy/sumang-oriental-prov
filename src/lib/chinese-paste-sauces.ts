@@ -51,4 +51,54 @@ export const CHINESE_PASTE_AND_SAUCES: Product[] = [
     image:
       "https://vibe.filesafe.space/1792247333609381621/attachments/0cb923a6-19ad-4726-932f-237e82bbc73a.png",
   },
+  {
+    slug: "lee-kum-kee-honey-and-soy-stir-fry-sauce-70g",
+    name: "Lee Kum Kee Hong Kong Style Honey & Soy Stir-fry Sauce",
+    brand: "Lee Kum Kee",
+    category: "Paste & Sauces · Stir-Fry Sauces",
+    size: "70g Pouch · Serves 2",
+    origin: "Product of China · Hong Kong Style · Vegetarian",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/3e3ebcca-40f8-4ebe-a520-c6e31a8f1892.png",
+  },
+  {
+    slug: "lee-kum-kee-sichuan-hot-and-spicy-soup-base-70g",
+    name: "Lee Kum Kee Sichuan Style Hot & Spicy Soup Base",
+    brand: "Lee Kum Kee",
+    category: "Paste & Sauces · Hot Pot & Soup Bases",
+    size: "70g Pouch · Hot Pot & Soup Noodles",
+    origin: "Product of China · Sichuan Mala Style · Vegan",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/90f94392-5de2-451f-a605-b375721a01c8.png",
+  },
+  {
+    slug: "lee-kum-kee-kung-pao-chicken-stir-fry-sauce-60g",
+    name: "Lee Kum Kee Sichuan Style Kung Pao Chicken Stir-fry Sauce",
+    brand: "Lee Kum Kee",
+    category: "Paste & Sauces · Stir-Fry Sauces",
+    size: "60g Pouch · Serves 2",
+    origin: "Product of China · Sichuan Style · Vegetarian / Vegan",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/371a8c23-cdaf-4356-93ab-48a79b3ffcfa.png",
+  },
+  {
+    slug: "lee-kum-kee-lemon-chicken-stir-fry-sauce-80g",
+    name: "Lee Kum Kee Hong Kong Style Lemon Chicken Stir-fry Sauce",
+    brand: "Lee Kum Kee",
+    category: "Paste & Sauces · Stir-Fry Sauces",
+    size: "80g Pouch · Serves 2",
+    origin: "Product of China · Hong Kong Style · Vegan",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/e1110a6c-3897-4e0a-a978-7effc8bf0695.png",
+  },
+  {
+    slug: "lee-kum-kee-ma-po-tofu-stir-fry-sauce-80g",
+    name: "Lee Kum Kee Sichuan Style Ma Po Tofu Stir-fry Sauce",
+    brand: "Lee Kum Kee",
+    category: "Paste & Sauces · Stir-Fry Sauces",
+    size: "80g Pouch · Serves 2",
+    origin: "Product of China · Sichuan Style · Vegan",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/c03dce85-3cd9-49bb-94b7-b5c370134374.png",
+  },
 ];
