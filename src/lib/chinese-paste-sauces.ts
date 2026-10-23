@@ -101,4 +101,54 @@ export const CHINESE_PASTE_AND_SAUCES: Product[] = [
     image:
       "https://vibe.filesafe.space/1792247333609381621/attachments/c03dce85-3cd9-49bb-94b7-b5c370134374.png",
   },
+  {
+    slug: "lee-kum-kee-vegan-oyster-flavour-sauce-520g",
+    name: "Lee Kum Kee Vegan Oyster Flavour Sauce",
+    brand: "Lee Kum Kee",
+    category: "Paste & Sauces · Oyster & Seasoning Sauces",
+    size: "520g Bottle",
+    origin: "Product of China · Vegan Oyster Sauce Alternative",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/a0b21a1f-7fc9-485f-9ecb-c15ba334a356.png",
+  },
+  {
+    slug: "lee-kum-kee-panda-brand-oyster-sauce-907g",
+    name: "Lee Kum Kee Panda Brand Oyster Sauce (Large)",
+    brand: "Lee Kum Kee",
+    category: "Paste & Sauces · Oyster & Seasoning Sauces",
+    size: "907g Bottle",
+    origin: "Product of China · Classic Hong Kong Recipe",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/ddf73b1e-8ac4-4f05-a410-1a50f9fba7ee.png",
+  },
+  {
+    slug: "lee-kum-kee-panda-brand-gluten-free-oyster-sauce-510g",
+    name: "Lee Kum Kee Panda Brand Gluten Free Oyster Sauce",
+    brand: "Lee Kum Kee",
+    category: "Paste & Sauces · Oyster & Seasoning Sauces",
+    size: "510g Bottle",
+    origin: "Product of China · Gluten Free Certified",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/6fcfbbb2-5551-461e-9ef0-56db307dcffc.png",
+  },
+  {
+    slug: "lee-kum-kee-panda-brand-oyster-sauce-510g",
+    name: "Lee Kum Kee Panda Brand Oyster Sauce",
+    brand: "Lee Kum Kee",
+    category: "Paste & Sauces · Oyster & Seasoning Sauces",
+    size: "510g Bottle",
+    origin: "Product of China · Classic Hong Kong Recipe",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/f57c70f8-9169-42b4-85d8-b3ba045c49ce.png",
+  },
+  {
+    slug: "lee-kum-kee-plum-sauce-397g",
+    name: "Lee Kum Kee Plum Sauce",
+    brand: "Lee Kum Kee",
+    category: "Paste & Sauces · Dipping & Glaze Sauces",
+    size: "397g Jar",
+    origin: "Product of China · Sweet & Tangy · Vegan",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/e511f20a-1f3a-4ddf-8a2b-bfb4afb13a23.png",
+  },
 ];
