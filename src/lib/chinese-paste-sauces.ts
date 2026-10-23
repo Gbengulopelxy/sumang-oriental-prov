@@ -301,4 +301,14 @@ export const CHINESE_PASTE_AND_SAUCES: Product[] = [
     image:
       "https://vibe.filesafe.space/1792247333609381621/attachments/2ef79d91-b7e6-40d8-a1f6-e6a050d25d35.png",
   },
+  {
+    slug: "lee-kum-kee-umami-mushroom-soup-base-60g",
+    name: "Lee Kum Kee Umami Mushroom Soup Base (Hot Pot & Soup Noodles)",
+    brand: "Lee Kum Kee",
+    category: "Paste & Sauces · Hot Pot & Soup Bases",
+    size: "60g Pouch",
+    origin: "Product of China · Hong Kong Recipe · Vegan · Hot Pot & Noodles",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/c01034d6-676d-410b-84b8-01d388e10947.png",
+  },
 ];
