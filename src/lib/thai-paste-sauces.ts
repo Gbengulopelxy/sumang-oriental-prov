@@ -2,7 +2,7 @@ import type { Product } from "./store";
 
 /**
  * Thai Paste & Sauces
- * Concentrated soup broths and authentic Thai Flying Goose sriracha sauces.
+ * Concentrated soup broths, curry pastes, rich stir-fry sauces and authentic Thai sriracha sauces.
  * Fast-loading images, crisp names, brands, sizes, and direct WhatsApp ordering.
  */
 export const THAI_PASTE_AND_SAUCES: Product[] = [
@@ -55,5 +55,55 @@ export const THAI_PASTE_AND_SAUCES: Product[] = [
     origin: "Thailand",
     image:
       "https://vibe.filesafe.space/1792247333609381621/attachments/914d7f2e-9fb9-48bd-b3e6-bfa383e37aa4.png",
+  },
+  {
+    slug: "healthy-boy-mushroom-soy-sauce-300ml",
+    name: "Healthy Boy Brand (Dek Som Boon) Mushroom Soy Sauce with Shiitake Mushrooms",
+    brand: "Healthy Boy Brand (Dek Som Boon)",
+    category: "Paste & Sauces",
+    size: "300ml",
+    origin: "Thailand",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/3b4c0193-f17f-4f29-b903-6ff1b1cbd1e4.png",
+  },
+  {
+    slug: "healthy-boy-sweet-soy-sauce-420g",
+    name: "Healthy Boy Brand (Dek Som Boon) Sweet Soy Sauce",
+    brand: "Healthy Boy Brand (Dek Som Boon)",
+    category: "Paste & Sauces",
+    size: "420g",
+    origin: "Thailand",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/8141e793-741f-41ff-aa7c-3b5bf9dea684.png",
+  },
+  {
+    slug: "maekrua-oyster-sauce-300ml",
+    name: "Maekrua Authentic Thai Oyster Sauce",
+    brand: "Maekrua",
+    category: "Paste & Sauces",
+    size: "300ml (360g)",
+    origin: "Thailand",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/c52a8732-3437-4ae7-ab0d-348ceb993e4e.png",
+  },
+  {
+    slug: "mae-ploy-green-curry-paste-1000g",
+    name: "Mae Ploy Thai Green Curry Paste (Tub)",
+    brand: "Mae Ploy",
+    category: "Paste & Sauces",
+    size: "1000g (1kg)",
+    origin: "Thailand",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/dcc69731-2c52-45af-a10f-f48f4db6b7f5.png",
+  },
+  {
+    slug: "mae-ploy-green-curry-paste-400g",
+    name: "Mae Ploy Thai Green Curry Paste (Tub)",
+    brand: "Mae Ploy",
+    category: "Paste & Sauces",
+    size: "400g",
+    origin: "Thailand",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/33e9de1e-492b-4257-b3ed-00e8bf2202fc.png",
   },
 ];
