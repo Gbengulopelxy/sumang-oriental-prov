@@ -56,4 +56,24 @@ export const THAI_PICKLED_GOODS: Product[] = [
     image:
       "https://vibe.filesafe.space/1792247333609381621/attachments/3b606ba2-996f-4720-a8b9-0324b36765d7.png",
   },
+  {
+    slug: "chang-sour-bamboo-shoot-850g",
+    name: "Chang Brand Sour Bamboo Shoot (Măng Chua / หน่อไม้เปรี้ยว)",
+    brand: "Chang Brand",
+    category: "Pickled Goods",
+    size: "850g / 1.8 lb (Drained: 400g)",
+    origin: "Thailand",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/bd2ccbd4-a65b-48c2-ae17-6f51223d8575.png",
+  },
+  {
+    slug: "tiger-tiger-thai-lemon-grass-mince-200g",
+    name: "Tiger Tiger Thai Lemon Grass Mince (In Brine)",
+    brand: "Tiger Tiger",
+    category: "Pickled Goods",
+    size: "200g (7 oz)",
+    origin: "Thailand",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/acd44b82-d217-4622-8d5a-3b5068712204.png",
+  },
 ];
