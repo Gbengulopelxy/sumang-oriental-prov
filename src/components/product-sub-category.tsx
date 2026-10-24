@@ -218,9 +218,8 @@ export function ProductCard({
             alt={product.name}
             width={720}
             height={720}
-            loading="eager"
+            loading="lazy"
             decoding="async"
-            fetchPriority="high"
             onError={() => setImgOk(false)}
             onLoad={() => setImgLoaded(true)}
             className={
