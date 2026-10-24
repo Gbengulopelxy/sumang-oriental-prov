@@ -11,6 +11,7 @@ import { FILIPINO_INSTANT_FOOD } from "./filipino-instant-food";
 import { FILIPINO_JARS } from "./filipino-jars";
 import { CHINESE_PASTE_AND_SAUCES } from "./chinese-paste-sauces";
 import { CHINESE_POWDER_MIXES_AND_SPICES } from "./chinese-powder-mixes";
+import { THAI_LIQUID_CONDIMENTS } from "./thai-liquid";
 
 export const STORE = {
   name: "Sumang Oriental Store",
@@ -343,7 +344,7 @@ export const FOOD_SECTIONS: FoodSection[] = [
                 name: "Liquid",
                 blurb:
                   "Thai fish sauces (nam pla), thin and dark soy sauces, sweet chilli glazes, seasoned vinegars, and table dipping sauces.",
-                products: [],
+                products: THAI_LIQUID_CONDIMENTS,
               },
               {
                 slug: "paste-and-sauces",
