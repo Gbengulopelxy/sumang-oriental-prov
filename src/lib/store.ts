@@ -13,6 +13,7 @@ import { CHINESE_PASTE_AND_SAUCES } from "./chinese-paste-sauces";
 import { CHINESE_POWDER_MIXES_AND_SPICES } from "./chinese-powder-mixes";
 import { THAI_LIQUID_CONDIMENTS } from "./thai-liquid";
 import { THAI_PASTE_AND_SAUCES } from "./thai-paste-sauces";
+import { THAI_PICKLED_GOODS } from "./thai-pickled-goods";
 
 export const STORE = {
   name: "Sumang Oriental Store",
@@ -357,9 +358,8 @@ export const FOOD_SECTIONS: FoodSection[] = [
               {
                 slug: "pickled-goods",
                 name: "Pickled Goods",
-                blurb:
-                  "Thai preserved mustard greens, pickled garlic, pickled chillies, and traditional savoury-sour condiments.",
-                products: [],
+                blurb: "Thai preserved mustard greens, bamboo shoots, and pickled whole garlic.",
+                products: THAI_PICKLED_GOODS,
               },
               {
                 slug: "powder-mixes-and-spices",
