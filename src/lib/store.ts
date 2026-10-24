@@ -16,6 +16,7 @@ import { THAI_PASTE_AND_SAUCES } from "./thai-paste-sauces";
 import { THAI_PICKLED_GOODS } from "./thai-pickled-goods";
 import { THAI_POWDER_MIXES_AND_SPICES } from "./thai-powder-mixes";
 import { THAI_COOKING_INGREDIENTS } from "./thai-cooking-ingredients";
+import { THAI_SNACKS } from "./thai-snacks";
 
 export const STORE = {
   name: "Sumang Oriental Store",
@@ -382,8 +383,9 @@ export const FOOD_SECTIONS: FoodSection[] = [
           {
             slug: "snacks",
             name: "Snacks",
-            blurb: "Popular Thai rice crackers, seaweed snacks, crispy treats and pantry delights.",
-            products: [],
+            blurb:
+              "Famous Koh-Kae crispy flavour-coated peanuts (Tom Yum, BBQ, Sriracha Chilli, Coconut Cream, Chicken) and popular Thai savoury treats.",
+            products: THAI_SNACKS,
           },
           {
             slug: "tins",
