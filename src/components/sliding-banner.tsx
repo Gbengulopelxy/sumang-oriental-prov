@@ -7,7 +7,7 @@ const PHRASES: string[] = [
   "Family-run on Wellington Road, Rhyl",
   "Order on WhatsApp - 07725 837575",
   "African & Asian food under one roof",
-  "Nigerian · Ghanaian · Kenyan · Cameroonian · Filipino · Indian · Korean · Chinese",
+  "Nigerian · Ghanaian · Kenyan · Cameroonian · Filipino · Thai · Indian · Korean · Chinese",
   "Local delivery around Rhyl - just ask",
   "Spices, sauces, noodles & store-cupboard favourites",
 ];

@@ -22,7 +22,7 @@ export const Route = createFileRoute("/products")({
       {
         name: "description",
         content:
-          "Browse Asian and African food by country - Nigerian, Ghanaian, Kenyan, Cameroonian, Filipino, Indian, Korean and Chinese - plus spices and seasonings. Order by WhatsApp or contact form.",
+          "Browse Asian and African food by country - Nigerian, Ghanaian, Kenyan, Cameroonian, Filipino, Thai, Indian, Korean and Chinese - plus spices and seasonings. Order by WhatsApp or contact form.",
       },
       { property: "og:title", content: "Products - Sumang Oriental Store" },
       {

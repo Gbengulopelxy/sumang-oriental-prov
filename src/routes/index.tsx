@@ -23,7 +23,7 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Family-run Asian and African food shop on Wellington Road, Rhyl. Nigerian, Ghanaian, Filipino, Indian, Korean and more - order by WhatsApp, phone or our contact form.",
+          "Family-run Asian and African food shop on Wellington Road, Rhyl. Nigerian, Ghanaian, Filipino, Thai, Indian, Korean, Chinese and more - order by WhatsApp, phone or our contact form.",
       },
       {
         property: "og:title",
@@ -175,8 +175,8 @@ function Index() {
               className="mt-4 text-base text-white/90 drop-shadow-sm sm:text-lg leading-relaxed"
             >
               Sumang Oriental Store is a family-run shop on Wellington Road, Rhyl, bringing together
-              the flavours of Asia and Africa - from Nigerian staples to Korean pantry and Filipino
-              favourites. Tell us what you're after, and we'll get it ready.
+              the flavours of Asia and Africa - from Nigerian staples to Thai curries, Korean pantry
+              and Filipino favourites. Tell us what you're after, and we'll get it ready.
             </motion.p>
 
             <motion.div

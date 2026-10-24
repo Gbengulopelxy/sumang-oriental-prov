@@ -230,7 +230,7 @@ export const FOOD_SECTIONS: FoodSection[] = [
   {
     slug: "asian-food",
     name: "Asian Food",
-    tagline: "Filipino, Indian, Korean & Chinese pantry staples",
+    tagline: "Filipino, Thai, Indian, Korean & Chinese pantry staples",
     blurb:
       "Rice, noodles, sauces and store-cupboard staples from across Asia - tap a country to browse the catalogue.",
     accent: "amber",
@@ -310,6 +310,54 @@ export const FOOD_SECTIONS: FoodSection[] = [
             blurb:
               "Filipino jarred staples - fruit preserves, halo-halo toppings, sandwich spreads, Lily's peanut butter, and Marisco Spanish sardines in glass jars.",
             products: FILIPINO_JARS,
+          },
+        ],
+      },
+      {
+        slug: "thailand",
+        name: "Thailand",
+        flag: "🇹🇭",
+        blurb: "Thai essentials - curry pastes, fish sauce, coconut milk and aromatic herbs.",
+        items: [
+          "Jasmine rice (Hom Mali)",
+          "Fish sauce (nam pla)",
+          "Green curry paste",
+          "Red curry paste",
+          "Massaman curry paste",
+          "Coconut milk & cream",
+          "Rice noodles (pad thai / rice stick)",
+          "Sweet chilli sauce",
+          "Palm sugar",
+          "Tamarind concentrate",
+          "Tom yum paste",
+          "Kaffir lime leaves & lemongrass",
+        ],
+        subCategories: [
+          {
+            slug: "condiments-and-sauces",
+            name: "Condiments & Sauces",
+            blurb: "Essential Thai fish sauces, dipping sauces, soy sauces and seasoned glazes.",
+            products: [],
+          },
+          {
+            slug: "cooking-ingredients",
+            name: "Cooking Ingredients",
+            blurb:
+              "Authentic Thai curry pastes, coconut creams, rice noodles, palm sugar and fragrant aromatics.",
+            products: [],
+          },
+          {
+            slug: "snacks",
+            name: "Snacks",
+            blurb: "Popular Thai rice crackers, seaweed snacks, crispy treats and pantry delights.",
+            products: [],
+          },
+          {
+            slug: "tins",
+            name: "Tins",
+            blurb:
+              "Thai canned coconut milk, canned curries, jackfruit, bamboo shoots and fruit preserves in tins.",
+            products: [],
           },
         ],
       },
