@@ -12,6 +12,7 @@ import { FILIPINO_JARS } from "./filipino-jars";
 import { CHINESE_PASTE_AND_SAUCES } from "./chinese-paste-sauces";
 import { CHINESE_POWDER_MIXES_AND_SPICES } from "./chinese-powder-mixes";
 import { THAI_LIQUID_CONDIMENTS } from "./thai-liquid";
+import { THAI_PASTE_AND_SAUCES } from "./thai-paste-sauces";
 
 export const STORE = {
   name: "Sumang Oriental Store",
@@ -350,8 +351,8 @@ export const FOOD_SECTIONS: FoodSection[] = [
                 slug: "paste-and-sauces",
                 name: "Paste & Sauces",
                 blurb:
-                  "Authentic Thai curry pastes (green, red, massaman, yellow), tom yum paste, tamarind concentrate, and stir-fry pastes.",
-                products: [],
+                  "Authentic Thai curry pastes, concentrated noodle soup broths, and Flying Goose sriracha hot sauces.",
+                products: THAI_PASTE_AND_SAUCES,
               },
               {
                 slug: "pickled-goods",
