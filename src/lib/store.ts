@@ -14,6 +14,7 @@ import { CHINESE_POWDER_MIXES_AND_SPICES } from "./chinese-powder-mixes";
 import { THAI_LIQUID_CONDIMENTS } from "./thai-liquid";
 import { THAI_PASTE_AND_SAUCES } from "./thai-paste-sauces";
 import { THAI_PICKLED_GOODS } from "./thai-pickled-goods";
+import { THAI_POWDER_MIXES_AND_SPICES } from "./thai-powder-mixes";
 
 export const STORE = {
   name: "Sumang Oriental Store",
@@ -365,8 +366,8 @@ export const FOOD_SECTIONS: FoodSection[] = [
                 slug: "powder-mixes-and-spices",
                 name: "Powder Mixes & Spices",
                 blurb:
-                  "Larb and nam tok seasoning mixes, tom yum seasoning powders, crispy flour mixes, and authentic Thai spice blends.",
-                products: [],
+                  "Thai dried chillies, FaThai chicken and pork seasoning powders, and aromatic seasoning blends for soups, stir-fries and marinades.",
+                products: THAI_POWDER_MIXES_AND_SPICES,
               },
             ],
           },
