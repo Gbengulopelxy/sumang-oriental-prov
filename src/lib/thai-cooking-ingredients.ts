@@ -56,4 +56,34 @@ export const THAI_COOKING_INGREDIENTS: Product[] = [
     image:
       "https://vibe.filesafe.space/1792247333609381621/attachments/69269716-6e15-48b6-800c-5169bea7f8cc.png",
   },
+  {
+    slug: "thai-9-tapioca-starch-400g",
+    name: "Thai 9 Tapioca Starch (แป้งมันสำปะหลัง)",
+    brand: "Thai 9",
+    category: "Cooking Ingredients",
+    size: "400g",
+    origin: "Thailand",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/a51e1538-3926-418f-965e-2e4fc9f01fc3.png",
+  },
+  {
+    slug: "thai-9-rice-flour-400g",
+    name: "Thai 9 Rice Flour (แป้งข้าวเจ้า)",
+    brand: "Thai 9",
+    category: "Cooking Ingredients",
+    size: "400g",
+    origin: "Thailand",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/08674559-c59b-4ff7-8ab2-7538e1c92a5f.png",
+  },
+  {
+    slug: "thai-crown-glutinous-rice-flour-400g",
+    name: "Thai Crown Gluten Free Glutinous Rice Flour (แป้งข้าวเหนียว)",
+    brand: "Thai Crown",
+    category: "Cooking Ingredients",
+    size: "400g",
+    origin: "Thailand",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/e807716e-df40-4b83-99a0-fb42d0ba6252.png",
+  },
 ];
