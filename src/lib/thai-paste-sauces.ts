@@ -156,4 +156,34 @@ export const THAI_PASTE_AND_SAUCES: Product[] = [
     image:
       "https://vibe.filesafe.space/1792247333609381621/attachments/c748215b-f30a-49d4-bf63-25dc3cf127e1.png",
   },
+  {
+    slug: "mae-ploy-tom-yum-paste-400g",
+    name: "Mae Ploy Thai Tom Yum Paste (Tub)",
+    brand: "Mae Ploy",
+    category: "Paste & Sauces",
+    size: "400g (14 oz)",
+    origin: "Thailand",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/4fcf095d-7fd9-4121-b16c-cc9c2cba2097.png",
+  },
+  {
+    slug: "nang-fah-shrimp-paste-380g",
+    name: "Nang Fah (Tue Kung) Brand Shrimp Paste (Kapi)",
+    brand: "Nang Fah (Tue Kung)",
+    category: "Paste & Sauces",
+    size: "380g (13.4 oz)",
+    origin: "Thailand",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/c95c29bc-910b-4eeb-a359-3b32bebffa30.png",
+  },
+  {
+    slug: "garden-queen-concentrate-cooking-tamarind-454g",
+    name: "Garden Queen Concentrate Cooking Tamarind (Nước Me Chua)",
+    brand: "Garden Queen",
+    category: "Paste & Sauces",
+    size: "454g (16 oz / 1 lb)",
+    origin: "Thailand",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/c89b95c6-6cdf-479a-8960-e320c912bf74.png",
+  },
 ];
