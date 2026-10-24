@@ -17,6 +17,7 @@ import { THAI_PICKLED_GOODS } from "./thai-pickled-goods";
 import { THAI_POWDER_MIXES_AND_SPICES } from "./thai-powder-mixes";
 import { THAI_COOKING_INGREDIENTS } from "./thai-cooking-ingredients";
 import { THAI_SNACKS } from "./thai-snacks";
+import { THAI_TINS } from "./thai-tins";
 
 export const STORE = {
   name: "Sumang Oriental Store",
@@ -391,8 +392,8 @@ export const FOOD_SECTIONS: FoodSection[] = [
             slug: "tins",
             name: "Tins",
             blurb:
-              "Thai canned coconut milk, canned curries, jackfruit, bamboo shoots and fruit preserves in tins.",
-            products: [],
+              "Authentic Thai canned coconut milk, jackfruit in syrup, banana blossom, yanang leaves extract, and young coconut meat slices in tins.",
+            products: THAI_TINS,
           },
         ],
       },
