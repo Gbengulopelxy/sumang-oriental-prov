@@ -337,7 +337,36 @@ export const FOOD_SECTIONS: FoodSection[] = [
             slug: "condiments-and-sauces",
             name: "Condiments & Sauces",
             blurb: "Essential Thai fish sauces, dipping sauces, soy sauces and seasoned glazes.",
-            products: [],
+            groups: [
+              {
+                slug: "liquid",
+                name: "Liquid",
+                blurb:
+                  "Thai fish sauces (nam pla), thin and dark soy sauces, sweet chilli glazes, seasoned vinegars, and table dipping sauces.",
+                products: [],
+              },
+              {
+                slug: "paste-and-sauces",
+                name: "Paste & Sauces",
+                blurb:
+                  "Authentic Thai curry pastes (green, red, massaman, yellow), tom yum paste, tamarind concentrate, and stir-fry pastes.",
+                products: [],
+              },
+              {
+                slug: "pickled-goods",
+                name: "Pickled Goods",
+                blurb:
+                  "Thai preserved mustard greens, pickled garlic, pickled chillies, and traditional savoury-sour condiments.",
+                products: [],
+              },
+              {
+                slug: "powder-mixes-and-spices",
+                name: "Powder Mixes & Spices",
+                blurb:
+                  "Larb and nam tok seasoning mixes, tom yum seasoning powders, crispy flour mixes, and authentic Thai spice blends.",
+                products: [],
+              },
+            ],
           },
           {
             slug: "cooking-ingredients",
