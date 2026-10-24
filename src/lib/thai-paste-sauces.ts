@@ -106,4 +106,54 @@ export const THAI_PASTE_AND_SAUCES: Product[] = [
     image:
       "https://vibe.filesafe.space/1792247333609381621/attachments/33e9de1e-492b-4257-b3ed-00e8bf2202fc.png",
   },
+  {
+    slug: "mae-ploy-massaman-curry-paste-400g",
+    name: "Mae Ploy Thai Massaman Curry Paste (Tub)",
+    brand: "Mae Ploy",
+    category: "Paste & Sauces",
+    size: "400g",
+    origin: "Thailand",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/1272e365-f62d-4b27-85e4-45f8c21e0a2a.png",
+  },
+  {
+    slug: "mae-ploy-panang-curry-paste-1000g",
+    name: "Mae Ploy Thai Panang Curry Paste (Tub)",
+    brand: "Mae Ploy",
+    category: "Paste & Sauces",
+    size: "1000g (1kg)",
+    origin: "Thailand",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/66bd55d1-67d4-4df8-935f-c4b98ace3e9d.png",
+  },
+  {
+    slug: "mae-ploy-panang-curry-paste-400g",
+    name: "Mae Ploy Thai Panang Curry Paste (Tub)",
+    brand: "Mae Ploy",
+    category: "Paste & Sauces",
+    size: "400g",
+    origin: "Thailand",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/dee64af0-f766-4ef2-bc09-eaf49b2d6fb9.png",
+  },
+  {
+    slug: "mae-ploy-red-curry-paste-1000g",
+    name: "Mae Ploy Thai Red Curry Paste (Tub)",
+    brand: "Mae Ploy",
+    category: "Paste & Sauces",
+    size: "1000g (1kg)",
+    origin: "Thailand",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/24755083-2af8-4a1f-b454-a4e0c5f058a4.png",
+  },
+  {
+    slug: "mae-ploy-red-curry-paste-400g",
+    name: "Mae Ploy Thai Red Curry Paste (Tub)",
+    brand: "Mae Ploy",
+    category: "Paste & Sauces",
+    size: "400g",
+    origin: "Thailand",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/c748215b-f30a-49d4-bf63-25dc3cf127e1.png",
+  },
 ];
