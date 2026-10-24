@@ -10,6 +10,7 @@ import { FILIPINO_TINS } from "./filipino-tins";
 import { FILIPINO_INSTANT_FOOD } from "./filipino-instant-food";
 import { FILIPINO_JARS } from "./filipino-jars";
 import { CHINESE_PASTE_AND_SAUCES } from "./chinese-paste-sauces";
+import { CHINESE_POWDER_MIXES_AND_SPICES } from "./chinese-powder-mixes";
 
 export const STORE = {
   name: "Sumang Oriental Store",
@@ -354,9 +355,9 @@ export const FOOD_SECTIONS: FoodSection[] = [
       },
       {
         slug: "china",
-        name: "China",
+        name: "Chinese",
         flag: "🇨🇳",
-        blurb: "Chinese pantry - soy, oyster, hoisin and authentic sauces.",
+        blurb: "Chinese pantry - soy, oyster, hoisin, seasoning powders and authentic sauces.",
         items: [
           "Soy sauce (light & dark)",
           "Oyster sauce",
@@ -386,6 +387,13 @@ export const FOOD_SECTIONS: FoodSection[] = [
                 products: CHINESE_PASTE_AND_SAUCES,
               },
             ],
+          },
+          {
+            slug: "powder-mixes-and-spices",
+            name: "Powder Mixes & Spices",
+            blurb:
+              "Essential Chinese seasoning powders, chicken bouillon granules, and vegetarian mushroom umami seasonings.",
+            products: CHINESE_POWDER_MIXES_AND_SPICES,
           },
         ],
       },
