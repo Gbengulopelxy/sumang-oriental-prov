@@ -15,6 +15,7 @@ import { THAI_LIQUID_CONDIMENTS } from "./thai-liquid";
 import { THAI_PASTE_AND_SAUCES } from "./thai-paste-sauces";
 import { THAI_PICKLED_GOODS } from "./thai-pickled-goods";
 import { THAI_POWDER_MIXES_AND_SPICES } from "./thai-powder-mixes";
+import { THAI_COOKING_INGREDIENTS } from "./thai-cooking-ingredients";
 
 export const STORE = {
   name: "Sumang Oriental Store",
@@ -375,8 +376,8 @@ export const FOOD_SECTIONS: FoodSection[] = [
             slug: "cooking-ingredients",
             name: "Cooking Ingredients",
             blurb:
-              "Authentic Thai curry pastes, coconut creams, rice noodles, palm sugar and fragrant aromatics.",
-            products: [],
+              "Authentic Thai tapioca pearls, flours, panko bread crumbs, and cooking essentials.",
+            products: THAI_COOKING_INGREDIENTS,
           },
           {
             slug: "snacks",
