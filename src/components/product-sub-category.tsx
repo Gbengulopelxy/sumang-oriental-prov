@@ -87,13 +87,14 @@ export function SubCategoryView({
       {/* Direct products, if any */}
       {products.length > 0 && (
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {products.map((p) => (
+          {products.map((p, idx) => (
             <ProductCard
               key={p.slug}
               product={p}
               accent={accent}
               focus={focus}
               subName={sub.name}
+              index={idx}
             />
           ))}
         </div>
@@ -166,13 +167,14 @@ export function SubCategoryGroupProducts({
         </div>
       ) : (
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {products.map((p) => (
+          {products.map((p, idx) => (
             <ProductCard
               key={p.slug}
               product={p}
               accent={accent}
               focus={focus}
               subName={`${sub.name} · ${group.name}`}
+              index={idx}
             />
           ))}
         </div>
@@ -186,11 +188,13 @@ export function ProductCard({
   accent,
   focus,
   subName,
+  index = 0,
 }: {
   product: Product;
   accent: Accent;
   focus: string | undefined;
   subName: string;
+  index?: number;
 }) {
   const isFocus = focus ? product.slug === focus : false;
   const [imgOk, setImgOk] = useState(true);
@@ -218,12 +222,13 @@ export function ProductCard({
             alt={product.name}
             width={720}
             height={720}
-            loading="lazy"
+            loading={index < 4 ? "eager" : "lazy"}
+            fetchPriority={index < 2 ? "high" : "auto"}
             decoding="async"
             onError={() => setImgOk(false)}
             onLoad={() => setImgLoaded(true)}
             className={
-              "h-full w-full object-contain p-3 transition-all duration-500 " +
+              "h-full w-full object-contain p-3 transition-all duration-300 " +
               (imgLoaded ? "opacity-100 transition-transform hover:scale-105" : "opacity-0")
             }
           />

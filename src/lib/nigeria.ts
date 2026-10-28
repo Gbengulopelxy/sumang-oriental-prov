@@ -1,12 +1,13 @@
 import type { Country } from "./store";
 import { NIGERIAN_PASTE_AND_SAUCES } from "./nigerian-paste-sauces";
+import { NIGERIAN_POWDER_MIXES_AND_SPICES } from "./nigerian-powder-mixes";
 
 /** Nigeria food catalogue, including the Condiments & Sauces drill-down. */
 export const NIGERIA: Country = {
   slug: "nigeria",
   name: "Nigeria",
   flag: "🇳🇬",
-  blurb: "Pantry staples of West African cooking - soups, swallows and suya.",
+  blurb: "Pantry staples of West African cooking - soups, swallows, suya and savoury seasonings.",
   items: [
     "Egusi (melon seeds)",
     "Yam flour (elubo / poundo)",
@@ -26,14 +27,21 @@ export const NIGERIA: Country = {
       slug: "condiments-and-sauces",
       name: "Condiments & Sauces",
       blurb:
-        "Essential Nigerian pepper soups, palm oil bases, seasoning pastes and bottled sauces for authentic West African cooking.",
+        "Essential Nigerian pepper soups, palm oil bases, seasoning pastes, dry spices, and bouillon cubes for authentic West African cooking.",
       groups: [
         {
           slug: "paste-and-sauces",
           name: "Paste & Sauces",
           blurb:
-            "Nigerian pepper soups, banga palm-fruit bases, ogbono and egusi soup pastes, and rich seasoning sauces.",
+            "Nigerian pepper sauces, jollof stew tomato mixes, and rich savoury cooking pastes.",
           products: NIGERIAN_PASTE_AND_SAUCES,
+        },
+        {
+          slug: "powder-mixes-and-spices",
+          name: "Powder Mixes & Spices",
+          blurb:
+            "Authentic Nigerian suya kebab pepper mix, Ducros curry & thyme, Gino spice sachets, and Knorr seasoning cubes.",
+          products: NIGERIAN_POWDER_MIXES_AND_SPICES,
         },
       ],
     },
