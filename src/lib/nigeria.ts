@@ -45,5 +45,25 @@ export const NIGERIA: Country = {
         },
       ],
     },
+    {
+      slug: "pantry-staples",
+      name: "Pantry Staples",
+      blurb:
+        "Everyday Nigerian kitchen essentials, grains, flours, swallows, oils, and cooking basics.",
+      products: [],
+    },
+    {
+      slug: "snacks",
+      name: "Snacks",
+      blurb: "Popular Nigerian savoury and sweet snacks, chin chin, plantain chips, and treats.",
+      products: [],
+    },
+    {
+      slug: "tins",
+      name: "Tins",
+      blurb:
+        "Canned Nigerian and West African staples, tomatoes, corned beef, and preserved ingredients.",
+      products: [],
+    },
   ],
 };
