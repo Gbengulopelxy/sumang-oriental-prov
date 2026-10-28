@@ -19,6 +19,8 @@ import { THAI_COOKING_INGREDIENTS } from "./thai-cooking-ingredients";
 import { THAI_SNACKS } from "./thai-snacks";
 import { THAI_TINS } from "./thai-tins";
 import { THAI_BEVERAGES } from "./thai-beverages";
+import { JAPANESE_LIQUID_CONDIMENTS } from "./japanese-liquid";
+import { JAPANESE_PASTE_AND_SAUCES } from "./japanese-paste-sauces";
 
 export const STORE = {
   name: "Sumang Oriental Store",
@@ -486,6 +488,50 @@ export const FOOD_SECTIONS: FoodSection[] = [
             blurb:
               "Essential Chinese seasoning powders, chicken bouillon granules, and vegetarian mushroom umami seasonings.",
             products: CHINESE_POWDER_MIXES_AND_SPICES,
+          },
+        ],
+      },
+      {
+        slug: "japan",
+        name: "Japan",
+        flag: "🇯🇵",
+        blurb: "Japanese essentials - soy sauce, miso, mirin, rice vinegar and wasabi.",
+        items: [
+          "Soy sauce (shoyu)",
+          "Miso paste",
+          "Mirin (sweet rice wine)",
+          "Rice vinegar (komezu)",
+          "Sake (cooking)",
+          "Dashi stock",
+          "Wasabi paste",
+          "Ponzu sauce",
+          "Sesame oil (toasted)",
+          "Nori (seaweed sheets)",
+          "Kewpie mayonnaise",
+          "Tonkatsu sauce",
+        ],
+        subCategories: [
+          {
+            slug: "condiments-and-sauces",
+            name: "Condiments & Sauces",
+            blurb:
+              "Essential Japanese soy sauces, rice vinegars, mirin, miso pastes, teriyaki glazes, and wasabi for authentic Japanese home cooking.",
+            groups: [
+              {
+                slug: "liquid",
+                name: "Liquid",
+                blurb:
+                  "Japanese soy sauces (shoyu), rice vinegars (komezu), mirin sweet rice wine, cooking sake, and ponzu citrus dressings.",
+                products: JAPANESE_LIQUID_CONDIMENTS,
+              },
+              {
+                slug: "paste-and-sauces",
+                name: "Paste & Sauces",
+                blurb:
+                  "Authentic Japanese miso pastes (white, red, and awase blends), teriyaki glazes, tonkatsu sauces, and wasabi pastes.",
+                products: JAPANESE_PASTE_AND_SAUCES,
+              },
+            ],
           },
         ],
       },
