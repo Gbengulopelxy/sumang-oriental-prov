@@ -205,4 +205,54 @@ export const NIGERIAN_POWDER_MIXES_AND_SPICES: Product[] = [
     image:
       "https://vibe.filesafe.space/1792247333609381621/attachments/ab166b57-deea-4b31-8e8d-64e0d4400b84.png",
   },
+  {
+    slug: "home-taste-whole-hot-pepper-80g",
+    name: "Home Taste Whole Hot Pepper",
+    brand: "Home Taste",
+    category: "Powder Mixes & Spices",
+    size: "80g Pouch",
+    origin: "Nigeria / West Africa",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/dd223381-d8ff-4441-afb6-146a7492107d.png",
+  },
+  {
+    slug: "nas-superstore-uda-seeds-selim-pepper-50g",
+    name: "NAS Superstore Uda Seeds (Selim Pepper / Negro Pepper)",
+    brand: "NAS Superstore",
+    category: "Powder Mixes & Spices",
+    size: "50g Pouch",
+    origin: "Nigeria",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/546b7c2b-ac9f-44e2-8af8-9f5f9f831cf1.png",
+  },
+  {
+    slug: "home-taste-fish-powder-80g",
+    name: "Home Taste Fish Powder (Dried Sardinella)",
+    brand: "Home Taste",
+    category: "Powder Mixes & Spices",
+    size: "80g Pouch",
+    origin: "Nigeria / West Africa",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/54b9e7cc-02be-4d79-8a11-eeb6aa2bb9f1.png",
+  },
+  {
+    slug: "nas-superstore-egusi-ground-100g",
+    name: "NAS Superstore Ground Egusi (Melon Seeds)",
+    brand: "NAS Superstore",
+    category: "Powder Mixes & Spices",
+    size: "100g Pouch",
+    origin: "Nigeria",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/8e3e6689-738e-4283-a78c-937b08b84b01.png",
+  },
+  {
+    slug: "home-taste-achi-soup-thickener-50g",
+    name: "Home Taste Achi Soup Thickener & Spice Mix",
+    brand: "Home Taste",
+    category: "Powder Mixes & Spices",
+    size: "50g Pouch",
+    origin: "Nigeria",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/d825702a-7e1f-4873-ae3c-8193a09db483.png",
+  },
 ];
