@@ -1,6 +1,8 @@
 import type { Country } from "./store";
 import { NIGERIAN_PASTE_AND_SAUCES } from "./nigerian-paste-sauces";
 import { NIGERIAN_POWDER_MIXES_AND_SPICES } from "./nigerian-powder-mixes";
+import { NIGERIAN_BEANS } from "./nigerian-beans";
+import { NIGERIAN_FLOUR } from "./nigerian-flour";
 
 /** Nigeria food catalogue, including the Condiments & Sauces drill-down. */
 export const NIGERIA: Country = {
@@ -50,7 +52,22 @@ export const NIGERIA: Country = {
       name: "Pantry Staples",
       blurb:
         "Everyday Nigerian kitchen essentials, grains, flours, swallows, oils, and cooking basics.",
-      products: [],
+      groups: [
+        {
+          slug: "beans",
+          name: "Beans",
+          blurb:
+            "Nigerian beans, honey beans (ewa oloyin), brown beans, black-eyed beans, and peeled beans.",
+          products: NIGERIAN_BEANS,
+        },
+        {
+          slug: "flour",
+          name: "Flour",
+          blurb:
+            "Yam flour (elubo), poundo yam, garri, plantain flour, cassava flour, and traditional swallow flours.",
+          products: NIGERIAN_FLOUR,
+        },
+      ],
     },
     {
       slug: "snacks",
