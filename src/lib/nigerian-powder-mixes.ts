@@ -155,4 +155,54 @@ export const NIGERIAN_POWDER_MIXES_AND_SPICES: Product[] = [
     image:
       "https://vibe.filesafe.space/1792247333609381621/attachments/75204142-389f-4191-ac67-115eb9abd381.png",
   },
+  {
+    slug: "jumbo-crayfish-flavour-stock-1kg",
+    name: "Jumbo Crayfish Flavour Stock (Smoked Flavour)",
+    brand: "Jumbo",
+    category: "Powder Mixes & Spices",
+    size: "1kg Drum",
+    origin: "Nigeria / West Africa",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/3dcaf61d-5955-4085-9696-316308f5eec9.png",
+  },
+  {
+    slug: "jumbo-jollof-rice-seasoning-1kg",
+    name: "Jumbo Jollof Rice Seasoning",
+    brand: "Jumbo",
+    category: "Powder Mixes & Spices",
+    size: "1kg Drum",
+    origin: "Nigeria / West Africa",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/e51cf0e0-7b88-4f89-9023-edf48addb6da.png",
+  },
+  {
+    slug: "tropical-sun-chicken-stock-powder",
+    name: "Tropical Sun Chicken Stock Powder (Maraq Digaag)",
+    brand: "Tropical Sun",
+    category: "Powder Mixes & Spices",
+    size: "Canister Drum",
+    origin: "West Africa / Caribbean",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/7ffbe3af-82dd-47ee-bd62-45350e86d745.png",
+  },
+  {
+    slug: "home-taste-dried-uziza-leaves-25g",
+    name: "Home Taste Dried Uziza Leaves",
+    brand: "Home Taste",
+    category: "Powder Mixes & Spices",
+    size: "25g Pouch",
+    origin: "Nigeria",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/865dc849-8f88-451d-a8e8-07695874eb5c.png",
+  },
+  {
+    slug: "home-taste-crashed-chilli-flakes-100g",
+    name: "Home Taste Crashed Chilli (Crushed Chilli)",
+    brand: "Home Taste",
+    category: "Powder Mixes & Spices",
+    size: "100g Pouch",
+    origin: "Nigeria",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/ab166b57-deea-4b31-8e8d-64e0d4400b84.png",
+  },
 ];
