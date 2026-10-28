@@ -55,4 +55,34 @@ export const NIGERIAN_BEANS: Product[] = [
     image:
       "https://vibe.filesafe.space/1792247333609381621/attachments/cc9e2945-118f-4b27-9ca6-97f2b648ad2a.png",
   },
+  {
+    slug: "tropical-sun-honey-beans-oloyin",
+    name: "Tropical Sun Honey Beans (Oloyin)",
+    brand: "Tropical Sun",
+    category: "Beans",
+    size: "Standard Pack",
+    origin: "Product of Ghana / West Africa",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/fe04d7e3-a7d6-40e6-a5bb-f820b4b6b5d4.png",
+  },
+  {
+    slug: "tropical-sun-honey-beans-oloyin-1-5kg",
+    name: "Tropical Sun Honey Beans (Oloyin)",
+    brand: "Tropical Sun",
+    category: "Beans",
+    size: "1.5kg e",
+    origin: "Product of Ghana / West Africa",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/12bbb92f-4f35-4d51-b2ab-11ac73d37e01.png",
+  },
+  {
+    slug: "just-africa-peeled-beans-4kg",
+    name: "Just Africa Peeled Beans",
+    brand: "Just Africa",
+    category: "Beans",
+    size: "4kg e",
+    origin: "West African Pantry",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/5ba8f33c-9b29-4975-a82e-0b8adde929c9.png",
+  },
 ];
