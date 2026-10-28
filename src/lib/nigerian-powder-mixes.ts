@@ -105,4 +105,54 @@ export const NIGERIAN_POWDER_MIXES_AND_SPICES: Product[] = [
     image:
       "https://vibe.filesafe.space/1792247333609381621/attachments/69847836-8e5b-46d6-8eef-26a649c7292e.png",
   },
+  {
+    slug: "nora-jollof-and-stew-seasoning-sachet",
+    name: "Nora Jollof & Stew Seasoning",
+    brand: "Nora",
+    category: "Powder Mixes & Spices",
+    size: "Sachet",
+    origin: "Nigeria / West Africa",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/382d5b89-57f9-4e20-aa53-94db39839cfd.png",
+  },
+  {
+    slug: "royco-seasoning-cubes-beef-flavour-pack",
+    name: "Royco Seasoning Cubes Beef Flavour",
+    brand: "Royco",
+    category: "Powder Mixes & Spices",
+    size: "Bag / Pack",
+    origin: "Nigeria / West Africa",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/a8547d9b-7f52-4092-9bc9-700f1181c134.png",
+  },
+  {
+    slug: "spicity-seasoning-powder-stew-and-jollof-10g",
+    name: "SpiCity Seasoning Powder Stew & Jollof",
+    brand: "SpiCity",
+    category: "Powder Mixes & Spices",
+    size: "10g Sachet",
+    origin: "Nigeria / West Africa",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/c74bc563-2862-4f82-99af-2abc9c1f128b.png",
+  },
+  {
+    slug: "spicity-seasoning-powder-stew-and-jollof-100g",
+    name: "SpiCity Seasoning Powder Stew & Jollof",
+    brand: "SpiCity",
+    category: "Powder Mixes & Spices",
+    size: "100g Pouch",
+    origin: "Nigeria / West Africa",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/289e3f01-78c5-4800-a810-37919cdf0f24.png",
+  },
+  {
+    slug: "tiger-thyme-leaves-pack",
+    name: "Tiger Thyme (Thym Feuilles)",
+    brand: "Tiger",
+    category: "Powder Mixes & Spices",
+    size: "Catering Bag",
+    origin: "Nigeria / West Africa",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/75204142-389f-4191-ac67-115eb9abd381.png",
+  },
 ];
