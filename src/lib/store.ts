@@ -489,7 +489,7 @@ export const FOOD_SECTIONS: FoodSection[] = [
             slug: "condiments-and-sauces",
             name: "Condiments & Sauces",
             blurb:
-              "Classic Chinese sauces, bean pastes, marinades and wok essentials for authentic homestyle cooking.",
+              "Classic Chinese sauces, bean pastes, marinades, seasoning powders and wok essentials for authentic homestyle cooking.",
             groups: [
               {
                 slug: "paste-and-sauces",
@@ -498,14 +498,14 @@ export const FOOD_SECTIONS: FoodSection[] = [
                   "Authentic Lee Kum Kee marinades, chilli bean toban djan pastes, chilli garlic blends, and classic hoisin sauces.",
                 products: CHINESE_PASTE_AND_SAUCES,
               },
+              {
+                slug: "powder-mixes-and-spices",
+                name: "Powder Mixes & Spices",
+                blurb:
+                  "Essential Chinese seasoning powders, chicken bouillon granules, and vegetarian mushroom umami seasonings.",
+                products: CHINESE_POWDER_MIXES_AND_SPICES,
+              },
             ],
-          },
-          {
-            slug: "powder-mixes-and-spices",
-            name: "Powder Mixes & Spices",
-            blurb:
-              "Essential Chinese seasoning powders, chicken bouillon granules, and vegetarian mushroom umami seasonings.",
-            products: CHINESE_POWDER_MIXES_AND_SPICES,
           },
         ],
       },
