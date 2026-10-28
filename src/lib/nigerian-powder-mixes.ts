@@ -255,4 +255,54 @@ export const NIGERIAN_POWDER_MIXES_AND_SPICES: Product[] = [
     image:
       "https://vibe.filesafe.space/1792247333609381621/attachments/d825702a-7e1f-4873-ae3c-8193a09db483.png",
   },
+  {
+    slug: "nas-superstore-egusi-whole-100g",
+    name: "NAS Superstore Whole Egusi (Melon Seeds)",
+    brand: "NAS Superstore",
+    category: "Powder Mixes & Spices",
+    size: "100g Pouch",
+    origin: "Nigeria",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/e8c7b57c-6e73-4667-9fe6-b5facd04a0cf.png",
+  },
+  {
+    slug: "african-harvest-ground-okra-50g",
+    name: "African Harvest Ground Okra",
+    brand: "African Harvest",
+    category: "Powder Mixes & Spices",
+    size: "50g Pouch",
+    origin: "Nigeria / West Africa",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/76ca9d57-3ea0-4543-a1b1-caec71cc82fb.png",
+  },
+  {
+    slug: "puregro-whole-egusi-melon-seeds-100g",
+    name: "Puregro Whole Egusi (Melon Seeds)",
+    brand: "Puregro",
+    category: "Powder Mixes & Spices",
+    size: "100g Pouch",
+    origin: "Nigeria / West Africa",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/1bb27771-f6fa-40b1-8449-3a932e5e3f5f.png",
+  },
+  {
+    slug: "home-taste-whole-hot-pepper-dried-80g",
+    name: "Home Taste Whole Hot Pepper (Dried Chilli)",
+    brand: "Home Taste",
+    category: "Powder Mixes & Spices",
+    size: "80g Pouch",
+    origin: "Nigeria / West Africa",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/96c1cfc1-2b6b-4be9-951e-b084ea433e09.png",
+  },
+  {
+    slug: "valley-nest-hot-pepper-chilli-powder-200g",
+    name: "Valley Nest Hot Pepper Chilli Powder",
+    brand: "Valley Nest",
+    category: "Powder Mixes & Spices",
+    size: "200g Pouch",
+    origin: "Nigeria / West Africa",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/b95ea296-da3a-49a0-ae1d-390f517cd5a9.png",
+  },
 ];
