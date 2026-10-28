@@ -21,6 +21,7 @@ import { THAI_TINS } from "./thai-tins";
 import { THAI_BEVERAGES } from "./thai-beverages";
 import { JAPANESE_LIQUID_CONDIMENTS } from "./japanese-liquid";
 import { JAPANESE_PASTE_AND_SAUCES } from "./japanese-paste-sauces";
+import { KOREAN_PASTE_AND_SAUCES } from "./korean-paste-sauces";
 
 export const STORE = {
   name: "Sumang Oriental Store",
@@ -445,6 +446,23 @@ export const FOOD_SECTIONS: FoodSection[] = [
           "Dried anchovies",
           "Japchae (sweet potato noodles)",
           "Korean soy sauce",
+        ],
+        subCategories: [
+          {
+            slug: "condiments-and-sauces",
+            name: "Condiments & Sauces",
+            blurb:
+              "Essential Korean gochujang, ssamjang, doenjang pastes, glazes and dipping sauces for authentic Korean home cooking.",
+            groups: [
+              {
+                slug: "paste-and-sauces",
+                name: "Paste & Sauces",
+                blurb:
+                  "Authentic Korean gochujang red pepper pastes, ssamjang wraps, doenjang soybean pastes and seasoned glazes.",
+                products: KOREAN_PASTE_AND_SAUCES,
+              },
+            ],
+          },
         ],
       },
       {
