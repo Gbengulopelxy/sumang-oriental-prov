@@ -305,4 +305,24 @@ export const NIGERIAN_POWDER_MIXES_AND_SPICES: Product[] = [
     image:
       "https://vibe.filesafe.space/1792247333609381621/attachments/b95ea296-da3a-49a0-ae1d-390f517cd5a9.png",
   },
+  {
+    slug: "home-taste-pepper-soup-mix-80g",
+    name: "Home Taste Pepper Soup Mix",
+    brand: "Home Taste",
+    category: "Powder Mixes & Spices",
+    size: "80g Pouch",
+    origin: "Nigeria / West Africa",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/c8965c99-ae62-443e-aaba-8212c471be43.png",
+  },
+  {
+    slug: "african-harvest-suya-mix-80g",
+    name: "African Harvest Suya Mix",
+    brand: "African Harvest",
+    category: "Powder Mixes & Spices",
+    size: "80g Pouch",
+    origin: "Nigeria / West Africa",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/6f0fe571-47e2-4fe9-9307-0f85922173f9.png",
+  },
 ];
