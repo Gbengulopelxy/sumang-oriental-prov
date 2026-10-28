@@ -24,6 +24,8 @@ import { JAPANESE_PASTE_AND_SAUCES } from "./japanese-paste-sauces";
 import { KOREAN_PASTE_AND_SAUCES } from "./korean-paste-sauces";
 import { NIGERIAN_PASTE_AND_SAUCES } from "./nigerian-paste-sauces";
 import { NIGERIAN_POWDER_MIXES_AND_SPICES } from "./nigerian-powder-mixes";
+import { NIGERIAN_BEANS } from "./nigerian-beans";
+import { NIGERIAN_FLOUR } from "./nigerian-flour";
 import { NIGERIA } from "./nigeria";
 
 export const STORE = {
