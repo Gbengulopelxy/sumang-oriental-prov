@@ -2,7 +2,7 @@ import type { Product } from "./store";
 
 /**
  * Korean Paste & Sauces
- * Authentic Korean Ajumma Republic marinades, gochujang, kimchi, and buldak sauces.
+ * Authentic Korean Samyang Buldak, Tiger Tiger, and Ajumma Republic marinades, gochujang, kimchi, and hot sauces.
  * Fast-loading images, crisp names, brands, sizes, and direct WhatsApp ordering.
  */
 export const KOREAN_PASTE_AND_SAUCES: Product[] = [
@@ -55,5 +55,35 @@ export const KOREAN_PASTE_AND_SAUCES: Product[] = [
     origin: "Korea",
     image:
       "https://vibe.filesafe.space/1792247333609381621/attachments/19c79d3c-4116-4adc-bc87-43d0b70cf7c9.png",
+  },
+  {
+    slug: "samyang-buldak-hot-sauce-original-200g",
+    name: "Samyang Buldak Hot Sauce Original",
+    brand: "Samyang",
+    category: "Paste & Sauces",
+    size: "200g",
+    origin: "Korea",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/a156f847-f86c-445f-a64b-a11433613abc.png",
+  },
+  {
+    slug: "samyang-buldak-hot-sauce-carbonara-200g",
+    name: "Samyang Buldak Hot Sauce Carbonara Flavour",
+    brand: "Samyang",
+    category: "Paste & Sauces",
+    size: "200g",
+    origin: "Korea",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/7e514937-7e05-473e-8b4e-e5d257665b51.png",
+  },
+  {
+    slug: "tiger-tiger-korean-kimchi-sauce-230ml",
+    name: "Tiger Tiger Korean Spicy & Tangy Kimchi Sauce",
+    brand: "Tiger Tiger",
+    category: "Paste & Sauces",
+    size: "230ml",
+    origin: "Korea",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/f21dea81-c914-44a6-9a5e-78f23c09a4f9.png",
   },
 ];
