@@ -22,6 +22,8 @@ import { THAI_BEVERAGES } from "./thai-beverages";
 import { JAPANESE_LIQUID_CONDIMENTS } from "./japanese-liquid";
 import { JAPANESE_PASTE_AND_SAUCES } from "./japanese-paste-sauces";
 import { KOREAN_PASTE_AND_SAUCES } from "./korean-paste-sauces";
+import { NIGERIAN_PASTE_AND_SAUCES } from "./nigerian-paste-sauces";
+import { NIGERIA } from "./nigeria";
 
 export const STORE = {
   name: "Sumang Oriental Store",
@@ -156,26 +158,7 @@ export const FOOD_SECTIONS: FoodSection[] = [
       "Everyday favourites and hard-to-find ingredients from across the continent - tap a country to browse the catalogue.",
     accent: "terracotta",
     countries: [
-      {
-        slug: "nigeria",
-        name: "Nigeria",
-        flag: "🇳🇬",
-        blurb: "Pantry staples of West African cooking - soups, swallows and suya.",
-        items: [
-          "Egusi (melon seeds)",
-          "Yam flour (elubo / poundo)",
-          "Garri - yellow & white",
-          "Palm oil",
-          "Stockfish (okporoko)",
-          "Dried crayfish",
-          "Scotch bonnet (ata rodo)",
-          "Ogbono seeds",
-          "Dried bitter leaves",
-          "Semovita",
-          "Suya spice",
-          "Indomie-style noodles",
-        ],
-      },
+      NIGERIA,
       {
         slug: "ghana",
         name: "Ghana",
