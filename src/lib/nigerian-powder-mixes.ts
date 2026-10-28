@@ -55,4 +55,54 @@ export const NIGERIAN_POWDER_MIXES_AND_SPICES: Product[] = [
     image:
       "https://vibe.filesafe.space/1792247333609381621/attachments/3d7f8f46-4ed7-44ed-8b7c-55e809f03828.png",
   },
+  {
+    slug: "larsor-beef-seasoning-sachet",
+    name: "Larsor Beef Seasoning",
+    brand: "Larsor",
+    category: "Powder Mixes & Spices",
+    size: "10g Sachet",
+    origin: "Nigeria / West Africa",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/8893ca18-d1e4-424e-848a-2f43eeccf297.png",
+  },
+  {
+    slug: "larsor-peppersoup-seasoning-sachet",
+    name: "Larsor Peppersoup Seasoning",
+    brand: "Larsor",
+    category: "Powder Mixes & Spices",
+    size: "Pouch / Sachet",
+    origin: "Nigeria / West Africa",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/65c29879-4824-4997-93d1-bd53748c8293.png",
+  },
+  {
+    slug: "lion-curry-powder-drum",
+    name: "Lion Curry Powder",
+    brand: "Lion",
+    category: "Powder Mixes & Spices",
+    size: "Drum / Shaker",
+    origin: "Nigeria / West Africa",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/9789def2-fb8d-42b7-b771-6a54f713a886.png",
+  },
+  {
+    slug: "lion-dried-thyme-drum",
+    name: "Lion Dried Thyme",
+    brand: "Lion",
+    category: "Powder Mixes & Spices",
+    size: "Drum / Shaker",
+    origin: "Nigeria / West Africa",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/939ce5cd-99ed-4543-b250-bde669a77b47.png",
+  },
+  {
+    slug: "maggi-star-seasoning-cubes-pack",
+    name: "Maggi Star Seasoning Cubes",
+    brand: "Maggi",
+    category: "Powder Mixes & Spices",
+    size: "106 Cubes (400g + 24g Free)",
+    origin: "Nigeria / West Africa",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/69847836-8e5b-46d6-8eef-26a649c7292e.png",
+  },
 ];
