@@ -72,8 +72,7 @@ export const ASIAN_COUNTRIES: Country[] = [
       {
         slug: "cooking-noodles",
         name: "Cooking Noodles",
-        blurb:
-          "Pancit canton, bihon, sotanghon and miki - noodles for everyday Filipino dishes.",
+        blurb: "Pancit canton, bihon, sotanghon and miki - noodles for everyday Filipino dishes.",
         products: FILIPINO_COOKING_NOODLES,
       },
       {
@@ -156,8 +155,7 @@ export const ASIAN_COUNTRIES: Country[] = [
       {
         slug: "cooking-ingredients",
         name: "Cooking Ingredients",
-        blurb:
-          "Authentic Thai tapioca pearls, flours, panko bread crumbs, and cooking essentials.",
+        blurb: "Authentic Thai tapioca pearls, flours, panko bread crumbs, and cooking essentials.",
         products: THAI_COOKING_INGREDIENTS,
       },
       {

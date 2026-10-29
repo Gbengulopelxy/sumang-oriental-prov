@@ -183,6 +183,39 @@ export function SubCategoryGroupProducts({
   );
 }
 
+export function ProductSubCategory({
+  title,
+  blurb,
+  products,
+  accent,
+}: {
+  title: string;
+  blurb?: string;
+  products: Product[];
+  accent: Accent;
+}) {
+  return (
+    <div className="mt-8">
+      <div className="mb-6">
+        <h2 className="text-2xl font-semibold text-foreground">{title}</h2>
+        {blurb && <p className="mt-1 max-w-xl text-sm text-muted-foreground">{blurb}</p>}
+      </div>
+      <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {products.map((p, idx) => (
+          <ProductCard
+            key={p.slug}
+            product={p}
+            accent={accent}
+            focus={undefined}
+            subName={title}
+            index={idx}
+          />
+        ))}
+      </div>
+    </div>
+  );
+}
+
 export function ProductCard({
   product,
   accent,

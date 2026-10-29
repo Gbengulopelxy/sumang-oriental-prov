@@ -3,7 +3,11 @@ import { useEffect } from "react";
 import { z } from "zod";
 import { ArrowLeft, ChevronRight, MessageCircle } from "lucide-react";
 import { ProductSearch } from "@/components/product-search";
-import { SubCategoryView, SubCategoryGroupProducts, ProductSubCategory } from "@/components/product-sub-category";
+import {
+  SubCategoryView,
+  SubCategoryGroupProducts,
+  ProductSubCategory,
+} from "@/components/product-sub-category";
 import { ACCENT_CLASSES, FOOD_SECTIONS, slugify, whatsappLink, type Accent } from "@/lib/store";
 
 const searchSchema = z.object({

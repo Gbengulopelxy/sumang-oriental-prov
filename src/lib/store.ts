@@ -133,7 +133,6 @@ export interface FoodSection {
   items?: string[];
 }
 
-
 /** Flatten every section's items for a quick count / search on the products page. */
 export function totalItems(section: FoodSection): number {
   if (section.countries) {
