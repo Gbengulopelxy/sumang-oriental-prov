@@ -199,9 +199,19 @@ export const NIGERIAN_FLOUR: Product[] = [
     name: "Iwisa No. 1 Super Maize Meal",
     brand: "Iwisa",
     category: "Flour",
-    size: "Standard Bag",
+    size: "5kg",
     origin: "African Staple",
     image:
-      "https://vibe.filesafe.space/1792247333609381621/attachments/30a31396-0e06-4fde-af8d-4a117dc8b22f.png",
+      "https://vibe.filesafe.space/1792247333609381621/attachments/6fa7c783-411a-4646-a5d9-1091025cea4b.png",
+  },
+  {
+    slug: "instant-fufu-sankofa-plantain-fufu-flour-2kg",
+    name: "Instant Fufu Sankofa Plantain Fufu Flour",
+    brand: "Sankofa",
+    category: "Flour",
+    size: "2.0kg e (Makes up to 16 servings)",
+    origin: "West Africa",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/21eb04ca-1695-486a-9d94-40be2787d1a6.png",
   },
 ];
