@@ -27,6 +27,9 @@ import { NIGERIAN_POWDER_MIXES_AND_SPICES } from "./nigerian-powder-mixes";
 import { NIGERIAN_BEANS } from "./nigerian-beans";
 import { NIGERIAN_FLOUR } from "./nigerian-flour";
 import { NIGERIA } from "./nigeria";
+import { GLOBAL_GRAINS } from "./global-grains";
+import { GLOBAL_PANTRY_STAPLES } from "./global-pantry-staples";
+import { GLOBAL_SEASONING } from "./global-seasoning";
 
 export const STORE = {
   name: "Sumang Oriental Store",
@@ -148,6 +151,8 @@ export interface FoodSection {
   accent: Accent;
   /** Country drill-down for African & Asian food. */
   countries?: Country[];
+  /** Sub-categories with products or groups (for stand-alone global categories). */
+  subCategories?: SubCategory[];
   /** Flat catalogue for sections not split by country (e.g. spices). */
   items?: string[];
 }
