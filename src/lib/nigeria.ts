@@ -4,6 +4,7 @@ import { NIGERIAN_POWDER_MIXES_AND_SPICES } from "./nigerian-powder-mixes";
 import { NIGERIAN_BEANS } from "./nigerian-beans";
 import { NIGERIAN_FLOUR } from "./nigerian-flour";
 import { NIGERIAN_CORNS } from "./nigerian-corn";
+import { NIGERIAN_TINS } from "./nigerian-tins";
 
 /** Nigeria food catalogue, including the Condiments & Sauces drill-down. */
 export const NIGERIA: Country = {
@@ -88,7 +89,7 @@ export const NIGERIA: Country = {
       name: "Tins",
       blurb:
         "Canned Nigerian and West African staples, tomatoes, corned beef, and preserved ingredients.",
-      products: [],
+      products: NIGERIAN_TINS,
     },
   ],
 };
