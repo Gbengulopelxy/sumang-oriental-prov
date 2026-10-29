@@ -154,4 +154,54 @@ export const NIGERIAN_FLOUR: Product[] = [
     image:
       "https://vibe.filesafe.space/1792247333609381621/attachments/7d404b2d-d054-49ca-896b-f525cb3b2efa.png",
   },
+  {
+    slug: "mamas-choice-plantain-fufu-enriched-mix",
+    name: "Mama's Choice Plantain Fufu Enriched Mix (Gluten Free)",
+    brand: "Mama's Choice",
+    category: "Flour",
+    size: "Big Pack",
+    origin: "Ghana / West Africa",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/6a98af49-024c-4dd2-9186-b3e654d7e58c.png",
+  },
+  {
+    slug: "just-africa-plantain-fufu-4kg",
+    name: "Just Africa Plantain Fufu (Authentic Recipe Instant Mix)",
+    brand: "Just Africa",
+    category: "Flour",
+    size: "4kg e",
+    origin: "West Africa",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/710b26c0-a11a-4ee3-9ab4-d39eb8afed04.png",
+  },
+  {
+    slug: "olu-olu-poundo-iyan-4kg",
+    name: "Olu Olu Poundo Iyan (Pounded Yam)",
+    brand: "Olu Olu",
+    category: "Flour",
+    size: "4kg",
+    origin: "Nigeria / West Africa",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/d7d870ea-40c7-496a-8d85-f617bcd012ec.png",
+  },
+  {
+    slug: "olu-olu-poundo-iyan-8kg",
+    name: "Olu Olu Poundo Iyan (Pounded Yam Giant Bag)",
+    brand: "Olu Olu",
+    category: "Flour",
+    size: "8kg",
+    origin: "Nigeria / West Africa",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/96bfc7aa-4e32-461a-bb00-fd4f355de798.png",
+  },
+  {
+    slug: "iwisa-no-1-super-maize-meal",
+    name: "Iwisa No. 1 Super Maize Meal",
+    brand: "Iwisa",
+    category: "Flour",
+    size: "Standard Bag",
+    origin: "African Staple",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/30a31396-0e06-4fde-af8d-4a117dc8b22f.png",
+  },
 ];
