@@ -5,6 +5,7 @@ import { NIGERIAN_BEANS } from "./nigerian-beans";
 import { NIGERIAN_FLOUR } from "./nigerian-flour";
 import { NIGERIAN_CORNS } from "./nigerian-corn";
 import { NIGERIAN_TINS } from "./nigerian-tins";
+import { NIGERIAN_SNACKS } from "./nigerian-snacks";
 
 /** Nigeria food catalogue, including the Condiments & Sauces drill-down. */
 export const NIGERIA: Country = {
@@ -82,7 +83,7 @@ export const NIGERIA: Country = {
       slug: "snacks",
       name: "Snacks",
       blurb: "Popular Nigerian savoury and sweet snacks, chin chin, plantain chips, and treats.",
-      products: [],
+      products: NIGERIAN_SNACKS,
     },
     {
       slug: "tins",
