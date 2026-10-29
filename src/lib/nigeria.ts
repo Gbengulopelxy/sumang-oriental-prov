@@ -3,6 +3,7 @@ import { NIGERIAN_PASTE_AND_SAUCES } from "./nigerian-paste-sauces";
 import { NIGERIAN_POWDER_MIXES_AND_SPICES } from "./nigerian-powder-mixes";
 import { NIGERIAN_BEANS } from "./nigerian-beans";
 import { NIGERIAN_FLOUR } from "./nigerian-flour";
+import { NIGERIAN_CORNS } from "./nigerian-corn";
 
 /** Nigeria food catalogue, including the Condiments & Sauces drill-down. */
 export const NIGERIA: Country = {
@@ -66,6 +67,13 @@ export const NIGERIA: Country = {
           blurb:
             "Yam flour (elubo), poundo yam, garri, plantain flour, cassava flour, and traditional swallow flours.",
           products: NIGERIAN_FLOUR,
+        },
+        {
+          slug: "corn",
+          name: "Corn",
+          blurb:
+            "Nigerian corn and maize staples, dried corn, corn meal, corn flour, and traditional grain products.",
+          products: NIGERIAN_CORNS,
         },
       ],
     },
