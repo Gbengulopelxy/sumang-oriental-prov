@@ -104,4 +104,54 @@ export const NIGERIAN_FLOUR: Product[] = [
     image:
       "https://vibe.filesafe.space/1792247333609381621/attachments/95ae0793-9144-4069-8147-be1c3f1e8ca8.png",
   },
+  {
+    slug: "tropical-sun-bean-flour-400g",
+    name: "Tropical Sun Bean Flour",
+    brand: "Tropical Sun",
+    category: "Flour",
+    size: "400g e",
+    origin: "Nigeria / West Africa",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/8f9b5d9f-60f3-43d4-b9c1-cdeabd63e578.png",
+  },
+  {
+    slug: "puregro-yellow-gari-3-5kg",
+    name: "Puregro Yellow Gari",
+    brand: "Puregro",
+    category: "Flour",
+    size: "3.5kg e",
+    origin: "Nigeria",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/27bc38e0-ed9f-4090-adb9-16fd446566cf.png",
+  },
+  {
+    slug: "ayoola-foods-poundo-yam-flour-4-5kg",
+    name: "Ayoola Poundo Yam Flour (Family Size)",
+    brand: "Ayoola Foods",
+    category: "Flour",
+    size: "4.5kg / 10lbs",
+    origin: "Nigeria",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/84278af3-05f5-433c-b35f-352b84541d9b.png",
+  },
+  {
+    slug: "alasaka-yam-flour-elubo-4kg",
+    name: "Alasaka Yam Flour (Elubo for Amala)",
+    brand: "Alasaka",
+    category: "Flour",
+    size: "4kg e",
+    origin: "Nigeria",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/a110f02b-f4af-4a44-a5b1-4f46e557bde3.png",
+  },
+  {
+    slug: "alasaka-cassava-flour-lafun-akpu-4kg",
+    name: "Alasaka Cassava Flour (Lafun • Akpu)",
+    brand: "Alasaka",
+    category: "Flour",
+    size: "4kg e",
+    origin: "Nigeria",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/7d404b2d-d054-49ca-896b-f525cb3b2efa.png",
+  },
 ];
