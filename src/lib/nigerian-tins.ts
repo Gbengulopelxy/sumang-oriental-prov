@@ -35,6 +35,16 @@ export const NIGERIAN_TINS: Product[] = [
       "https://vibe.filesafe.space/1792247333609381621/attachments/f2d7ebcb-20bb-42fc-b62a-6008b4c311bd.png",
   },
   {
+    slug: "de-rica-double-concentrated-tomato-paste-210g",
+    name: "De Rica Double Concentrated Tomato Paste (210g Tin)",
+    brand: "De Rica",
+    category: "Tins",
+    size: "210g e",
+    origin: "Italy / Popular in Nigeria",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/3027c027-ae06-407a-bd85-c388e4a107a2.png",
+  },
+  {
     slug: "africa-queen-sardines-in-vegetable-oil-125g",
     name: "Africa Queen Sardines in Vegetable Oil",
     brand: "Africa Queen",
