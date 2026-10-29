@@ -3,7 +3,7 @@ import { useEffect } from "react";
 import { z } from "zod";
 import { ArrowLeft, ChevronRight, MessageCircle } from "lucide-react";
 import { ProductSearch } from "@/components/product-search";
-import { SubCategoryView, SubCategoryGroupProducts } from "@/components/product-sub-category";
+import { SubCategoryView, SubCategoryGroupProducts, ProductSubCategory } from "@/components/product-sub-category";
 import { ACCENT_CLASSES, FOOD_SECTIONS, slugify, whatsappLink, type Accent } from "@/lib/store";
 
 const searchSchema = z.object({
@@ -433,16 +433,25 @@ function ProductsPage() {
         />
       )}
 
-      {/* Flat catalogue for sections without countries (spices) */}
+      {/* Stand-alone sections without countries (spices, global grains, pantry staples, seasoning) */}
       {section && !section.countries && (
         <div className="mt-8">
-          <FlatCatalogue
-            accent={section.accent}
-            title={section.name}
-            items={section.items ?? []}
-            onBack={reset}
-            focus={focus}
-          />
+          {section.products && section.products.length > 0 ? (
+            <ProductSubCategory
+              title={section.name}
+              blurb={section.blurb}
+              products={section.products}
+              accent={section.accent}
+            />
+          ) : (
+            <FlatCatalogue
+              accent={section.accent}
+              title={section.name}
+              items={section.items ?? []}
+              onBack={reset}
+              focus={focus}
+            />
+          )}
         </div>
       )}
 
