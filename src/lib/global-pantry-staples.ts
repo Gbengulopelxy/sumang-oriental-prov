@@ -85,6 +85,16 @@ export const GLOBAL_FLOUR: Product[] = [
     image:
       "https://vibe.filesafe.space/1792247333609381621/attachments/fff12573-2157-402c-a52c-ac446df588e2.png",
   },
+  {
+    slug: "tropical-sun-yam-flour",
+    name: "Tropical Sun Yam Flour",
+    brand: "Tropical Sun",
+    category: "Flour",
+    size: "1.5kg",
+    origin: "Packaged in the UK",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/dd9c13b8-3b55-43cf-9a7c-4f8ebe23ffd0.png",
+  },
 ];
 
 /**
