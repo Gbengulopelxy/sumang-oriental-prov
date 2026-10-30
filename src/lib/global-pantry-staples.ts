@@ -34,7 +34,58 @@ export const GLOBAL_BEANS: Product[] = [
 /**
  * Global Pantry Staples - Flour
  */
-export const GLOBAL_FLOUR: Product[] = [];
+export const GLOBAL_FLOUR: Product[] = [
+  {
+    slug: "tropical-sun-cassava-flour",
+    name: "Tropical Sun Cassava Flour",
+    brand: "Tropical Sun",
+    category: "Flour",
+    size: "1.5kg",
+    origin: "Packaged in the UK",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/5c15d998-08d6-48e5-8bfe-92716e678f78.png",
+  },
+  {
+    slug: "tropical-sun-cornmeal-coarse-polenta",
+    name: "Tropical Sun Cornmeal Coarse (Polenta)",
+    brand: "Tropical Sun",
+    category: "Flour",
+    size: "1.5kg",
+    origin: "Packaged in the UK",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/f87efe91-40d1-4e38-a874-3a497c34d975.png",
+  },
+  {
+    slug: "tropical-sun-cornmeal-fine-polenta",
+    name: "Tropical Sun Cornmeal Fine (Polenta)",
+    brand: "Tropical Sun",
+    category: "Flour",
+    size: "1.5kg",
+    origin: "Packaged in the UK",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/6115bf3f-9962-4553-b86c-e4a96456be8a.png",
+  },
+  {
+    slug: "tropical-sun-semolina-coarse",
+    name: "Tropical Sun Semolina Coarse",
+    brand: "Tropical Sun",
+    category: "Flour",
+    size: "1.5kg",
+    origin: "Packaged in the UK",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/53480c90-abcc-4cf0-87cd-7296e6f0cde4.png",
+  },
+  {
+    slug: "tropical-sun-semolina-fine",
+    name: "Tropical Sun Semolina Fine",
+    brand: "Tropical Sun",
+    category: "Flour",
+    size: "1.5kg",
+    origin: "Packaged in the UK",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/fff12573-2157-402c-a52c-ac446df588e2.png",
+  },
+];
 
 /**
  * Global Pantry Staples sub-categories / groups
