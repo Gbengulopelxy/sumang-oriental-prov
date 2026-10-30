@@ -2,7 +2,7 @@ import type { FoodSection } from "./store";
 import { NIGERIA } from "./nigeria";
 import { ASIAN_COUNTRIES } from "./asian-countries";
 import { GLOBAL_GRAINS } from "./global-grains";
-import { GLOBAL_PANTRY_STAPLES } from "./global-pantry-staples";
+import { GLOBAL_BEANS, GLOBAL_FLOUR } from "./global-pantry-staples";
 import { GLOBAL_SEASONING } from "./global-seasoning";
 
 export const FOOD_SECTIONS: FoodSection[] = [
@@ -134,7 +134,27 @@ export const FOOD_SECTIONS: FoodSection[] = [
     blurb:
       "Everyday kitchen essentials - pure sunflower & vegetable oils, bulk sugar, salt, dried pulses and versatile pantry bases.",
     accent: "terracotta",
-    products: GLOBAL_PANTRY_STAPLES,
+    subCategories: [
+      {
+        slug: "pantry-staples",
+        name: "Pantry Staples",
+        blurb: "Everyday kitchen essentials, beans, flours, and cooking staples.",
+        groups: [
+          {
+            slug: "beans",
+            name: "Beans",
+            blurb: "Dry beans, pulses, and lentils.",
+            products: GLOBAL_BEANS,
+          },
+          {
+            slug: "flour",
+            name: "Flour",
+            blurb: "Wheat flour, specialty swallow flours, and starches.",
+            products: GLOBAL_FLOUR,
+          },
+        ],
+      },
+    ],
     items: [
       "Pure vegetable cooking oil",
       "Sunflower oil",

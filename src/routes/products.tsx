@@ -60,7 +60,10 @@ function ProductsPage() {
 
   const section = FOOD_SECTIONS.find((s) => s.slug === sectionSlug) ?? null;
   const country = section?.countries?.find((c) => c.slug === countrySlug) ?? null;
-  const sub = country?.subCategories?.find((s) => s.slug === subSlug) ?? null;
+  const sub =
+    country?.subCategories?.find((s) => s.slug === subSlug) ??
+    section?.subCategories?.find((s) => s.slug === subSlug) ??
+    null;
   const group = sub?.groups?.find((g) => g.slug === groupSlug) ?? null;
 
   const goSection = (slug: string) =>
@@ -415,19 +418,19 @@ function ProductsPage() {
       )}
 
       {/* Sub-category drill-down: groups (folders) OR direct product cards */}
-      {section && country && sub && !group && (
+      {section && sub && !group && (
         <SubCategoryView
           accent={section.accent}
           sub={sub}
-          countryName={country.name}
+          countryName={country?.name ?? section.name}
           focus={focus}
-          onBack={backToCountry}
+          onBack={country ? backToCountry : backToSection}
           onSelectGroup={goGroup}
         />
       )}
 
-      {/* Sub-category group (e.g. Liquid under Condiments & Sauces) */}
-      {section && country && sub && group && (
+      {/* Sub-category group (e.g. Beans / Flour or Liquid) */}
+      {section && sub && group && (
         <SubCategoryGroupProducts
           accent={section.accent}
           sub={sub}
@@ -437,8 +440,8 @@ function ProductsPage() {
         />
       )}
 
-      {/* Stand-alone sections without countries (spices, global grains, pantry staples, seasoning) */}
-      {section && !section.countries && (
+      {/* Stand-alone sections without countries or subcategories (spices, global grains, seasoning) */}
+      {section && !section.countries && !section.subCategories && (
         <div className="mt-8">
           {section.products && section.products.length > 0 ? (
             <ProductSubCategory
@@ -456,6 +459,69 @@ function ProductsPage() {
               focus={focus}
             />
           )}
+        </div>
+      )}
+
+      {/* Stand-alone section with direct sub-categories (e.g. Global Pantry Staples) */}
+      {section && !section.countries && section.subCategories && !sub && (
+        <div className="mt-8 space-y-10">
+          <div>
+            <div className="mb-6 flex items-end justify-between gap-4">
+              <div>
+                <h2 className="text-2xl font-semibold text-foreground">{section.name}</h2>
+                <p className="mt-1 text-sm text-muted-foreground">{section.blurb}</p>
+              </div>
+              <button
+                type="button"
+                onClick={reset}
+                className="inline-flex shrink-0 items-center gap-1 text-sm font-medium text-muted-foreground hover:text-foreground"
+              >
+                <ArrowLeft className="h-4 w-4" /> Back
+              </button>
+            </div>
+
+            <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              {section.subCategories.map((sc) => (
+                <button
+                  key={sc.slug}
+                  type="button"
+                  onClick={() => goSub(sc.slug)}
+                  className={
+                    "group flex flex-col rounded-2xl border border-border/70 bg-card p-5 text-left shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md focus:outline-none focus-visible:ring-2 " +
+                    ACCENT_CLASSES[section.accent].ring
+                  }
+                >
+                  <span
+                    className={
+                      "inline-flex w-fit rounded-full px-2.5 py-0.5 text-xs font-semibold " +
+                      ACCENT_CLASSES[section.accent].badge
+                    }
+                  >
+                    {sc.name}
+                  </span>
+                  {sc.blurb && <p className="mt-3 text-sm text-muted-foreground">{sc.blurb}</p>}
+                  <span className="mt-4 inline-flex items-center gap-1 text-xs font-medium text-muted-foreground">
+                    <span className={"h-1.5 w-1.5 rounded-full " + accentDot(section.accent)} />
+                    {sc.groups
+                      ? `${sc.groups.reduce((acc, g) => acc + (g.products?.length ?? 0), 0)} products`
+                      : `${sc.products?.length ?? 0} product${(sc.products?.length ?? 0) === 1 ? "" : "s"}`}
+                  </span>
+                  <span className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-primary">
+                    View products{" "}
+                    <ChevronRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+                  </span>
+                </button>
+              ))}
+            </div>
+          </div>
+
+          <FlatCatalogue
+            accent={section.accent}
+            title={`Common ${section.name} items`}
+            items={section.items ?? []}
+            onBack={reset}
+            focus={focus}
+          />
         </div>
       )}
 

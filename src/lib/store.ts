@@ -230,6 +230,36 @@ export function buildSearchIndex(): SearchEntry[] {
         }
       }
     } else {
+      if (section.subCategories && section.subCategories.length > 0) {
+        for (const sub of section.subCategories) {
+          for (const product of sub.products ?? []) {
+            entries.push({
+              item: product.name,
+              itemSlug: product.slug,
+              sectionSlug: section.slug,
+              sectionName: section.name,
+              subSlug: sub.slug,
+              subName: sub.name,
+              accent: section.accent,
+            });
+          }
+          for (const group of sub.groups ?? []) {
+            for (const product of group.products ?? []) {
+              entries.push({
+                item: product.name,
+                itemSlug: product.slug,
+                sectionSlug: section.slug,
+                sectionName: section.name,
+                subSlug: sub.slug,
+                subName: sub.name,
+                groupSlug: group.slug,
+                groupName: group.name,
+                accent: section.accent,
+              });
+            }
+          }
+        }
+      }
       if (section.products && section.products.length > 0) {
         for (const product of section.products) {
           entries.push({
