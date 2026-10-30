@@ -105,4 +105,24 @@ export const GLOBAL_GRAINS: Product[] = [
     image:
       "https://vibe.filesafe.space/1792247333609381621/attachments/d16cfd0e-9ffa-464d-b937-ed69e940409a.png",
   },
+  {
+    slug: "tilda-golden-sella-basmati-rice-10kg",
+    name: "Tilda Golden Sella Basmati Rice",
+    brand: "Tilda",
+    category: "Global Grains (Rices, Popcorn)",
+    size: "10kg",
+    origin: "Premium Parboiled Basmati Rice",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/d755ee86-d5de-4275-8c78-649319436945.png",
+  },
+  {
+    slug: "tropical-sun-golden-sella-pure-basmati-rice",
+    name: "Tropical Sun Golden Sella Pure Basmati Rice",
+    brand: "Tropical Sun",
+    category: "Global Grains (Rices, Popcorn)",
+    size: "2kg",
+    origin: "Pure Parboiled Basmati Rice",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/da6589e5-f990-4a8e-8b3d-f6436b832015.png",
+  },
 ];
