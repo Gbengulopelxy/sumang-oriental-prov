@@ -55,4 +55,54 @@ export const GLOBAL_GRAINS: Product[] = [
     image:
       "https://vibe.filesafe.space/1792247333609381621/attachments/2804038c-9a6e-4236-8ece-808824ccffeb.png",
   },
+  {
+    slug: "africas-finest-jollof-rice-5kg",
+    name: "Africa's Finest Jollof Rice (Gluten Free)",
+    brand: "Africa's Finest",
+    category: "Global Grains (Rices, Popcorn)",
+    size: "5kg",
+    origin: "Naturally Seasoned Rice",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/788e00c5-cae8-4ff1-9675-6aec314d9d75.png",
+  },
+  {
+    slug: "tolly-boy-easy-cook-long-grain-rice-5kg",
+    name: "Tolly Boy No.1 Easy Cook Long Grain Rice",
+    brand: "Tolly Boy",
+    category: "Global Grains (Rices, Popcorn)",
+    size: "5kg",
+    origin: "Premium Parboiled Rice",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/686a276f-cb7b-40e2-b489-2b3390027c8d.png",
+  },
+  {
+    slug: "island-sun-easy-cook-rice-5kg",
+    name: "Island Sun Easy Cook Rice",
+    brand: "Island Sun",
+    category: "Global Grains (Rices, Popcorn)",
+    size: "5kg",
+    origin: "Premium Parboiled Rice",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/cc591517-f025-4d7d-b3b4-ee63dbe5af00.png",
+  },
+  {
+    slug: "tolly-boy-easy-cook-long-grain-rice-10kg",
+    name: "Tolly Boy No.1 Easy Cook Long Grain Rice (Large Sack)",
+    brand: "Tolly Boy",
+    category: "Global Grains (Rices, Popcorn)",
+    size: "10kg",
+    origin: "Premium Parboiled Rice",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/0190676d-c57d-4068-927c-152147de6a9e.png",
+  },
+  {
+    slug: "aani-premium-golden-sella-basmati-rice-10kg",
+    name: "Aani Premium Golden Sella Basmati Rice",
+    brand: "Aani",
+    category: "Global Grains (Rices, Popcorn)",
+    size: "10kg",
+    origin: "Pure Basmati Grain",
+    image:
+      "https://vibe.filesafe.space/1792247333609381621/attachments/d16cfd0e-9ffa-464d-b937-ed69e940409a.png",
+  },
 ];
