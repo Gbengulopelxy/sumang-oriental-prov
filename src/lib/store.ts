@@ -163,6 +163,7 @@ export function slugify(text: string): string {
 export interface SearchEntry {
   item: string;
   itemSlug: string;
+  image?: string | undefined;
   sectionSlug: string;
   sectionName: string;
   countrySlug?: string;
@@ -199,6 +200,7 @@ export function buildSearchIndex(): SearchEntry[] {
             entries.push({
               item: product.name,
               itemSlug: product.slug,
+              image: product.image,
               sectionSlug: section.slug,
               sectionName: section.name,
               countrySlug: country.slug,
@@ -214,6 +216,7 @@ export function buildSearchIndex(): SearchEntry[] {
               entries.push({
                 item: product.name,
                 itemSlug: product.slug,
+                image: product.image,
                 sectionSlug: section.slug,
                 sectionName: section.name,
                 countrySlug: country.slug,
@@ -236,6 +239,7 @@ export function buildSearchIndex(): SearchEntry[] {
             entries.push({
               item: product.name,
               itemSlug: product.slug,
+              image: product.image,
               sectionSlug: section.slug,
               sectionName: section.name,
               subSlug: sub.slug,
@@ -248,6 +252,7 @@ export function buildSearchIndex(): SearchEntry[] {
               entries.push({
                 item: product.name,
                 itemSlug: product.slug,
+                image: product.image,
                 sectionSlug: section.slug,
                 sectionName: section.name,
                 subSlug: sub.slug,
@@ -265,6 +270,7 @@ export function buildSearchIndex(): SearchEntry[] {
           entries.push({
             item: product.name,
             itemSlug: product.slug,
+            image: product.image,
             sectionSlug: section.slug,
             sectionName: section.name,
             accent: section.accent,

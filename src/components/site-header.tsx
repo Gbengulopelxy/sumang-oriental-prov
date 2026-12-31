@@ -2,6 +2,7 @@ import { Link, useLocation } from "@tanstack/react-router";
 import { useState } from "react";
 import { Menu, X, MessageCircle, Phone } from "lucide-react";
 import { STORE, whatsappLink } from "@/lib/store";
+import { fastImage } from "@/lib/images";
 
 const NAV = [
   { to: "/", label: "Home" },
@@ -23,7 +24,7 @@ export function SiteHeader() {
           onClick={() => setOpen(false)}
         >
           <img
-            src={STORE.logoUrl}
+            src={fastImage(STORE.logoUrl)}
             alt="Sumang Oriental Store"
             className="h-10 w-auto max-w-[150px] object-contain sm:h-11 sm:max-w-[180px]"
             loading="eager"

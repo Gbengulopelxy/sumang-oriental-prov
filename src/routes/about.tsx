@@ -1,6 +1,10 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { MapPin, Phone, MessageCircle, Truck, Store } from "lucide-react";
 import { STORE, whatsappLink } from "@/lib/store";
+import { fastImage } from "@/lib/images";
+
+const PORTRAIT_URL =
+  "https://vibe.filesafe.space/1792247333609381621/attachments/a3a36785-a229-41b9-8bff-ab4c2a1520dc.png";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
@@ -19,20 +23,18 @@ export const Route = createFileRoute("/about")({
       },
       {
         property: "og:image",
-        content:
-          "https://vibe.filesafe.space/1792247333609381621/attachments/a3a36785-a229-41b9-8bff-ab4c2a1520dc.png",
+        content: PORTRAIT_URL,
       },
       {
         name: "twitter:image",
-        content:
-          "https://vibe.filesafe.space/1792247333609381621/attachments/a3a36785-a229-41b9-8bff-ab4c2a1520dc.png",
+        content: PORTRAIT_URL,
       },
     ],
     links: [
       {
         rel: "preload",
         as: "image",
-        href: "https://vibe.filesafe.space/1792247333609381621/attachments/a3a36785-a229-41b9-8bff-ab4c2a1520dc.png",
+        href: fastImage(PORTRAIT_URL),
         fetchPriority: "high",
       },
     ],
@@ -41,9 +43,6 @@ export const Route = createFileRoute("/about")({
 });
 
 function AboutPage() {
-  const portrait =
-    "https://vibe.filesafe.space/1792247333609381621/attachments/a3a36785-a229-41b9-8bff-ab4c2a1520dc.png";
-
   return (
     <div>
       <section className="bg-cream">
@@ -84,7 +83,7 @@ function AboutPage() {
 
           <div className="overflow-hidden rounded-2xl shadow-lg ring-1 ring-border/60 bg-muted">
             <img
-              src={portrait}
+              src={fastImage(PORTRAIT_URL)}
               alt={`Sumang, owner of ${STORE.name}`}
               className="aspect-[4/5] sm:aspect-square lg:aspect-[4/5] h-full w-full object-cover object-top"
               loading="eager"

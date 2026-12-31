@@ -8,7 +8,21 @@ import {
   SubCategoryGroupProducts,
   ProductSubCategory,
 } from "@/components/product-sub-category";
-import { ACCENT_CLASSES, FOOD_SECTIONS, slugify, whatsappLink, type Accent } from "@/lib/store";
+import {
+  firstOfEach,
+  preloadOnIntent,
+  preloadProductImages,
+  sectionSubCategories,
+  subCategoryProducts,
+} from "@/lib/images";
+import {
+  ACCENT_CLASSES,
+  FOOD_SECTIONS,
+  slugify,
+  whatsappLink,
+  type Accent,
+  type Product,
+} from "@/lib/store";
 
 const searchSchema = z.object({
   section: z.string().optional(),
@@ -135,6 +149,38 @@ function ProductsPage() {
     if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
   }, [focus, sectionSlug, countrySlug, subSlug, groupSlug]);
 
+  // Once this view has settled, quietly fetch the photos the customer is likely
+  // to see next: the rest of an open list, or the top of each category on offer.
+  useEffect(() => {
+    let next: Product[];
+    if (group) next = group.products ?? [];
+    else if (sub)
+      next = [
+        ...(sub.products ?? []),
+        ...firstOfEach(
+          (sub.groups ?? []).map((g) => g.products ?? []),
+          6,
+          36,
+        ),
+      ];
+    else if (country)
+      next = firstOfEach((country.subCategories ?? []).map(subCategoryProducts), 6, 36);
+    else if (section)
+      next = [
+        ...(section.products ?? []),
+        ...firstOfEach(sectionSubCategories(section).map(subCategoryProducts), 3, 36),
+      ];
+    else
+      next = firstOfEach(
+        FOOD_SECTIONS.map((s) => s.products ?? []),
+        6,
+        24,
+      );
+
+    const timer = setTimeout(() => preloadProductImages(next.slice(0, 60)), 300);
+    return () => clearTimeout(timer);
+  }, [section, country, sub, group]);
+
   return (
     <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 lg:px-8">
       {/* Heading */}
@@ -238,6 +284,7 @@ function ProductsPage() {
                 key={s.slug}
                 type="button"
                 onClick={() => goSection(s.slug)}
+                {...preloadOnIntent(s.products ?? [])}
                 className={
                   "group relative overflow-hidden rounded-2xl border border-border/70 bg-card p-6 text-left shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md focus:outline-none focus-visible:ring-2 " +
                   a.ring
@@ -372,6 +419,7 @@ function ProductsPage() {
                     key={sc.slug}
                     type="button"
                     onClick={() => goSub(sc.slug)}
+                    {...preloadOnIntent(subCategoryProducts(sc))}
                     className={
                       "group flex flex-col rounded-2xl border border-border/70 bg-card p-5 text-left shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md focus:outline-none focus-visible:ring-2 " +
                       ACCENT_CLASSES[section.accent].ring
@@ -486,6 +534,7 @@ function ProductsPage() {
                   key={sc.slug}
                   type="button"
                   onClick={() => goSub(sc.slug)}
+                  {...preloadOnIntent(subCategoryProducts(sc))}
                   className={
                     "group flex flex-col rounded-2xl border border-border/70 bg-card p-5 text-left shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md focus:outline-none focus-visible:ring-2 " +
                     ACCENT_CLASSES[section.accent].ring

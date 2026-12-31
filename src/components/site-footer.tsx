@@ -1,6 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { MapPin, Phone, Mail, MessageCircle } from "lucide-react";
 import { STORE, whatsappLink } from "@/lib/store";
+import { fastImage } from "@/lib/images";
 
 export function SiteFooter() {
   const year = new Date().getFullYear();
@@ -15,7 +16,7 @@ export function SiteFooter() {
               className="inline-block rounded-lg bg-white/95 p-2 shadow-sm transition-opacity hover:opacity-95"
             >
               <img
-                src={STORE.logoUrl}
+                src={fastImage(STORE.logoUrl)}
                 alt="Sumang Oriental Store"
                 className="h-10 w-auto object-contain"
                 loading="lazy"

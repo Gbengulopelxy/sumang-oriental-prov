@@ -12,6 +12,8 @@ import { Toaster } from "@/components/ui/sonner";
 
 import appCss from "../styles.css?url";
 import { reportVibeError } from "../lib/vibe-error-reporting";
+import { fastImage } from "@/lib/images";
+import { STORE } from "@/lib/store";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 
@@ -110,7 +112,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         rel: "preload",
         as: "image",
-        href: "https://vibe.filesafe.space/1792247333609381621/attachments/6c387237-eed7-48d1-874d-54aa555f69d9.png",
+        href: fastImage(STORE.logoUrl),
         fetchPriority: "high",
       },
     ],

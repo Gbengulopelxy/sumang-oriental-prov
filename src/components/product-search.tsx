@@ -2,6 +2,7 @@ import { Link, useNavigate } from "@tanstack/react-router";
 import { useEffect, useMemo, useRef, useState, type KeyboardEvent } from "react";
 import { ChevronRight, Search, X } from "lucide-react";
 import { ACCENT_CLASSES, buildSearchIndex, type SearchEntry } from "@/lib/store";
+import { preloadProductImages } from "@/lib/images";
 
 /**
  * Live product search for the home + products pages. Typing matches against the
@@ -32,6 +33,9 @@ export function ProductSearch({ className = "" }: { className?: string }) {
   }, [query, results]);
 
   useEffect(() => setActive(0), [query]);
+
+  // Fetch the suggested products' photos so they're ready when one is chosen.
+  useEffect(() => preloadProductImages(results), [results]);
 
   useEffect(() => {
     if (!open) return;

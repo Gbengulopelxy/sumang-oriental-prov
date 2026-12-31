@@ -8,6 +8,7 @@ import {
   type ProductGroup,
   type SubCategory,
 } from "@/lib/store";
+import { fastImage, preloadOnIntent } from "@/lib/images";
 
 export function SubCategoryView({
   accent,
@@ -55,6 +56,7 @@ export function SubCategoryView({
                 key={g.slug}
                 type="button"
                 onClick={() => onSelectGroup(g.slug)}
+                {...preloadOnIntent(g.products ?? [])}
                 className={
                   "group flex flex-col rounded-2xl border border-border/70 bg-card p-5 text-left shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md focus:outline-none focus-visible:ring-2 " +
                   ACCENT_CLASSES[accent].ring
@@ -230,9 +232,12 @@ export function ProductCard({
   index?: number;
 }) {
   const isFocus = focus ? product.slug === focus : false;
+  const [useOriginal, setUseOriginal] = useState(false);
   const [imgOk, setImgOk] = useState(true);
   const [imgLoaded, setImgLoaded] = useState(false);
   const showImg = Boolean(product.image) && imgOk;
+  const original = product.image ?? "";
+  const src = useOriginal ? original : fastImage(original);
   return (
     <div
       id={product.slug}
@@ -251,19 +256,21 @@ export function ProductCard({
         )}
         {showImg ? (
           <img
-            src={product.image}
+            // A photo that is already loaded (preloaded, or finished before the
+            // page became interactive) never fires onLoad, so check for it here.
+            ref={(el) => {
+              if (el?.complete && el.naturalWidth > 0) setImgLoaded(true);
+            }}
+            src={src}
             alt={product.name}
             width={720}
             height={720}
-            loading={index < 4 ? "eager" : "lazy"}
-            fetchPriority={index < 2 ? "high" : "auto"}
+            loading={index < 6 || isFocus ? "eager" : "lazy"}
+            fetchPriority={index < 3 || isFocus ? "high" : "auto"}
             decoding="async"
-            onError={() => setImgOk(false)}
+            onError={() => (src === original ? setImgOk(false) : setUseOriginal(true))}
             onLoad={() => setImgLoaded(true)}
-            className={
-              "h-full w-full object-contain p-3 transition-all duration-300 " +
-              (imgLoaded ? "opacity-100 transition-transform hover:scale-105" : "opacity-0")
-            }
+            className="relative h-full w-full object-contain p-3 transition-transform duration-300 hover:scale-105"
           />
         ) : (
           <div className="grid h-full w-full place-items-center bg-secondary/40">

@@ -19,3 +19,9 @@ npm run dev
 - TypeScript
 - React
 - Tailwind CSS
+
+## Photos
+
+Every photo gets a small, fast copy in `public/images`. After adding a new photo,
+run `npm run images` and commit the result (`npm run build` also does this). Until
+then, the site shows the original, which loads much more slowly.
