@@ -1,4 +1,4 @@
-import { createFileRoute, useNavigate } from "@tanstack/react-router";
+import { createFileRoute, useNavigate, useRouterState } from "@tanstack/react-router";
 import { useEffect } from "react";
 import { z } from "zod";
 import { ArrowLeft, ChevronRight, MessageCircle } from "lucide-react";
@@ -142,12 +142,15 @@ function ProductsPage() {
       },
     });
 
+  // Changes on every navigation, even one to the address already open.
+  const loadedAt = useRouterState({ select: (state) => state.loadedAt });
+
   // When a search deep-link carries ?focus=…, scroll that item into view + highlight it.
   useEffect(() => {
     if (!focus) return;
     const el = document.getElementById(focus);
     if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
-  }, [focus, sectionSlug, countrySlug, subSlug, groupSlug]);
+  }, [focus, sectionSlug, countrySlug, subSlug, groupSlug, loadedAt]);
 
   // Once this view has settled, quietly fetch the photos the customer is likely
   // to see next: the rest of an open list, or the top of each category on offer.

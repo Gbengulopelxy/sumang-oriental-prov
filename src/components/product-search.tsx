@@ -51,6 +51,9 @@ export function ProductSearch({ className = "" }: { className?: string }) {
     if (!r) return;
     navigate({
       to: "/products",
+      // The products page scrolls to the chosen item itself; without this the
+      // router jumps back to the top straight afterwards.
+      resetScroll: false,
       search: {
         section: r.sectionSlug,
         country: r.countrySlug,
@@ -124,6 +127,7 @@ export function ProductSearch({ className = "" }: { className?: string }) {
             >
               <Link
                 to="/products"
+                resetScroll={false}
                 search={{
                   section: r.sectionSlug,
                   country: r.countrySlug,
